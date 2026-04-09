@@ -8,7 +8,7 @@ export default function Header() {
         Amy <span>Bilingue</span> <span className={styles.bottle}>🍼</span>
       </h1>
       <p className={styles.subtitle}>Guia de Frases em Inglês para os Papais</p>
-      <div className={styles.badge}>🇺🇸 Fase 1 · Recém-Nascida · 0–6 meses</div>
+      <div className={styles.badge}>🇺🇸 FASE 1 · RECÉM-NASCIDA · 0–6 MESES</div>
     </header>
   );
 }

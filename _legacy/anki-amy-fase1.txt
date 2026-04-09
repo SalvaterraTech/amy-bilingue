@@ -1,0 +1,90 @@
+#separator:Semicolon
+#html:false
+#tags column:3
+#deck:Amy Bilingue - Fase 1
+
+Good morning, Amy!;Bom dia, Amy!;manhã
+Good morning, sunshine!;Bom dia, meu sol!;manhã
+Rise and shine!;Acorda e brilha!;manhã
+Wakey wakey!;Acordaaaa!;manhã
+Look who's awake!;Olha quem acordou!;manhã
+Good morning, sleepyhead!;Bom dia, dorminhoca!;manhã
+There's my girl!;Aí está minha menina!;manhã
+Did you sleep well?;Você dormiu bem?;manhã
+How are you feeling today?;Como você está se sentindo hoje?;manhã
+Look at that beautiful smile!;Olha esse sorriso lindo!;manhã
+Did you have good dreams?;Você teve bons sonhos?;manhã
+It's a brand new day!;É um dia novo e lindo!;manhã
+Are you hungry?;Você está com fome?;alimentação
+It's feeding time!;É hora de comer!;alimentação
+Here comes the milk!;Aí vem o leite!;alimentação
+Is that yummy?;Está gostoso?;alimentação
+Good girl! You ate so well!;Boa menina! Você comeu muito bem!;alimentação
+You must be so full now!;Você deve estar tão cheia agora!;alimentação
+Let's burp!;Vamos arrotar!;alimentação
+Pat, pat, pat on your back.;Tapinha, tapinha, tapinha nas costas.;alimentação
+Let's change your diaper!;Vamos trocar sua fralda!;fralda
+You have a dirty diaper!;Você está com a fralda suja!;fralda
+Let me clean you up.;Deixa eu te limpar.;fralda
+There we go! All clean!;Pronto! Toda limpinha!;fralda
+Doesn't that feel better?;Não está melhor assim?;fralda
+You're all fresh now!;Você está toda fresquinha agora!;fralda
+Bath time!;Hora do banho!;banho
+Is the water warm enough?;A água está quentinha?;banho
+Let's wash your hair.;Vamos lavar seu cabelo.;banho
+Let's wash your little hands.;Vamos lavar suas mãozinhas.;banho
+Almost done!;Quase acabou!;banho
+All done! You smell so good!;Acabou! Você cheira tão bem!;banho
+Let me dry you off!;Deixa eu te secar!;banho
+Let's pat you dry!;Vamos dar tapinhas pra secar!;banho
+Nice and dry!;Sequinha!;banho
+Let me wrap you up!;Deixa eu te enrolar!;banho
+It's nap time!;É hora da soneca!;dormir
+It's bedtime, Amy.;É hora de dormir, Amy.;dormir
+Time to sleep, my love.;Hora de dormir, meu amor.;dormir
+Daddy loves you so much.;O papai te ama muito.;dormir
+Close your little eyes.;Fecha os olhinhos.;dormir
+Sweet dreams, baby girl.;Sonhos doces, meu bebê.;dormir
+Sleep tight.;Durma bem.;dormir
+I'll be right here when you wake up.;Vou estar aqui quando você acordar.;dormir
+What's wrong, baby?;O que foi, bebê?;consolar
+It's okay, I'm here.;Está tudo bem, estou aqui.;consolar
+Don't cry, don't cry.;Não chora, não chora.;consolar
+Daddy's got you.;O papai está com você.;consolar
+Are you cold? Are you hot?;Você está com frio? Com calor?;consolar
+Everything is going to be okay.;Vai ficar tudo bem.;consolar
+Look at this!;Olha isso!;brincar
+Can you see the colors?;Você consegue ver as cores?;brincar
+Look at daddy!;Olha pro papai!;brincar
+Peek-a-boo!;Achou! / Cu-cu!;brincar
+Where's Amy? There she is!;Cadê a Amy? Achei!;brincar
+You're so smart!;Você é tão esperta!;brincar
+High five!;Dá um toco!;brincar
+Shake, shake, shake!;Mexe, mexe, mexe!;brincar
+I love you so much, Amy.;Eu te amo muito, Amy.;carinho
+You're my favorite girl.;Você é minha garota favorita.;carinho
+Daddy is here.;O papai está aqui.;carinho
+You're so beautiful.;Você é tão linda.;carinho
+I'm so happy you're here.;Estou tão feliz que você está aqui.;carinho
+You make me so happy.;Você me faz tão feliz.;carinho
+Give me a hug!;Me dá um abraço!;carinho
+You're doing so well!;Você está indo tão bem!;carinho
+pick up (pegar no colo) — "Daddy is going to pick you up!";O papai vai te pegar no colo!;phrasal-verb
+put down (colocar) — "Let me put you down gently.";Deixa eu te colocar com cuidado.;phrasal-verb
+wake up (acordar) — "Time to wake up, sleepy girl!";Hora de acordar, dorminhoca!;phrasal-verb
+calm down (acalmar) — "Calm down, baby, it's okay.";Acalma, bebê, está tudo bem.;phrasal-verb
+wrap up (enrolar) — "Let me wrap you up in your blanket.";Deixa eu te enrolar no cobertor.;phrasal-verb
+hold on (esperar) — "Hold on, daddy is coming!";Espera, o papai está vindo!;phrasal-verb
+look up (olhar pra cima) — "Look up! Can you see the mobile?";Olha pra cima! Você consegue ver o móbile?;phrasal-verb
+Crib — "Time to go to your crib, Amy!";Berço — "Hora de ir para o seu berço, Amy!";objetos-quarto
+Mobile — "Look at the mobile! So pretty!";Móbile — "Olha o móbile! Tão bonito!";objetos-quarto
+Changing table — "Let's go to the changing table!";Fraldário — "Vamos pro fraldário!";objetos-quarto
+Night light — "See the night light? It's soft and warm.";Luminária noturna — "Viu a luminária? É suave e quentinha.";objetos-quarto
+Teddy bear — "Here's your teddy bear, give him a hug!";Ursinho de pelúcia — "Aqui está seu ursinho, dá um abraço!";objetos-quarto
+Rocking chair — "Let's sit in the rocking chair together.";Cadeira de balanço — "Vamos sentar na cadeira de balanço juntos.";objetos-quarto
+Mirror — "Look in the mirror! Who is that cute baby?";Espelho — "Olha no espelho! Quem é esse bebê lindo?";objetos-quarto
+Blanket — "Let me tuck you in with your blanket!";Cobertor — "Deixa eu te aconchegar no cobertor!";objetos-quarto
+Wardrobe / Closet — "Let's pick a cute outfit from the wardrobe!";Guarda-roupa / Armário — "Vamos escolher uma roupinha no guarda-roupa!";objetos-quarto
+Dresser — "Your little clothes are in the dresser.";Cômoda — "Suas roupinhas estão na cômoda.";objetos-quarto
+Rug — "Look at the colorful rug! So soft!";Tapete — "Olha o tapete colorido! Tão macio!";objetos-quarto
+Shelf — "All your books are on the shelf!";Prateleira — "Todos os seus livros estão na prateleira!";objetos-quarto

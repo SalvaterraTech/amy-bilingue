@@ -1,0 +1,53 @@
+.card {
+  background: var(--card-bg);
+  border-radius: var(--radius-card);
+  padding: 16px 18px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.07);
+  border-left: var(--border-left);
+  transition: transform 0.2s, box-shadow 0.2s;
+  cursor: pointer;
+  position: relative;
+  user-select: none;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.13);
+}
+
+.emoji {
+  font-size: 1.6rem;
+  margin-bottom: 6px;
+}
+
+.name {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  line-height: 1.2;
+}
+
+.namePt {
+  font-size: 0.82rem;
+  font-weight: 700;
+  opacity: 0.5;
+  margin-bottom: 8px;
+}
+
+.phrase {
+  font-size: 0.85rem;
+  font-weight: 600;
+  font-style: italic;
+  line-height: 1.4;
+  padding-top: 8px;
+  border-top: 1px dashed #eee;
+  opacity: 0.8;
+  margin-bottom: 3px;
+}
+
+.phrasePt {
+  font-size: 0.78rem;
+  font-weight: 600;
+  font-style: italic;
+  opacity: 0.45;
+  line-height: 1.3;
+}

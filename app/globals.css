@@ -1,0 +1,117 @@
+/* ── Amy Bilingue — Global CSS ───────────────────────────────────────────── */
+
+/* Fontes */
+@import url('https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@400;600;700;800&display=swap');
+
+/* ── Design Tokens ─────────────────────────────────────────────────────────── */
+:root {
+  --pink:    #FF6B9D;
+  --yellow:  #FFD93D;
+  --blue:    #4FC3F7;
+  --green:   #69D98C;
+  --purple:  #B39DDB;
+  --orange:  #FFB347;
+  --red:     #FF8A80;
+  --teal:    #4DD0C4;
+  --bg:      #FFF8F0;
+  --text:    #3D2C2C;
+  --card-bg: #FFFFFF;
+
+  --radius-card: 18px;
+  --shadow-card: 0 4px 14px rgba(0, 0, 0, 0.08);
+  --shadow-hover: 0 8px 22px rgba(0, 0, 0, 0.13);
+  --border-left: 5px solid;
+
+  --font-display: 'Fredoka One', cursive;
+  --font-body:    'Nunito', sans-serif;
+}
+
+/* ── Reset ─────────────────────────────────────────────────────────────────── */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ── Utility: color classes ────────────────────────────────────────────────── */
+.c-pink   { color: var(--pink);   border-color: var(--pink);   }
+.c-blue   { color: var(--blue);   border-color: var(--blue);   }
+.c-green  { color: var(--green);  border-color: var(--green);  }
+.c-yellow { color: var(--yellow); border-color: #f5c800;       }
+.c-orange { color: var(--orange); border-color: var(--orange); }
+.c-red    { color: var(--red);    border-color: var(--red);    }
+.c-teal   { color: var(--teal);   border-color: var(--teal);   }
+.c-purple { color: var(--purple); border-color: var(--purple); }
+
+.bg-pink   { background: var(--pink);   }
+.bg-blue   { background: var(--blue);   }
+.bg-green  { background: var(--green);  }
+.bg-yellow { background: #f5c800;       }
+.bg-orange { background: var(--orange); }
+.bg-red    { background: var(--red);    }
+.bg-teal   { background: var(--teal);   }
+.bg-purple { background: var(--purple); }
+
+/* ── Play button feedback ──────────────────────────────────────────────────── */
+@keyframes speakPulse {
+  0%   { box-shadow: var(--shadow-card), 0 0 0 0px currentColor; }
+  60%  { box-shadow: var(--shadow-card), 0 0 0 9px transparent;  }
+  100% { box-shadow: var(--shadow-card), 0 0 0 0px transparent;  }
+}
+
+.speaking {
+  animation: speakPulse 0.65s ease-out;
+}
+
+.speak-badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1.8px solid currentColor;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.18s, background 0.18s;
+  pointer-events: none;
+  color: inherit;
+  flex-shrink: 0;
+}
+
+.speak-badge svg {
+  display: block;
+  margin-left: 2px;
+}
+
+.speaking .speak-badge {
+  opacity: 1;
+  background: currentColor;
+}
+
+.speaking .speak-badge svg {
+  filter: brightness(10);
+}
+
+.card:hover .speak-badge,
+.pv-card:hover .speak-badge,
+.obj-card:hover .speak-badge,
+.song-card:hover .speak-badge {
+  opacity: 0.4;
+}

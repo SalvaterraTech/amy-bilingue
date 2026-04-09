@@ -1,0 +1,76 @@
+.header {
+  background: linear-gradient(135deg, #FF6B9D 0%, #FFB347 50%, #FFD93D 100%);
+  padding: 40px 20px 60px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.header::before {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  right: 0;
+  height: 50px;
+  background: var(--bg);
+  border-radius: 50% 50% 0 0 / 100% 100% 0 0;
+}
+
+.stars {
+  font-size: 28px;
+  letter-spacing: 8px;
+  margin-bottom: 10px;
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+@keyframes rock {
+  0%, 100% { transform: rotate(-12deg) translateY(0); }
+  25% { transform: rotate(12deg) translateY(-4px); }
+  50% { transform: rotate(-8deg) translateY(-7px); }
+  75% { transform: rotate(10deg) translateY(-3px); }
+}
+
+.bottle {
+  display: inline-block;
+  animation: rock 2.4s ease-in-out infinite;
+  transform-origin: center bottom;
+  vertical-align: -0.15em;
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: clamp(2.4rem, 7vw, 4rem);
+  color: #fff;
+  text-shadow: 3px 3px 0 rgba(0, 0, 0, 0.12);
+  line-height: 1.1;
+}
+
+.title span:not(.bottle) {
+  color: var(--yellow);
+}
+
+.subtitle {
+  margin-top: 10px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.badge {
+  display: inline-block;
+  margin-top: 14px;
+  background: rgba(255, 255, 255, 0.3);
+  border: 2px solid #fff;
+  color: #fff;
+  padding: 6px 18px;
+  border-radius: 50px;
+  font-weight: 800;
+  font-size: 0.9rem;
+  backdrop-filter: blur(4px);
+}

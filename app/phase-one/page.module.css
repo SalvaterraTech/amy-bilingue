@@ -1,0 +1,128 @@
+.main {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 20px 16px 60px;
+}
+
+.section {
+  margin-bottom: 48px;
+}
+
+/* ── Various Grids ── */
+.cardsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 14px;
+}
+
+.pvGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 14px;
+}
+
+.songsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 12px;
+}
+
+.objGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 12px;
+}
+
+/* ── Grammar Box ── */
+.grammarBox {
+  background: linear-gradient(135deg, #e8f4fd, #d5eaf8);
+  border-radius: 22px;
+  padding: 28px 30px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.07);
+}
+
+.grammarItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.grammarTag {
+  background: var(--blue);
+  color: white;
+  border-radius: 20px;
+  padding: 4px 14px;
+  font-weight: 800;
+  font-size: 0.76rem;
+  white-space: nowrap;
+  margin-top: 2px;
+  flex-shrink: 0;
+  letter-spacing: 0.5px;
+  min-width: 155px;
+  text-align: center;
+}
+
+.grammarContent {
+  font-size: 0.9rem;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.grammarContent em {
+  font-style: italic;
+  color: #555;
+  font-size: 0.84rem;
+  display: block;
+  margin-top: 5px;
+  line-height: 1.6;
+}
+
+/* ── Tips Box ── */
+.tipsBox {
+  background: linear-gradient(135deg, #fff9c4, #fff3e0);
+  border-radius: 22px;
+  padding: 28px 30px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.07);
+}
+
+.tipItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.tipNum {
+  width: 28px;
+  height: 28px;
+  background: var(--orange);
+  color: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  font-size: 0.85rem;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.tipItem p {
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.tipItem strong {
+  color: var(--pink);
+}
+
+/* ── Footer ── */
+.footer {
+  text-align: center;
+  padding: 24px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #bbb;
+}

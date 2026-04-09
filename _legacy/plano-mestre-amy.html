@@ -1,0 +1,1713 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Plano Mestre — Amy Bilingue</title>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --f1: #FF6B9D; --f1l: #FFF0F6; --f1b: #E5527F;
+    --f2: #FF9A3C; --f2l: #FFF5EC; --f2b: #E07A20;
+    --f3: #E8B400; --f3l: #FFFBEC; --f3b: #B88A00;
+    --f4: #3DBF6B; --f4l: #EDFBF3; --f4b: #2A9A52;
+    --f5: #4D96FF; --f5l: #EEF5FF; --f5b: #2873E0;
+    --f6: #845EC2; --f6l: #F3EEFF; --f6b: #6340A8;
+    --bg: #FFF9F0; --text: #2D2D2D; --muted: #888;
+    --card: #FFFFFF; --shadow: 0 4px 20px rgba(0,0,0,0.08);
+    --radius: 16px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Nunito', sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+
+  /* HERO */
+  .hero {
+    background: linear-gradient(135deg, #FF6B9D 0%, #845EC2 100%);
+    color: white; text-align: center; padding: 60px 24px 50px;
+  }
+  .hero h1 { font-family: 'Fredoka One', cursive; font-size: 3em; margin-bottom: 8px; }
+  .hero p { font-size: 1.15em; opacity: 0.92; max-width: 620px; margin: 0 auto 20px; }
+  .hero .subtitle { font-size: 0.95em; opacity: 0.8; font-style: italic; }
+
+  /* TIMELINE BAR */
+  .timeline-wrap { background: white; padding: 28px 24px; overflow-x: auto; }
+  .timeline-inner { display: flex; gap: 0; max-width: 1100px; margin: 0 auto; }
+  .tl-block {
+    flex: 1; text-align: center; padding: 16px 12px; cursor: pointer;
+    border-radius: 12px; transition: transform 0.2s; min-width: 130px;
+  }
+  .tl-block:hover { transform: translateY(-3px); }
+  .tl-num { font-family: 'Fredoka One', cursive; font-size: 2em; display: block; }
+  .tl-age { font-size: 0.75em; font-weight: 800; opacity: 0.8; margin-top: 2px; display: block; }
+  .tl-name { font-size: 0.8em; margin-top: 4px; font-weight: 700; }
+  .tl1 { background: var(--f1l); color: var(--f1b); }
+  .tl2 { background: var(--f2l); color: var(--f2b); }
+  .tl3 { background: var(--f3l); color: var(--f3b); }
+  .tl4 { background: var(--f4l); color: var(--f4b); }
+  .tl5 { background: var(--f5l); color: var(--f5b); }
+  .tl6 { background: var(--f6l); color: var(--f6b); }
+
+  /* MAIN */
+  main { max-width: 1100px; margin: 0 auto; padding: 32px 20px 60px; }
+
+  /* PHASE SECTION */
+  .phase { margin-bottom: 56px; }
+  .phase-header {
+    border-radius: var(--radius) var(--radius) 0 0;
+    padding: 24px 32px; color: white; display: flex; align-items: center; gap: 20px;
+  }
+  .phase-emoji { font-size: 3em; }
+  .phase-title h2 { font-family: 'Fredoka One', cursive; font-size: 1.9em; line-height: 1.1; }
+  .phase-title .phase-age { font-size: 1em; opacity: 0.9; font-weight: 700; }
+  .phase-body {
+    background: white; border-radius: 0 0 var(--radius) var(--radius);
+    box-shadow: var(--shadow); padding: 28px;
+  }
+
+  /* MILESTONE BOX */
+  .milestone {
+    border-radius: 12px; padding: 16px 20px; margin-bottom: 24px;
+    display: flex; align-items: flex-start; gap: 14px;
+  }
+  .milestone-icon { font-size: 1.8em; flex-shrink: 0; }
+  .milestone h3 { font-size: 0.95em; font-weight: 800; margin-bottom: 4px; }
+  .milestone p { font-size: 0.88em; line-height: 1.5; }
+
+  /* SECTION LABEL */
+  .section-label {
+    font-size: 0.72em; font-weight: 800; letter-spacing: 1.5px;
+    text-transform: uppercase; color: var(--muted); margin: 20px 0 10px;
+  }
+
+  /* CATEGORY GRID */
+  .cat-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 14px; margin-bottom: 20px; }
+  .cat-card {
+    border-radius: 12px; padding: 14px 16px; border: 2px solid transparent;
+    transition: transform 0.15s, box-shadow 0.15s;
+  }
+  .cat-card:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(0,0,0,0.1); }
+  .cat-card .cat-header { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; }
+  .cat-card .cat-icon { font-size: 1.4em; }
+  .cat-card .cat-name { font-weight: 800; font-size: 0.9em; }
+  .cat-card .cat-badge {
+    font-size: 0.68em; font-weight: 800; padding: 2px 8px; border-radius: 20px;
+    margin-left: auto; white-space: nowrap;
+  }
+  .badge-core { background: #FFE8EE; color: #E5527F; }
+  .badge-comp { background: #EEF5FF; color: #2873E0; }
+  .badge-adv  { background: #F3EEFF; color: #6340A8; }
+  .cat-card .words { font-size: 0.82em; line-height: 1.7; color: #444; }
+  .cat-card .words strong { color: var(--text); }
+
+  /* BOTTOM ROW: Phrasal + Songs + Room */
+  .bottom-row { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 14px; margin-top: 4px; }
+  @media (max-width: 700px) { .bottom-row { grid-template-columns: 1fr; } }
+
+  .info-box { border-radius: 12px; padding: 16px 18px; }
+  .info-box h4 { font-size: 0.78em; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 10px; }
+  .info-box ul { list-style: none; }
+  .info-box li { font-size: 0.84em; padding: 3px 0; }
+  .info-box li::before { content: "→ "; opacity: 0.6; font-weight: 700; }
+  .pv-pill {
+    display: inline-block; background: rgba(255,255,255,0.7); border-radius: 20px;
+    padding: 3px 10px; margin: 2px; font-size: 0.8em; font-weight: 700;
+    border: 1.5px solid rgba(0,0,0,0.1);
+  }
+  .song-item { display: flex; align-items: center; gap: 6px; font-size: 0.84em; padding: 2px 0; }
+  .song-item::before { content: "🎵 "; }
+
+  /* PHASE COLORS */
+  .f1 .phase-header { background: linear-gradient(135deg, var(--f1), #FF8FB3); }
+  .f1 .milestone { background: var(--f1l); }
+  .f1 .milestone h3 { color: var(--f1b); }
+  .f1 .cat-card { background: var(--f1l); border-color: rgba(255,107,157,0.2); }
+  .f1 .cat-name { color: var(--f1b); }
+  .f1 .info-box { background: var(--f1l); }
+  .f1 .info-box h4 { color: var(--f1b); }
+  .f1 .pv-pill { border-color: var(--f1); color: var(--f1b); }
+
+  .f2 .phase-header { background: linear-gradient(135deg, var(--f2), #FFB56B); }
+  .f2 .milestone { background: var(--f2l); }
+  .f2 .milestone h3 { color: var(--f2b); }
+  .f2 .cat-card { background: var(--f2l); border-color: rgba(255,154,60,0.2); }
+  .f2 .cat-name { color: var(--f2b); }
+  .f2 .info-box { background: var(--f2l); }
+  .f2 .info-box h4 { color: var(--f2b); }
+  .f2 .pv-pill { border-color: var(--f2); color: var(--f2b); }
+
+  .f3 .phase-header { background: linear-gradient(135deg, #E8B400, #F5CA35); }
+  .f3 .milestone { background: var(--f3l); }
+  .f3 .milestone h3 { color: var(--f3b); }
+  .f3 .cat-card { background: var(--f3l); border-color: rgba(232,180,0,0.25); }
+  .f3 .cat-name { color: var(--f3b); }
+  .f3 .info-box { background: var(--f3l); }
+  .f3 .info-box h4 { color: var(--f3b); }
+  .f3 .pv-pill { border-color: var(--f3); color: var(--f3b); }
+
+  .f4 .phase-header { background: linear-gradient(135deg, var(--f4), #5DD882); }
+  .f4 .milestone { background: var(--f4l); }
+  .f4 .milestone h3 { color: var(--f4b); }
+  .f4 .cat-card { background: var(--f4l); border-color: rgba(61,191,107,0.2); }
+  .f4 .cat-name { color: var(--f4b); }
+  .f4 .info-box { background: var(--f4l); }
+  .f4 .info-box h4 { color: var(--f4b); }
+  .f4 .pv-pill { border-color: var(--f4); color: var(--f4b); }
+
+  .f5 .phase-header { background: linear-gradient(135deg, var(--f5), #74AFFF); }
+  .f5 .milestone { background: var(--f5l); }
+  .f5 .milestone h3 { color: var(--f5b); }
+  .f5 .cat-card { background: var(--f5l); border-color: rgba(77,150,255,0.2); }
+  .f5 .cat-name { color: var(--f5b); }
+  .f5 .info-box { background: var(--f5l); }
+  .f5 .info-box h4 { color: var(--f5b); }
+  .f5 .pv-pill { border-color: var(--f5); color: var(--f5b); }
+
+  .f6 .phase-header { background: linear-gradient(135deg, var(--f6), #A07ED6); }
+  .f6 .milestone { background: var(--f6l); }
+  .f6 .milestone h3 { color: var(--f6b); }
+  .f6 .cat-card { background: var(--f6l); border-color: rgba(132,94,194,0.2); }
+  .f6 .cat-name { color: var(--f6b); }
+  .f6 .info-box { background: var(--f6l); }
+  .f6 .info-box h4 { color: var(--f6b); }
+  .f6 .pv-pill { border-color: var(--f6); color: var(--f6b); }
+
+  /* LEGEND */
+  .legend {
+    display: flex; gap: 20px; flex-wrap: wrap; background: white;
+    padding: 16px 24px; border-radius: var(--radius); box-shadow: var(--shadow);
+    margin-bottom: 32px; align-items: center;
+  }
+  .legend-title { font-weight: 800; font-size: 0.85em; color: var(--muted); margin-right: 6px; }
+  .legend-item { display: flex; align-items: center; gap: 6px; font-size: 0.82em; }
+
+  /* RESPONSIVE */
+  @media (max-width: 600px) {
+    .hero h1 { font-size: 2.2em; }
+    .cat-grid { grid-template-columns: 1fr 1fr; }
+    .phase-header { padding: 18px 20px; }
+    .phase-body { padding: 18px 16px; }
+  }
+
+  /* PHRASAL VERB ENRICHED */
+  .pv-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 8px; margin-bottom: 20px; }
+  .pv-item { padding: 10px 13px; border-radius: 10px; border: 1.5px solid rgba(0,0,0,0.08); }
+  .pv-verb { font-weight: 800; font-size: 0.9em; display: block; margin-bottom: 3px; }
+  .pv-ex { font-size: 0.78em; font-style: italic; color: #666; }
+
+  /* GRAMMAR SECTION */
+  .grammar-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(255px, 1fr)); gap: 12px; margin-bottom: 20px; }
+  .grammar-card { border-radius: 12px; padding: 14px 16px; border: 2px solid transparent; }
+  .grammar-tag { font-size: 0.68em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.2px; padding: 2px 9px; border-radius: 20px; display: inline-block; margin-bottom: 8px; }
+  .grammar-desc { font-size: 0.82em; margin-bottom: 6px; line-height: 1.45; color: #555; }
+  .grammar-exs { font-size: 0.79em; font-style: italic; color: #333; line-height: 1.75; }
+
+  .f1 .pv-item,.f1 .grammar-card { background: var(--f1l); border-color: rgba(255,107,157,0.2); }
+  .f1 .pv-verb,.f1 .grammar-tag { color: var(--f1b); background: rgba(255,107,157,0.12); }
+  .f2 .pv-item,.f2 .grammar-card { background: var(--f2l); border-color: rgba(255,154,60,0.2); }
+  .f2 .pv-verb,.f2 .grammar-tag { color: var(--f2b); background: rgba(255,154,60,0.12); }
+  .f3 .pv-item,.f3 .grammar-card { background: var(--f3l); border-color: rgba(232,180,0,0.2); }
+  .f3 .pv-verb,.f3 .grammar-tag { color: var(--f3b); background: rgba(232,180,0,0.12); }
+  .f4 .pv-item,.f4 .grammar-card { background: var(--f4l); border-color: rgba(61,191,107,0.2); }
+  .f4 .pv-verb,.f4 .grammar-tag { color: var(--f4b); background: rgba(61,191,107,0.12); }
+  .f5 .pv-item,.f5 .grammar-card { background: var(--f5l); border-color: rgba(77,150,255,0.2); }
+  .f5 .pv-verb,.f5 .grammar-tag { color: var(--f5b); background: rgba(77,150,255,0.12); }
+  .f6 .pv-item,.f6 .grammar-card { background: var(--f6l); border-color: rgba(132,94,194,0.2); }
+  .f6 .pv-verb,.f6 .grammar-tag { color: var(--f6b); background: rgba(132,94,194,0.12); }
+
+  /* GLOBAL GUIDE SECTION */
+  .guide-section { margin-bottom: 40px; }
+  .guide-header { font-family: 'Fredoka One', cursive; font-size: 1.5em; color: var(--text); margin-bottom: 18px; text-align: center; }
+  .guide-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  @media (max-width: 700px) { .guide-cards { grid-template-columns: 1fr; } }
+  .guide-card { border-radius: var(--radius); padding: 22px 26px; box-shadow: var(--shadow); background: white; }
+  .guide-card h3 { font-family: 'Fredoka One', cursive; font-size: 1.15em; margin-bottom: 10px; }
+  .guide-card p { font-size: 0.85em; line-height: 1.6; color: #555; margin-bottom: 10px; }
+  .guide-card ul { list-style: none; margin-bottom: 10px; }
+  .guide-card li { font-size: 0.84em; padding: 4px 0; line-height: 1.5; }
+  .guide-card li::before { content: "→ "; opacity: 0.6; font-weight: 700; }
+  .guide-card .callout { border-radius: 8px; padding: 10px 14px; margin-top: 8px; font-size: 0.82em; font-weight: 600; line-height: 1.5; }
+  .guide-card .c-pink  { background: #FFF0F6; color: #E5527F; }
+  .guide-card .c-blue  { background: #EEF5FF; color: #2873E0; }
+  .guide-card .c-green { background: #EDFBF3; color: #2A9A52; }
+  .guide-card .c-red   { background: #FFF0F0; color: #CC3333; }
+
+  /* DETAILS GRID (per-phase practical guide) */
+  .details-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; margin-top: 4px; }
+  .detail-card { border-radius: 12px; padding: 14px 17px; border: 2px solid transparent; }
+  .detail-card h4 { font-size: 0.76em; font-weight: 800; text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 10px; }
+  .detail-card ul { list-style: none; }
+  .detail-card li { font-size: 0.82em; padding: 3px 0; line-height: 1.5; }
+  .detail-card li::before { content: "→ "; opacity: 0.5; font-weight: 700; }
+  .detail-card .ex { font-size: 0.78em; font-style: italic; color: #444; margin-top: 6px; line-height: 1.7; }
+  .transition-bar { border-radius: 12px; padding: 14px 20px; margin-top: 14px; border: 2px dashed; display: flex; gap: 14px; align-items: flex-start; }
+  .transition-bar .tb-icon { font-size: 1.5em; flex-shrink: 0; }
+  .transition-bar h4 { font-size: 0.76em; font-weight: 800; text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 8px; }
+  .transition-bar ul { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; }
+  .transition-bar li { font-size: 0.8em; background: rgba(255,255,255,0.65); border-radius: 20px; padding: 3px 11px; border: 1px solid rgba(0,0,0,0.1); }
+  .f1 .detail-card { background: var(--f1l); border-color: rgba(255,107,157,0.2); }
+  .f1 .detail-card h4 { color: var(--f1b); }
+  .f1 .transition-bar { background: var(--f1l); border-color: var(--f1b); }
+  .f1 .transition-bar h4 { color: var(--f1b); }
+  .f2 .detail-card { background: var(--f2l); border-color: rgba(255,154,60,0.2); }
+  .f2 .detail-card h4 { color: var(--f2b); }
+  .f2 .transition-bar { background: var(--f2l); border-color: var(--f2b); }
+  .f2 .transition-bar h4 { color: var(--f2b); }
+  .f3 .detail-card { background: var(--f3l); border-color: rgba(232,180,0,0.2); }
+  .f3 .detail-card h4 { color: var(--f3b); }
+  .f3 .transition-bar { background: var(--f3l); border-color: var(--f3b); }
+  .f3 .transition-bar h4 { color: var(--f3b); }
+  .f4 .detail-card { background: var(--f4l); border-color: rgba(61,191,107,0.2); }
+  .f4 .detail-card h4 { color: var(--f4b); }
+  .f4 .transition-bar { background: var(--f4l); border-color: var(--f4b); }
+  .f4 .transition-bar h4 { color: var(--f4b); }
+  .f5 .detail-card { background: var(--f5l); border-color: rgba(77,150,255,0.2); }
+  .f5 .detail-card h4 { color: var(--f5b); }
+  .f5 .transition-bar { background: var(--f5l); border-color: var(--f5b); }
+  .f5 .transition-bar h4 { color: var(--f5b); }
+  .f6 .detail-card { background: var(--f6l); border-color: rgba(132,94,194,0.2); }
+  .f6 .detail-card h4 { color: var(--f6b); }
+  .f6 .transition-bar { background: var(--f6l); border-color: var(--f6b); }
+  .f6 .transition-bar h4 { color: var(--f6b); }
+
+  /* FOOTER */
+  .footer {
+    background: linear-gradient(135deg, #FF6B9D 0%, #845EC2 100%);
+    color: white; text-align: center; padding: 32px 24px;
+  }
+  .footer h2 { font-family: 'Fredoka One', cursive; font-size: 1.8em; margin-bottom: 10px; }
+  .footer p { opacity: 0.9; max-width: 500px; margin: 0 auto; font-size: 0.95em; }
+
+  /* RULES BOX */
+  .rules-box {
+    background: linear-gradient(135deg, #2D2D2D 0%, #444 100%);
+    color: white; border-radius: var(--radius); padding: 28px 32px; margin-bottom: 40px;
+  }
+  .rules-box h3 { font-family: 'Fredoka One', cursive; font-size: 1.5em; margin-bottom: 16px; }
+  .rules-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  @media (max-width: 600px) { .rules-grid { grid-template-columns: 1fr; } }
+  .rule-item { background: rgba(255,255,255,0.1); border-radius: 10px; padding: 12px 16px; }
+  .rule-item strong { display: block; font-size: 0.9em; margin-bottom: 4px; }
+  .rule-item span { font-size: 0.82em; opacity: 0.85; }
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <h1>🗺️ Plano Mestre — Amy Bilingue</h1>
+  <p>Guia completo do vocabulário em inglês para cada fase do desenvolvimento da Amy. Baseado em ciência bilíngue + O Manual do Bebê Bilíngue.</p>
+  <div class="subtitle">Fase 1 (0m) → Fase 6 (4 anos) · 1.000+ palavras · 6 fases · 1 cômodo por fase</div>
+</div>
+
+<!-- TIMELINE -->
+<div class="timeline-wrap">
+  <div class="timeline-inner">
+    <div class="tl-block tl1">
+      <span class="tl-num">1️⃣</span>
+      <span class="tl-age">0 – 6 meses</span>
+      <div class="tl-name">Recém-Nascida</div>
+    </div>
+    <div class="tl-block tl2">
+      <span class="tl-num">2️⃣</span>
+      <span class="tl-age">6 – 12 meses</span>
+      <div class="tl-name">Bebê Exploradora</div>
+    </div>
+    <div class="tl-block tl3">
+      <span class="tl-num">3️⃣</span>
+      <span class="tl-age">12 – 18 meses</span>
+      <div class="tl-name">Primeiras Palavras</div>
+    </div>
+    <div class="tl-block tl4">
+      <span class="tl-num">4️⃣</span>
+      <span class="tl-age">18 – 24 meses</span>
+      <div class="tl-name">Explosão Vocabular</div>
+    </div>
+    <div class="tl-block tl5">
+      <span class="tl-num">5️⃣</span>
+      <span class="tl-age">24 – 36 meses</span>
+      <div class="tl-name">Frases & Histórias</div>
+    </div>
+    <div class="tl-block tl6">
+      <span class="tl-num">6️⃣</span>
+      <span class="tl-age">3 – 4 anos</span>
+      <div class="tl-name">Pré-Escola</div>
+    </div>
+  </div>
+</div>
+
+<!-- MAIN -->
+<main>
+
+<!-- LEGEND -->
+<div class="legend">
+  <span class="legend-title">LEGENDA:</span>
+  <div class="legend-item"><span class="cat-badge badge-core">CORE</span> Prioridade máxima — use todos os dias</div>
+  <div class="legend-item"><span class="cat-badge badge-comp">COMPLEMENTAR</span> Introduza quando surgir contexto</div>
+  <div class="legend-item"><span class="cat-badge badge-adv">AVANÇADO</span> Enriqueça à medida que ela cresce</div>
+</div>
+
+<!-- GLOBAL GUIDES -->
+<div class="guide-section">
+  <h2 class="guide-header">📌 Guias Globais OPOL</h2>
+  <div class="guide-cards">
+
+    <div class="guide-card">
+      <h3>⏱️ Rastreamento do Input</h3>
+      <p>Pesquisadores de bilinguismo (Pearson, Döpke) estabelecem um mínimo de <strong>20-23% das horas acordadas</strong> na língua minoritária para que o bilinguismo se consolide. Abaixo disso, a língua não avança.</p>
+      <ul>
+        <li>Bebê (~14h acordada/dia) → mínimo de <strong>2,8-3,2h de inglês/dia</strong></li>
+        <li>Toddler (~12h acordada) → mínimo de <strong>2,4-2,8h/dia</strong></li>
+        <li>Pré-escola (~13h acordada) → mínimo de <strong>2,6-3h/dia</strong></li>
+        <li>Cada momento que você está com ela = input em inglês</li>
+        <li>Semana curta? Compense dobrando nos fins de semana</li>
+        <li>Contar as horas que você ESTÁ com ela — não as horas que "tentou" falar</li>
+      </ul>
+      <div class="callout c-blue">Regra prática: se você está com ela, fala inglês. Sem pausas, sem exceções. O input precisa ser previsível para o cérebro dela criar o sistema.</div>
+    </div>
+
+    <div class="guide-card">
+      <h3>🔀 Code-Switching — Como Lidar</h3>
+      <p>Amy vai misturar português e inglês na mesma frase. Isso é <strong>normal, saudável e cognitivamente sofisticado</strong> — não é confusão. É evidência de que os dois sistemas estão ativos.</p>
+      <ul>
+        <li><strong>NUNCA corrija diretamente</strong> — inibe a fala e cria ansiedade</li>
+        <li>Sempre <strong>expanda e modele</strong> de volta a forma correta em inglês</li>
+        <li>Ela: "Quero water" → você: "You want water? Here's your water!"</li>
+        <li>Ela: "The cachorro is big!" → você: "Yes! The dog is SO big!"</li>
+        <li>Começa tipicamente aos 18-24m (Fase 4) e reduz naturalmente aos 4-5 anos</li>
+        <li>A língua dominante (PT) vai "vazar" mais — é esperado e normal</li>
+      </ul>
+      <div class="callout c-red">⚠️ Se ela <em>recusar completamente</em> o inglês por mais de 2 semanas seguidas, aumente o input (mais tempo juntos, mídia, livros) e consulte um especialista em bilinguismo.</div>
+      <div class="callout c-green" style="margin-top:8px;">✅ Code-switching diminui naturalmente. A separação dos sistemas se completa por volta dos 5-6 anos.</div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════ -->
+<!-- FASE 1: 0-6 MESES -->
+<!-- ═══════════════════════════════════════════════════════ -->
+<div class="phase f1" id="fase1">
+  <div class="phase-header">
+    <div class="phase-emoji">👶</div>
+    <div class="phase-title">
+      <h2>Fase 1 — Recém-Nascida</h2>
+      <div class="phase-age">0 a 6 meses · Guia detalhado já criado ✅</div>
+    </div>
+  </div>
+  <div class="phase-body">
+    <div class="milestone">
+      <div class="milestone-icon">🧠</div>
+      <div>
+        <h3>O que acontece no cérebro</h3>
+        <p>Amy está mapeando os sons do inglês. Cada vez que você fala, neurônios se conectam. Ela ainda não fala, mas absorve ritmo, entonação e padrões sonoros — esse é o alicerce de tudo. Aproveite CADA momento de rotina para narrar em voz alta. Quantidade de exposição importa muito aqui.</p>
+      </div>
+    </div>
+
+    <div class="section-label">📚 Categorias Vocabulares — Fase 1</div>
+    <div class="cat-grid">
+      <div class="cat-card">
+        <div class="cat-header">
+          <span class="cat-icon">🌅</span>
+          <span class="cat-name">Manhã & Acordar</span>
+          <span class="cat-badge badge-core">CORE</span>
+        </div>
+        <div class="words"><strong>Good morning! · Rise and shine! · Wakey wakey! · Look who's awake! · Did you sleep well? · It's a brand new day!</strong></div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-header">
+          <span class="cat-icon">🍼</span>
+          <span class="cat-name">Alimentação</span>
+          <span class="cat-badge badge-core">CORE</span>
+        </div>
+        <div class="words"><strong>Are you hungry? · It's feeding time! · Here comes the milk! · Is that yummy? · Let's burp! · You ate so well!</strong></div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-header">
+          <span class="cat-icon">👶</span>
+          <span class="cat-name">Troca de Fralda</span>
+          <span class="cat-badge badge-core">CORE</span>
+        </div>
+        <div class="words"><strong>Let's change your diaper! · Dirty diaper! · Let me clean you up · All clean! · Doesn't that feel better? · You're all fresh!</strong></div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-header">
+          <span class="cat-icon">🛁</span>
+          <span class="cat-name">Banho</span>
+          <span class="cat-badge badge-core">CORE</span>
+        </div>
+        <div class="words"><strong>Bath time! · Is the water warm? · Let's wash your hair · Almost done! · You smell so good! · Let me dry you off!</strong></div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-header">
+          <span class="cat-icon">😴</span>
+          <span class="cat-name">Hora de Dormir</span>
+          <span class="cat-badge badge-core">CORE</span>
+        </div>
+        <div class="words"><strong>It's nap time! · Time to sleep, my love · Close your little eyes · Sweet dreams! · Sleep tight · I'll be right here</strong></div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-header">
+          <span class="cat-icon">😢</span>
+          <span class="cat-name">Consolar</span>
+          <span class="cat-badge badge-core">CORE</span>
+        </div>
+        <div class="words"><strong>What's wrong, baby? · It's okay, I'm here · Don't cry · Daddy's got you · Everything is going to be okay</strong></div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-header">
+          <span class="cat-icon">🎮</span>
+          <span class="cat-name">Brincar & Estimular</span>
+          <span class="cat-badge badge-core">CORE</span>
+        </div>
+        <div class="words"><strong>Look at this! · Peek-a-boo! · Where's Amy? There she is! · You're so smart! · Shake, shake, shake!</strong></div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-header">
+          <span class="cat-icon">❤️</span>
+          <span class="cat-name">Carinho & Afeto</span>
+          <span class="cat-badge badge-core">CORE</span>
+        </div>
+        <div class="words"><strong>I love you so much · You're my favorite girl · You're so beautiful · Give me a hug! · You make me so happy</strong></div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-header">
+          <span class="cat-icon">🛏️</span>
+          <span class="cat-name">Itens do Bebê</span>
+          <span class="cat-badge badge-core">CORE</span>
+        </div>
+        <div class="words"><strong>crib · mobile · changing table · pacifier/paci · rattle · stroller · blanket · teddy bear · monitor · night light</strong></div>
+      </div>
+    </div>
+
+    <div class="section-label">💪 Phrasal Verbs — Fase 1</div>
+    <div class="pv-grid">
+      <div class="pv-item"><span class="pv-verb">pick up</span><span class="pv-ex">"I'm picking you up, sweetheart!"</span></div>
+      <div class="pv-item"><span class="pv-verb">put down</span><span class="pv-ex">"Let me put you down for a second."</span></div>
+      <div class="pv-item"><span class="pv-verb">wake up</span><span class="pv-ex">"Good morning! Time to wake up!"</span></div>
+      <div class="pv-item"><span class="pv-verb">calm down</span><span class="pv-ex">"Shhh... it's okay. Calm down, baby."</span></div>
+      <div class="pv-item"><span class="pv-verb">wrap up</span><span class="pv-ex">"Let's wrap you up nice and warm!"</span></div>
+      <div class="pv-item"><span class="pv-verb">hold on</span><span class="pv-ex">"Hold on, Daddy's coming!"</span></div>
+      <div class="pv-item"><span class="pv-verb">look up</span><span class="pv-ex">"Look up! Do you see the mobile?"</span></div>
+    </div>
+
+    <div class="section-label">🧠 Gramática Contextual — Fase 1</div>
+    <div class="grammar-grid">
+      <div class="grammar-card">
+        <span class="grammar-tag">Narração Contínua</span>
+        <div class="grammar-desc">Descreva tudo que está fazendo — como um locutor esportivo. O cérebro dela mapeia sons a contextos ainda antes de entender palavras.</div>
+        <div class="grammar-exs">"I'm changing your diaper now." · "Now I'm putting on your onesie!" · "Daddy is washing your hair."</div>
+      </div>
+      <div class="grammar-card">
+        <span class="grammar-tag">Tom &amp; Ritmo</span>
+        <div class="grammar-desc">Não é o significado — é a melodia. Varie o tom: sussurre, exclame, pergunte. Bilíngues reconhecem ritmos diferentes já no útero.</div>
+        <div class="grammar-exs">Tom suave para dormir · Tom animado para brincar · Tom ascendente para perguntas · "Oh no! Uh oh! Yay!"</div>
+      </div>
+      <div class="grammar-card">
+        <span class="grammar-tag">Frases-Âncora</span>
+        <div class="grammar-desc">Mesmas frases, todo dia, nos mesmos momentos. Isso cria "slots" neurais para o inglês — ela vai antecipar as palavras antes de entender.</div>
+        <div class="grammar-exs">"Good morning, sunshine!" · "All done!" · "Here we go!" · "So cozy!" · "I love you so much!"</div>
+      </div>
+    </div>
+
+    <div class="bottom-row">
+      <div class="info-box">
+        <h4>🎵 Músicas Essenciais</h4>
+        <div class="song-item">Twinkle Twinkle Little Star</div>
+        <div class="song-item">Row, Row, Row Your Boat</div>
+        <div class="song-item">You Are My Sunshine</div>
+        <div class="song-item">Hush Little Baby</div>
+        <div class="song-item">Wheels on the Bus</div>
+        <div class="song-item">If You're Happy and You Know It</div>
+      </div>
+      <div class="info-box">
+        <h4>🏠 Cômodo da Fase 1</h4>
+        <ul>
+          <li>crib (berço)</li>
+          <li>mobile (móbile)</li>
+          <li>changing table (fraldário)</li>
+          <li>rocking chair (cadeira de balanço)</li>
+          <li>blanket (cobertor)</li>
+          <li>dresser (cômoda)</li>
+          <li>wardrobe (guarda-roupa)</li>
+          <li>rug (tapete)</li>
+          <li>shelf (prateleira)</li>
+        </ul>
+      </div>
+      <div class="info-box">
+        <h4>⭐ Regra de Ouro</h4>
+        <ul>
+          <li>Fale SEMPRE em inglês com ela</li>
+          <li>Narre tudo que está fazendo</li>
+          <li>Repita as mesmas frases</li>
+          <li>Tom de voz é tão importante quanto as palavras</li>
+          <li>Imperfeito > silêncio</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="section-label">📋 Guia Prático — Fase 1</div>
+    <div class="details-grid">
+      <div class="detail-card">
+        <h4>📺 Mídia em Inglês</h4>
+        <ul>
+          <li>SEM telas — AAP recomenda 0 telas antes dos 18m</li>
+          <li>✅ Músicas em inglês pelo alto-falante durante rotinas</li>
+          <li>✅ Videochamada com família em inglês conta como input</li>
+          <li>Sua voz é o melhor input — ela te prefere a qualquer tela</li>
+        </ul>
+      </div>
+      <div class="detail-card">
+        <h4>💗 Linguagem Emocional</h4>
+        <div class="ex">"I know, I know — you're upset. It's okay, I'm here." · "You're SO happy right now! Look at that smile!" · "You're tired, aren't you? Let's rest." · "Shh... it's okay. Daddy's got you."</div>
+      </div>
+      <div class="detail-card">
+        <h4>💬 Como Gerar Input</h4>
+        <ul>
+          <li>Narre tudo que você faz como um locutor esportivo</li>
+          <li>Pause 3 segundos após falar — ela "responde" com expressão</li>
+          <li>Mesmas frases, todo dia, no mesmo contexto</li>
+          <li>Tom de voz > vocabulário nessa fase</li>
+        </ul>
+      </div>
+    </div>
+    <div class="transition-bar">
+      <div class="tb-icon">✅</div>
+      <div>
+        <h4>Pronta para a Fase 2 quando...</h4>
+        <ul>
+          <li>Balbucia de volta (ma-ma, da-da)</li>
+          <li>Vira a cabeça para a sua voz</li>
+          <li>Reconhece o próprio nome</li>
+          <li>Sorriso intencional e social</li>
+          <li>Segue objetos com os olhos</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════ -->
+<!-- FASE 2: 6-12 MESES -->
+<!-- ═══════════════════════════════════════════════════════ -->
+<div class="phase f2" id="fase2">
+  <div class="phase-header">
+    <div class="phase-emoji">🌱</div>
+    <div class="phase-title">
+      <h2>Fase 2 — Bebê Exploradora</h2>
+      <div class="phase-age">6 a 12 meses · ~10-50 palavras receptivas · Primeiros sons intencionais</div>
+    </div>
+  </div>
+  <div class="phase-body">
+    <div class="milestone">
+      <div class="milestone-icon">🧠</div>
+      <div>
+        <h3>O que acontece no desenvolvimento</h3>
+        <p>Amy senta, engatinha, segura objetos e começa a balbuciar com intenção (mamama, bababa). Ela responde ao próprio nome, olha para onde você aponta e imita gestos como dar tchau. Adora animais — os sons dos bichinhos são as primeiras "palavras" que muitos bebês tentam reproduzir. Agora é hora de nomear tudo que ela toca e vê.</p>
+      </div>
+    </div>
+
+    <div class="section-label">📚 Categorias Vocabulares — Fase 2</div>
+    <div class="cat-grid">
+      <div class="cat-card">
+        <div class="cat-header">
+          <span class="cat-icon">🐱</span>
+          <span class="cat-name">Primeiros Animais</span>
+          <span class="cat-badge badge-core">CORE</span>
+        </div>
+        <div class="words">dog (woof) · cat (meow) · cow (moo) · duck (quack) · bird (tweet) · sheep (baa) · horse (neigh) · pig (oink) · fish · chick (chick-chick)</div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-header">
+          <span class="cat-icon">🤸</span>
+          <span class="cat-name">Partes do Corpo (básicas)</span>
+          <span class="cat-badge badge-core">CORE</span>
+        </div>
+        <div class="words">head · eyes · ears · nose · mouth · hands · arms · tummy/belly · legs · feet · fingers · toes</div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-header">
+          <span class="cat-icon">🍼</span>
+          <span class="cat-name">Itens do Bebê (expand.)</span>
+          <span class="cat-badge badge-core">CORE</span>
+        </div>
+        <div class="words">bib · bottle · formula · high chair · sippy cup · car seat · teething ring · wipes · ointment · cotton balls · soft toy</div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-header">
+          <span class="cat-icon">👋</span>
+          <span class="cat-name">Ações & Gestos</span>
+          <span class="cat-badge badge-core">CORE</span>
+        </div>
+        <div class="words">clap · wave · shake · touch · look · listen · smile · laugh · crawl · sit · stand · open · close · point</div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-header">
+          <span class="cat-icon">🎨</span>
+          <span class="cat-name">Primeiras Cores</span>
+          <span class="cat-badge badge-comp">COMPLEMENTAR</span>
+        </div>
+        <div class="words">red · blue · yellow · green · white · black — Use em contexto: "Look at the <strong>red</strong> ball! · Here's your <strong>blue</strong> cup!"</div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-header">
+          <span class="cat-icon">📍</span>
+          <span class="cat-name">Localização (básica)</span>
+          <span class="cat-badge badge-comp">COMPLEMENTAR</span>
+        </div>
+        <div class="words">up · down · in · out · here · there — "The ball is <strong>in</strong> the box! · Come <strong>here</strong>! · Look <strong>up</strong>!"</div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-header">
+          <span class="cat-icon">🛁</span>
+          <span class="cat-name">Banheiro (cômodo)</span>
+          <span class="cat-badge badge-core">CORE</span>
+        </div>
+        <div class="words">bathtub · shampoo · soap · towel · mirror · sink · faucet/tap · comb · hair brush · toothbrush</div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-header">
+          <span class="cat-icon">🎵</span>
+          <span class="cat-name">Instrumentos (first sounds)</span>
+          <span class="cat-badge badge-comp">COMPLEMENTAR</span>
+        </div>
+        <div class="words">drum · rattle · bell · xylophone · tambourine · maracas — sons de percussão chamam muito a atenção dos bebês!</div>
+      </div>
+    </div>
+
+    <div class="section-label">💪 Phrasal Verbs — Fase 2</div>
+    <div class="pv-grid">
+      <div class="pv-item"><span class="pv-verb">sit up</span><span class="pv-ex">"Can you sit up? Good girl!"</span></div>
+      <div class="pv-item"><span class="pv-verb">lie down</span><span class="pv-ex">"Time to lie down for your nap."</span></div>
+      <div class="pv-item"><span class="pv-verb">come here</span><span class="pv-ex">"Come here, baby! Come to Daddy!"</span></div>
+      <div class="pv-item"><span class="pv-verb">look at</span><span class="pv-ex">"Look at the doggy! Look at it!"</span></div>
+      <div class="pv-item"><span class="pv-verb">point to</span><span class="pv-ex">"Point to your nose! Where's your nose?"</span></div>
+      <div class="pv-item"><span class="pv-verb">put in / take out</span><span class="pv-ex">"Put it in the box! Now take it out!"</span></div>
+    </div>
+
+    <div class="section-label">🧠 Gramática Contextual — Fase 2</div>
+    <div class="grammar-grid">
+      <div class="grammar-card">
+        <span class="grammar-tag">Imperativo Simples</span>
+        <div class="grammar-desc">Comandos curtos + gestos. Amy ainda não fala, mas EXECUTA. Essa é a primeira gramática real que ela vai processar.</div>
+        <div class="grammar-exs">"Come here!" · "Wave bye-bye!" · "Clap your hands!" · "Touch your nose!" · "Look!"</div>
+      </div>
+      <div class="grammar-card">
+        <span class="grammar-tag">Presente Contínuo (ela)</span>
+        <div class="grammar-desc">Narre as ações DELA em tempo real. Ela começa a mapear "you" com as sensações que sente no próprio corpo.</div>
+        <div class="grammar-exs">"You're crawling so fast!" · "Amy is clapping!" · "You're laughing — so funny!" · "You're eating!"</div>
+      </div>
+      <div class="grammar-card">
+        <span class="grammar-tag">Perguntas Yes/No</span>
+        <div class="grammar-desc">Faça perguntas que ela pode "responder" com gestos, expressão ou som. Aguarde 3 segundos — ela está processando.</div>
+        <div class="grammar-exs">"Are you hungry?" · "Do you want more?" · "Is that your bear?" · "Shall we read a book?"</div>
+      </div>
+    </div>
+
+    <div class="bottom-row">
+      <div class="info-box">
+        <h4>🎵 Músicas Essenciais</h4>
+        <div class="song-item">Head, Shoulders, Knees & Toes</div>
+        <div class="song-item">Old MacDonald Had a Farm</div>
+        <div class="song-item">If You're Happy & You Know It</div>
+        <div class="song-item">The Animal Sounds Song</div>
+        <div class="song-item">Clap Your Hands</div>
+        <div class="song-item">Open Shut Them</div>
+      </div>
+      <div class="info-box">
+        <h4>🏠 Cômodo da Fase 2</h4>
+        <ul>
+          <li>bathtub (banheira)</li>
+          <li>shampoo (xampu)</li>
+          <li>soap (sabonete)</li>
+          <li>towel (toalha)</li>
+          <li>mirror (espelho)</li>
+          <li>sink (pia)</li>
+          <li>toilet (vaso sanitário)</li>
+          <li>toothbrush (escova dental)</li>
+          <li>potty (penico)</li>
+        </ul>
+      </div>
+      <div class="info-box">
+        <h4>💡 Frases de Contexto</h4>
+        <ul>
+          <li>"Touch your belly!"</li>
+          <li>"The cat says meow!"</li>
+          <li>"Clap your hands!"</li>
+          <li>"Where's your nose?"</li>
+          <li>"Look at the red ball!"</li>
+          <li>"Put it in the box!"</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="section-label">📋 Guia Prático — Fase 2</div>
+    <div class="details-grid">
+      <div class="detail-card">
+        <h4>📺 Mídia em Inglês</h4>
+        <ul>
+          <li>Ainda evite telas — preferência total por áudio</li>
+          <li>✅ Playlists de nursery rhymes (Spotify / YouTube áudio)</li>
+          <li>✅ Baby Einstein áudio durante brincadeiras livres</li>
+          <li>Videochamada com família anglófona = input rico</li>
+        </ul>
+      </div>
+      <div class="detail-card">
+        <h4>💗 Linguagem Emocional</h4>
+        <div class="ex">"You're frustrated — it's so hard, I know!" · "Ow, that hurt! You're okay, you're okay." · "So excited! Look how happy you are!" · "Are you scared? I'm right here with you."</div>
+      </div>
+      <div class="detail-card">
+        <h4>💬 Starters de Input</h4>
+        <ul>
+          <li>Aponte e nomeie: "Look — a DOG! Dog!"</li>
+          <li>"Where's Daddy? THERE he is!" (peek-a-boo)</li>
+          <li>Imite os sons dela e espere ela repetir</li>
+          <li>"What's that?" — responda você mesmo após 3s</li>
+        </ul>
+      </div>
+    </div>
+    <div class="transition-bar">
+      <div class="tb-icon">✅</div>
+      <div>
+        <h4>Pronta para a Fase 3 quando...</h4>
+        <ul>
+          <li>1-3 palavras reconhecíveis (mesmo imperfeitas)</li>
+          <li>Acena tchau com intenção</li>
+          <li>Aponta para objetos que você nomeia</li>
+          <li>Imita sons e gestos simples</li>
+          <li>Entende "no" e para a ação</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════ -->
+<!-- FASE 3: 12-18 MESES -->
+<!-- ═══════════════════════════════════════════════════════ -->
+<div class="phase f3" id="fase3">
+  <div class="phase-header">
+    <div class="phase-emoji">🗣️</div>
+    <div class="phase-title">
+      <h2>Fase 3 — Primeiras Palavras</h2>
+      <div class="phase-age">12 a 18 meses · 10–50 palavras ativas · Primeiras palavras reais</div>
+    </div>
+  </div>
+  <div class="phase-body">
+    <div class="milestone">
+      <div class="milestone-icon">🧠</div>
+      <div>
+        <h3>O que acontece no desenvolvimento</h3>
+        <p>Amy começa a dizer as primeiras palavras com intenção — "mama", "dada", "no", "more", "up". Ela entende muito mais do que fala (vocabulário receptivo 3x maior). Aponta para coisas que quer, imita palavras que você faz. Em bilíngues, as primeiras palavras podem ser em qualquer língua — é completamente normal! Meta: 50 palavras combinadas (EN + PT) aos 18 meses.</p>
+      </div>
+    </div>
+
+    <div class="section-label">📚 Categorias Vocabulares — Fase 3</div>
+    <div class="cat-grid">
+      <div class="cat-card">
+        <div class="cat-header">
+          <span class="cat-icon">🥗</span>
+          <span class="cat-name">Primeiras Comidas</span>
+          <span class="cat-badge badge-core">CORE</span>
+        </div>
+        <div class="words">milk · water · juice · banana · apple · bread · egg · rice · chicken · cheese · yogurt · cereal · crackers · soup · pasta</div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-header">
+          <span class="cat-icon">👕</span>
+          <span class="cat-name">Roupas Básicas</span>
+          <span class="cat-badge badge-core">CORE</span>
+        </div>
+        <div class="words">shirt · pants · shoes · socks · hat · dress · jacket · pajamas · diaper · coat · sweater · boots · gloves</div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-header">
+          <span class="cat-icon">👨‍👩‍👧</span>
+          <span class="cat-name">Família</span>
+          <span class="cat-badge badge-core">CORE</span>
+        </div>
+        <div class="words">mommy/mom · daddy/dad · baby · grandma · grandpa · brother · sister · uncle · auntie · friend · cousin · godfather</div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-header">
+          <span class="cat-icon">🚗</span>
+          <span class="cat-name">Transporte (básico)</span>
+          <span class="cat-badge badge-core">CORE</span>
+        </div>
+        <div class="words">car · bus · bicycle/bike · truck · airplane · boat · train · fire truck · ambulance · stroller · school bus</div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-header">
+          <span class="cat-icon">🌳</span>
+          <span class="cat-name">Natureza (diária)</span>
+          <span class="cat-badge badge-core">CORE</span>
+        </div>
+        <div class="words">sun · rain · tree · flower · grass · sky · cloud · moon · star · wind · bird · rock · leaf · water · sand</div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-header">
+          <span class="cat-icon">🎯</span>
+          <span class="cat-name">Brinquedos</span>
+          <span class="cat-badge badge-core">CORE</span>
+        </div>
+        <div class="words">ball · blocks · doll · book · crayon · balloon · bubbles · puzzle · teddy bear · toy car · bucket · basket</div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-header">
+          <span class="cat-icon">🔴</span>
+          <span class="cat-name">Formas Básicas</span>
+          <span class="cat-badge badge-comp">COMPLEMENTAR</span>
+        </div>
+        <div class="words">circle · square · triangle · star · heart — Aponte formas no mundo real: "The wheel is a <strong>circle</strong>! · The window is a <strong>square</strong>!"</div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-header">
+          <span class="cat-icon">🛋️</span>
+          <span class="cat-name">Sala de Estar (cômodo)</span>
+          <span class="cat-badge badge-core">CORE</span>
+        </div>
+        <div class="words">couch/sofa · TV · remote · rug · cushion · coffee table · picture · window · door · clock · lamp</div>
+      </div>
+    </div>
+
+    <div class="section-label">💪 Phrasal Verbs — Fase 3</div>
+    <div class="pv-grid">
+      <div class="pv-item"><span class="pv-verb">put on</span><span class="pv-ex">"Let's put on your shoes! One, two!"</span></div>
+      <div class="pv-item"><span class="pv-verb">take off</span><span class="pv-ex">"Take off your hat — there you are!"</span></div>
+      <div class="pv-item"><span class="pv-verb">fall down</span><span class="pv-ex">"Uh oh, you fell down! Are you okay?"</span></div>
+      <div class="pv-item"><span class="pv-verb">get up</span><span class="pv-ex">"Get up, up, up! You can do it!"</span></div>
+      <div class="pv-item"><span class="pv-verb">come back</span><span class="pv-ex">"Come back here, please!"</span></div>
+      <div class="pv-item"><span class="pv-verb">run away</span><span class="pv-ex">"Don't run away! Wait for Daddy!"</span></div>
+      <div class="pv-item"><span class="pv-verb">throw away</span><span class="pv-ex">"Let's throw away the wrapper — in the bin!"</span></div>
+    </div>
+
+    <div class="section-label">🧠 Gramática Contextual — Fase 3</div>
+    <div class="grammar-grid">
+      <div class="grammar-card">
+        <span class="grammar-tag">Presente Contínuo (eu)</span>
+        <div class="grammar-desc">Descreva as suas próprias ações. Ela começa a entender que "I" é você e "you" é ela — base de toda a gramática futura.</div>
+        <div class="grammar-exs">"I'm cutting your apple." · "Daddy is cooking dinner." · "I'm putting on my shoes too!"</div>
+      </div>
+      <div class="grammar-card">
+        <span class="grammar-tag">Imperativo Expandido</span>
+        <div class="grammar-desc">Frases de ação com contexto — ela já entende e obedece mais de 50 comandos. Adicione "please" para modelar educação.</div>
+        <div class="grammar-exs">"Put your cup on the table!" · "Give it to me, please." · "Don't touch that — it's hot!" · "Wash your hands first."</div>
+      </div>
+      <div class="grammar-card">
+        <span class="grammar-tag">Possessivos</span>
+        <div class="grammar-desc">Ela vai gritar "mine!" — modele de volta a forma correta. Possessivos são uma das primeiras gramáticas que ela vai produzir.</div>
+        <div class="grammar-exs">"Yes, that's Amy's cup!" · "That's Daddy's phone, not yours." · "This is your book. That one is mine."</div>
+      </div>
+      <div class="grammar-card">
+        <span class="grammar-tag">Simple Present (rotinas)</span>
+        <div class="grammar-desc">Frases no presente simples que ela ouvirá toda dia nos mesmos contextos — cria a âncora para o tempo verbal.</div>
+        <div class="grammar-exs">"We eat breakfast every morning." · "Daddy goes to work." · "You drink your milk after your nap."</div>
+      </div>
+    </div>
+
+    <div class="bottom-row">
+      <div class="info-box">
+        <h4>🎵 Músicas Essenciais</h4>
+        <div class="song-item">Wheels on the Bus (full)</div>
+        <div class="song-item">The ABC Song (introdução)</div>
+        <div class="song-item">Five Little Monkeys</div>
+        <div class="song-item">Twinkle Twinkle (retomar)</div>
+        <div class="song-item">The Farmer in the Dell</div>
+        <div class="song-item">This Little Piggy</div>
+      </div>
+      <div class="info-box">
+        <h4>🏠 Cômodo da Fase 3</h4>
+        <ul>
+          <li>couch/sofa (sofá)</li>
+          <li>TV (televisão)</li>
+          <li>remote (controle remoto)</li>
+          <li>cushions (almofadas)</li>
+          <li>rug (tapete)</li>
+          <li>coffee table (mesa de centro)</li>
+          <li>picture (quadro)</li>
+          <li>stereo (aparelho de som)</li>
+        </ul>
+      </div>
+      <div class="info-box">
+        <h4>💡 Frases de Contexto</h4>
+        <ul>
+          <li>"Let's put on your shoes!"</li>
+          <li>"Daddy is driving the car."</li>
+          <li>"Look at the sun! So bright!"</li>
+          <li>"Time to put on your pajamas."</li>
+          <li>"Can you see the birds?"</li>
+          <li>"This is a circle — like the ball!"</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="section-label">📋 Guia Prático — Fase 3</div>
+    <div class="details-grid">
+      <div class="detail-card">
+        <h4>📺 Mídia em Inglês</h4>
+        <ul>
+          <li>Até 30 min/dia — SEMPRE junto, nunca sozinha</li>
+          <li>🏆 Cocomelon — vocabulário + músicas, ritmo ideal</li>
+          <li>🏆 Signing Time — inglês + linguagem de sinais</li>
+          <li>Pause frequentemente: "Oh! A dog! What does the dog say?"</li>
+        </ul>
+      </div>
+      <div class="detail-card">
+        <h4>💗 Linguagem Emocional</h4>
+        <div class="ex">"You're angry because you can't have that. I understand." · "You're sad — do you want a hug?" · "You did it! You must be SO proud!" · "That scared you, didn't it? It's okay."</div>
+      </div>
+      <div class="detail-card">
+        <h4>💬 Starters de Conversa</h4>
+        <ul>
+          <li>"Where's the [objeto]?" — aponta no ambiente</li>
+          <li>"What sound does the dog make?"</li>
+          <li>"Can you show me the apple?"</li>
+          <li>"More? Do you want more?"</li>
+          <li>"What do you want?" — mesmo que ela aponte</li>
+        </ul>
+      </div>
+      <div class="detail-card">
+        <h4>🤔 Perguntas que ela vai fazer</h4>
+        <ul>
+          <li>"Dat?" / "Dis?" = What's that? — responda SEMPRE em inglês</li>
+          <li>Aponta para tudo pedindo nome — é ouro! Nomeie imediatamente</li>
+          <li>Ainda não faz perguntas verbais — usa gesto + som</li>
+        </ul>
+      </div>
+    </div>
+    <div class="transition-bar">
+      <div class="tb-icon">✅</div>
+      <div>
+        <h4>Pronta para a Fase 4 quando...</h4>
+        <ul>
+          <li>20-50 palavras ativas (EN + PT combinadas)</li>
+          <li>Segue instruções de 2 passos</li>
+          <li>Aponta para figuras em livros quando nomeadas</li>
+          <li>Tenta imitar palavras novas que você fala</li>
+          <li>Usa "more", "no", "up", "go" espontaneamente</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════ -->
+<!-- FASE 4: 18-24 MESES -->
+<!-- ═══════════════════════════════════════════════════════ -->
+<div class="phase f4" id="fase4">
+  <div class="phase-header">
+    <div class="phase-emoji">💥</div>
+    <div class="phase-title">
+      <h2>Fase 4 — Explosão Vocabular</h2>
+      <div class="phase-age">18 a 24 meses · 50–300 palavras · Primeiras frases de 2 palavras</div>
+    </div>
+  </div>
+  <div class="phase-body">
+    <div class="milestone">
+      <div class="milestone-icon">🧠</div>
+      <div>
+        <h3>O que acontece no desenvolvimento</h3>
+        <p>Explosão! Amy pode aprender até 10 palavras novas por dia. Começa a combinar duas palavras: "more milk", "daddy go", "no sleep". Ela quer nomear TUDO. Essa fase é intensa — alimente a curiosidade com nomes de tudo que ela vê e toca. Frutas, verduras, animais selvagens, parque: o mundo ficou maior. Descritivos entram aqui (grande/pequeno, quente/frio).</p>
+      </div>
+    </div>
+
+    <div class="section-label">📚 Categorias Vocabulares — Fase 4</div>
+    <div class="cat-grid">
+      <div class="cat-card">
+        <div class="cat-header">
+          <span class="cat-icon">🍎</span>
+          <span class="cat-name">Frutas</span>
+          <span class="cat-badge badge-core">CORE</span>
+        </div>
+        <div class="words">apple · banana · orange · strawberry · grapes · watermelon · pineapple · mango · peach · pear · lemon · avocado · kiwi · cherries · blueberries</div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-header">
+          <span class="cat-icon">🥕</span>
+          <span class="cat-name">Verduras</span>
+          <span class="cat-badge badge-core">CORE</span>
+        </div>
+        <div class="words">carrot · potato · broccoli · corn · peas · tomato · mushroom · cabbage · celery · beets · spinach · squash</div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-header">
+          <span class="cat-icon">🦁</span>
+          <span class="cat-name">Animais Selvagens</span>
+          <span class="cat-badge badge-core">CORE</span>
+        </div>
+        <div class="words">lion · elephant · giraffe · monkey · tiger · bear · zebra · hippo · gorilla · crocodile · kangaroo · panda · fox · deer · frog</div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-header">
+          <span class="cat-icon">🐠</span>
+          <span class="cat-name">Animais Marinhos</span>
+          <span class="cat-badge badge-comp">COMPLEMENTAR</span>
+        </div>
+        <div class="words">fish · dolphin · shark · turtle · whale · crab · octopus · starfish · seahorse · jellyfish · lobster · seal · penguin</div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-header">
+          <span class="cat-icon">🎡</span>
+          <span class="cat-name">Parque / Playground</span>
+          <span class="cat-badge badge-core">CORE</span>
+        </div>
+        <div class="words">swing · slide · sandbox · see-saw · merry-go-round · trampoline · climbing frame · rocking horse · monkey bars · bench · jungle gym</div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-header">
+          <span class="cat-icon">✨</span>
+          <span class="cat-name">Descritivos (básicos)</span>
+          <span class="cat-badge badge-core">CORE</span>
+        </div>
+        <div class="words">big / small · hot / cold · happy / sad · clean / dirty · wet / dry · fast / slow · loud / quiet · pretty · funny · good / bad</div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-header">
+          <span class="cat-icon">📍</span>
+          <span class="cat-name">Localização (expand.)</span>
+          <span class="cat-badge badge-comp">COMPLEMENTAR</span>
+        </div>
+        <div class="words">in · on · under · next to · behind · in front of · inside · outside · up · down · here · there · upstairs · downstairs</div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-header">
+          <span class="cat-icon">🍳</span>
+          <span class="cat-name">Cozinha (cômodo)</span>
+          <span class="cat-badge badge-core">CORE</span>
+        </div>
+        <div class="words">table · chair · bowl · cup · spoon · fork · plate · fridge · stove · oven · sink · pan · glass · knife · microwave</div>
+      </div>
+    </div>
+
+    <div class="section-label">💪 Phrasal Verbs — Fase 4</div>
+    <div class="pv-grid">
+      <div class="pv-item"><span class="pv-verb">go out</span><span class="pv-ex">"Let's go out to the park!"</span></div>
+      <div class="pv-item"><span class="pv-verb">come in</span><span class="pv-ex">"Come in! Close the door, please."</span></div>
+      <div class="pv-item"><span class="pv-verb">sit down</span><span class="pv-ex">"Sit down in your chair — lunch is ready!"</span></div>
+      <div class="pv-item"><span class="pv-verb">stand up</span><span class="pv-ex">"Stand up! Let's dance!"</span></div>
+      <div class="pv-item"><span class="pv-verb">turn around</span><span class="pv-ex">"Turn around, let me see your face!"</span></div>
+      <div class="pv-item"><span class="pv-verb">look for</span><span class="pv-ex">"Let's look for your bear — where is he?"</span></div>
+      <div class="pv-item"><span class="pv-verb">eat up</span><span class="pv-ex">"Eat up your broccoli — yum!"</span></div>
+      <div class="pv-item"><span class="pv-verb">drink up</span><span class="pv-ex">"Drink up your milk before it gets warm!"</span></div>
+    </div>
+
+    <div class="section-label">🧠 Gramática Contextual — Fase 4</div>
+    <div class="grammar-grid">
+      <div class="grammar-card">
+        <span class="grammar-tag">2 palavras → 3 palavras</span>
+        <div class="grammar-desc">Ela diz "more milk" — você modela de volta com uma frase completa. Nunca corrija diretamente: apenas expanda o que ela disse.</div>
+        <div class="grammar-exs">Ela: "daddy go" → Você: "Yes! Daddy is going to work!" · Ela: "big dog!" → "Yes! That's a really big fluffy dog!"</div>
+      </div>
+      <div class="grammar-card">
+        <span class="grammar-tag">Perguntas WH (básicas)</span>
+        <div class="grammar-desc">Where / What / Who com objetos visíveis. Responda você mesmo primeiro para modelar — ela vai imitar depois.</div>
+        <div class="grammar-exs">"Where is the ball? It's under the chair!" · "What's this? It's a banana!" · "Who is that? That's Grandma!"</div>
+      </div>
+      <div class="grammar-card">
+        <span class="grammar-tag">Plural</span>
+        <div class="grammar-desc">Comece com plurais no contexto — contar objetos é a forma mais natural de introduzir.</div>
+        <div class="grammar-exs">"Look at the two dogs!" · "You have ten fingers and ten toes!" · "More grapes? Here are your grapes!"</div>
+      </div>
+      <div class="grammar-card">
+        <span class="grammar-tag">Presente Contínuo Completo</span>
+        <div class="grammar-desc">Ela começa a usar "-ing". Use consistentemente para todas as ações em andamento — inclusive as dela.</div>
+        <div class="grammar-exs">"The dog is sleeping." · "We are eating lunch." · "It's raining outside!" · "What are you doing?"</div>
+      </div>
+    </div>
+
+    <div class="bottom-row">
+      <div class="info-box">
+        <h4>🎵 Músicas Essenciais</h4>
+        <div class="song-item">5 Little Ducks</div>
+        <div class="song-item">Down in the Jungle (animais)</div>
+        <div class="song-item">The Lion Sleeps Tonight</div>
+        <div class="song-item">Going to the Zoo</div>
+        <div class="song-item">Let's Go to the Playground</div>
+        <div class="song-item">ABC Song (continuar)</div>
+      </div>
+      <div class="info-box">
+        <h4>🏠 Cômodo da Fase 4</h4>
+        <ul>
+          <li>table (mesa)</li>
+          <li>chair (cadeira)</li>
+          <li>fridge (geladeira)</li>
+          <li>stove (fogão)</li>
+          <li>oven (forno)</li>
+          <li>bowl/cup/plate (tigela/xícara/prato)</li>
+          <li>spoon/fork/knife</li>
+          <li>cutting board (tábua)</li>
+          <li>trash can (lixeira)</li>
+        </ul>
+      </div>
+      <div class="info-box">
+        <h4>💡 Frases de Contexto</h4>
+        <ul>
+          <li>"Can you peel the banana?"</li>
+          <li>"That lion is so big!"</li>
+          <li>"Let's go on the swing!"</li>
+          <li>"The carrot is orange."</li>
+          <li>"The teddy bear is under the table."</li>
+          <li>"More apple, please?"</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="section-label">📋 Guia Prático — Fase 4</div>
+    <div class="details-grid">
+      <div class="detail-card">
+        <h4>📺 Mídia em Inglês</h4>
+        <ul>
+          <li>30-60 min/dia — co-viewing, pause e comente sempre</li>
+          <li>🏆 Bluey — melhor escolha OPOL, vocabulário rico, família real</li>
+          <li>🏆 Peppa Pig — vocabulário do cotidiano, ritmo perfeito</li>
+          <li>Daniel Tiger — linguagem emocional excelente</li>
+          <li>Sesame Street — letras, números, diversidade</li>
+        </ul>
+      </div>
+      <div class="detail-card">
+        <h4>💗 Linguagem Emocional</h4>
+        <div class="ex">"You're really angry right now. That's okay. Let's take a deep breath." · "I see you're frustrated because you can't reach it — that's hard." · "You're so excited! I love seeing you happy!"</div>
+      </div>
+      <div class="detail-card">
+        <h4>💬 Starters de Conversa</h4>
+        <ul>
+          <li>"What happened to the...?"</li>
+          <li>"Tell me about your drawing!"</li>
+          <li>"Where does the lion live?"</li>
+          <li>"What's your favorite animal?"</li>
+          <li>"What do you want to do today?"</li>
+        </ul>
+      </div>
+      <div class="detail-card">
+        <h4>🤔 Perguntas que ela vai fazer</h4>
+        <ul>
+          <li>"Why?" — a fase do por quê começa. Responda SEMPRE</li>
+          <li>"What's that?" em inglês — sinal que está adquirindo</li>
+          <li>"Daddy, how do you say [PT] in English?" — OURO! Responda animado</li>
+          <li>"Why do you talk like that?" — "Because I love English and I love you!"</li>
+        </ul>
+      </div>
+    </div>
+    <div class="transition-bar">
+      <div class="tb-icon">✅</div>
+      <div>
+        <h4>Pronta para a Fase 5 quando...</h4>
+        <ul>
+          <li>Combina 2-3 palavras ("more water", "daddy go")</li>
+          <li>50+ palavras ativas em inglês</li>
+          <li>Entende e executa instruções complexas</li>
+          <li>Tenta fazer perguntas ("where daddy?")</li>
+          <li>Identifica cores básicas, animais, partes do corpo</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════ -->
+<!-- FASE 5: 24-36 MESES -->
+<!-- ═══════════════════════════════════════════════════════ -->
+<div class="phase f5" id="fase5">
+  <div class="phase-header">
+    <div class="phase-emoji">💬</div>
+    <div class="phase-title">
+      <h2>Fase 5 — Frases & Histórias</h2>
+      <div class="phase-age">24 a 36 meses · 200–1000 palavras · Frases de 2–3 palavras · Por quê?</div>
+    </div>
+  </div>
+  <div class="phase-body">
+    <div class="milestone">
+      <div class="milestone-icon">🧠</div>
+      <div>
+        <h3>O que acontece no desenvolvimento</h3>
+        <p>Amy começa a fazer frases curtas: "Daddy go work", "I want milk", "Where kitty?". Os famosos "por quê?" chegam por volta dos 2,5 anos — responda sempre em inglês! Ela começa a contar mini-histórias sobre o dia. Vocabulário temático rico aqui: profissões, instrumentos musicais, natureza expandida, preposições completas. Comece brincadeiras de faz-de-conta (pretend play) — oportunidade rica de vocabulário.</p>
+      </div>
+    </div>
+
+    <div class="section-label">📚 Categorias Vocabulares — Fase 5</div>
+    <div class="cat-grid">
+      <div class="cat-card">
+        <div class="cat-header">
+          <span class="cat-icon">📐</span>
+          <span class="cat-name">Preposições Completas</span>
+          <span class="cat-badge badge-core">CORE</span>
+        </div>
+        <div class="words">on · under · in (inside) · outside · behind · next to · in front of · between · upstairs · downstairs · over · opposite · at · this / that / these / those</div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-header">
+          <span class="cat-icon">👨‍⚕️</span>
+          <span class="cat-name">Profissões</span>
+          <span class="cat-badge badge-core">CORE</span>
+        </div>
+        <div class="words">doctor · teacher · firefighter · police officer · nurse · chef · pilot · farmer · baker · driver · dentist · nanny · mechanic · hairdresser · postman</div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-header">
+          <span class="cat-icon">🎸</span>
+          <span class="cat-name">Instrumentos Musicais</span>
+          <span class="cat-badge badge-core">CORE</span>
+        </div>
+        <div class="words">drums · guitar · piano · violin · flute · trumpet · xylophone · tambourine · maracas · ukulele · harp · accordion · harmonica</div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-header">
+          <span class="cat-icon">🦋</span>
+          <span class="cat-name">Pássaros & Insetos</span>
+          <span class="cat-badge badge-comp">COMPLEMENTAR</span>
+        </div>
+        <div class="words">parrot · owl · eagle · butterfly · bee · ladybug · caterpillar · spider · dragonfly · firefly · ant · worm · crow · dove · hummingbird · macaw</div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-header">
+          <span class="cat-icon">🧑‍🍳</span>
+          <span class="cat-name">Verbos de Cozinha</span>
+          <span class="cat-badge badge-core">CORE</span>
+        </div>
+        <div class="words">cut · peel · mix · cook · bake · pour · wash · fry · boil · stir · slice · grate · melt · chop · scramble · roast · steam</div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-header">
+          <span class="cat-icon">🌊</span>
+          <span class="cat-name">Natureza (expandida)</span>
+          <span class="cat-badge badge-comp">COMPLEMENTAR</span>
+        </div>
+        <div class="words">beach · ocean · mountain · forest · river · rainbow · waterfall · volcano · island · lake · desert · jungle · farm · pond · nest · beehive</div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-header">
+          <span class="cat-icon">🌈</span>
+          <span class="cat-name">Cores Completas</span>
+          <span class="cat-badge badge-core">CORE</span>
+        </div>
+        <div class="words">pink · purple · orange · brown · gray · light blue · dark green — Mixing: "Red and yellow make <strong>orange</strong>! · Blue and yellow make <strong>green</strong>!"</div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-header">
+          <span class="cat-icon">🌸</span>
+          <span class="cat-name">Jardim (cômodo)</span>
+          <span class="cat-badge badge-core">CORE</span>
+        </div>
+        <div class="words">flowers · grass · tree · leaf/leaves · seeds · watering can · hose · rock · sand · plants · soil · flowerpots</div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-header">
+          <span class="cat-icon">👗</span>
+          <span class="cat-name">Roupas & Acessórios</span>
+          <span class="cat-badge badge-comp">COMPLEMENTAR</span>
+        </div>
+        <div class="words">boots · sandals · sneakers · belt · glasses · sunglasses · hat · cap · bow · headband · dress · skirt · leggings · scarf · gloves · jewelry</div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-header">
+          <span class="cat-icon">😊</span>
+          <span class="cat-name">Descritivos Emocionais</span>
+          <span class="cat-badge badge-core">CORE</span>
+        </div>
+        <div class="words">happy · sad · angry · scared · surprised · excited · tired · sick · calm · funny · silly · gentle · rude · smart · beautiful · tiny · huge · delicious · yucky</div>
+      </div>
+    </div>
+
+    <div class="section-label">💪 Phrasal Verbs — Fase 5</div>
+    <div class="pv-grid">
+      <div class="pv-item"><span class="pv-verb">find out</span><span class="pv-ex">"Let's find out what's inside!"</span></div>
+      <div class="pv-item"><span class="pv-verb">look up</span><span class="pv-ex">"Let's look it up in the book!"</span></div>
+      <div class="pv-item"><span class="pv-verb">put away</span><span class="pv-ex">"Put away your toys, please."</span></div>
+      <div class="pv-item"><span class="pv-verb">clean up</span><span class="pv-ex">"Time to clean up! Everything in the box."</span></div>
+      <div class="pv-item"><span class="pv-verb">give back</span><span class="pv-ex">"Give back the book when you're done."</span></div>
+      <div class="pv-item"><span class="pv-verb">try on</span><span class="pv-ex">"Let's try on your new shoes!"</span></div>
+      <div class="pv-item"><span class="pv-verb">make up</span><span class="pv-ex">"Did you make up that story? Clever girl!"</span></div>
+      <div class="pv-item"><span class="pv-verb">grow up</span><span class="pv-ex">"When you grow up, what do you want to be?"</span></div>
+    </div>
+
+    <div class="section-label">🧠 Gramática Contextual — Fase 5</div>
+    <div class="grammar-grid">
+      <div class="grammar-card">
+        <span class="grammar-tag">Passado Simples ⭐</span>
+        <div class="grammar-desc">OURO. Use toda noite para revisitar o dia: "What did we do today?" Ela processa o passado quando está relaxada e segura.</div>
+        <div class="grammar-exs">"We went to the park this morning!" · "You ate all your pasta!" · "Daddy came home at six." · "It rained today."</div>
+      </div>
+      <div class="grammar-card">
+        <span class="grammar-tag">Perguntas WH (expandidas)</span>
+        <div class="grammar-desc">What/where/who → agora adicione why / when / how. Prepare resposta e aguarde — ela vai começar a responder com frases.</div>
+        <div class="grammar-exs">"Why are you crying?" · "When did you wake up?" · "How did you do that?" · "What did you do at school?"</div>
+      </div>
+      <div class="grammar-card">
+        <span class="grammar-tag">Presente Perfeito (intro)</span>
+        <div class="grammar-desc">Não explique a estrutura — apenas USE naturalmente. Ela vai absorver o padrão "have + particípio" pelo contexto.</div>
+        <div class="grammar-exs">"Have you seen your teddy?" · "I've already made your lunch!" · "You've grown so much!" · "Has the rain stopped?"</div>
+      </div>
+      <div class="grammar-card">
+        <span class="grammar-tag">Futuro: Let's &amp; Going to</span>
+        <div class="grammar-desc">Falar sobre o que VEM pela frente ajuda na previsibilidade (segurança) e introduz o futuro de forma natural.</div>
+        <div class="grammar-exs">"We're going to the store later." · "Let's go for a walk!" · "It's going to rain — grab your jacket!"</div>
+      </div>
+    </div>
+
+    <div class="bottom-row">
+      <div class="info-box">
+        <h4>🎵 Músicas Essenciais</h4>
+        <div class="song-item">Itsy Bitsy Spider</div>
+        <div class="song-item">5 Little Monkeys (jumping)</div>
+        <div class="song-item">Baby Shark (ocean vocab)</div>
+        <div class="song-item">The More We Get Together</div>
+        <div class="song-item">Colors Song (This Is Red...)</div>
+        <div class="song-item">Old MacDonald (revisit)</div>
+      </div>
+      <div class="info-box">
+        <h4>🏠 Cômodo da Fase 5</h4>
+        <ul>
+          <li>flowers (flores)</li>
+          <li>grass (grama)</li>
+          <li>tree (árvore)</li>
+          <li>watering can (regador)</li>
+          <li>hose (mangueira)</li>
+          <li>rock (pedra)</li>
+          <li>seeds (sementes)</li>
+          <li>flowerpots (vasos)</li>
+          <li>leaf/leaves (folha/folhas)</li>
+        </ul>
+      </div>
+      <div class="info-box">
+        <h4>💡 Frases de Contexto</h4>
+        <ul>
+          <li>"The ball is behind the sofa."</li>
+          <li>"The doctor treats sick people."</li>
+          <li>"Can you peel the banana for me?"</li>
+          <li>"Let's water the flowers!"</li>
+          <li>"Play the drums — bang bang!"</li>
+          <li>"The butterfly is so beautiful!"</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="section-label">📋 Guia Prático — Fase 5</div>
+    <div class="details-grid">
+      <div class="detail-card">
+        <h4>📺 Mídia em Inglês</h4>
+        <ul>
+          <li>Máx. 60 min/dia — crie perfil de streaming em inglês</li>
+          <li>🏆 Bluey — top pick absoluto, nuances emocionais ricas</li>
+          <li>🏆 Paw Patrol — verbos de ação, profissões, aventura</li>
+          <li>Wild Kratts / Dinosaur Train — natureza e animais</li>
+          <li>Podcasts: Wow in the World, Story Pirates</li>
+        </ul>
+      </div>
+      <div class="detail-card">
+        <h4>💗 Linguagem Emocional</h4>
+        <div class="ex">"I can tell you're feeling frustrated because [razão]. Is that right?" · "It's okay to feel angry — everyone does. What can we do about it?" · "You seem really proud of yourself. You should be."</div>
+      </div>
+      <div class="detail-card">
+        <h4>💬 Starters de Conversa</h4>
+        <ul>
+          <li>"What was the best part of your day?"</li>
+          <li>"What made you laugh today?"</li>
+          <li>"If you could have any superpower..."</li>
+          <li>"Why do you think that happened?"</li>
+          <li>"What would happen if...?" (hipotéticas)</li>
+        </ul>
+      </div>
+      <div class="detail-card">
+        <h4>🤔 Perguntas que ela vai fazer</h4>
+        <ul>
+          <li>"Why do we speak English?" — "It's a gift I'm giving you!"</li>
+          <li>"Do other kids speak English?" — "Some do! It's special."</li>
+          <li>"Can Mommy understand English?" — seja honesto e positivo</li>
+          <li>"Are we English?" — "We're Brazilian AND we speak English!"</li>
+        </ul>
+      </div>
+    </div>
+    <div class="transition-bar">
+      <div class="tb-icon">✅</div>
+      <div>
+        <h4>Pronta para a Fase 6 quando...</h4>
+        <ul>
+          <li>Conta histórias curtas em inglês</li>
+          <li>Faz perguntas why/how/when espontaneamente</li>
+          <li>200+ palavras ativas em inglês</li>
+          <li>Usa formas de passado (went, ate, saw)</li>
+          <li>Estranhos conseguem entendê-la em inglês</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════ -->
+<!-- FASE 6: 3-4 ANOS -->
+<!-- ═══════════════════════════════════════════════════════ -->
+<div class="phase f6" id="fase6">
+  <div class="phase-header">
+    <div class="phase-emoji">🎓</div>
+    <div class="phase-title">
+      <h2>Fase 6 — Pré-Escola</h2>
+      <div class="phase-age">3 a 4 anos · 1.000+ palavras · Frases complexas · Alfabeto & Números</div>
+    </div>
+  </div>
+  <div class="phase-body">
+    <div class="milestone">
+      <div class="milestone-icon">🧠</div>
+      <div>
+        <h3>O que acontece no desenvolvimento</h3>
+        <p>Amy já faz perguntas complexas, conta histórias, inventa personagens. Tempo de preparar para a pré-escola bilíngue! Alfabeto, números, dias da semana e meses do ano entram formalmente. Ela pode entender e usar passado, plural, perguntas com WH. O faz-de-conta atinge seu pico — use profissões, personagens, mini-histórias. Continue o OPOL com firmeza: este é o momento onde bilíngues se diferenciam mais dos monolingues.</p>
+      </div>
+    </div>
+
+    <div class="section-label">📚 Categorias Vocabulares — Fase 6</div>
+    <div class="cat-grid">
+      <div class="cat-card">
+        <div class="cat-header">
+          <span class="cat-icon">🔤</span>
+          <span class="cat-name">Alfabeto A–Z</span>
+          <span class="cat-badge badge-core">CORE</span>
+        </div>
+        <div class="words">A is for Apple · B is for Ball · C is for Cat · D is for Dog · E is for Elephant... Use flashcards, sing the ABC song, identify letters everywhere</div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-header">
+          <span class="cat-icon">🔢</span>
+          <span class="cat-name">Números 1–20</span>
+          <span class="cat-badge badge-core">CORE</span>
+        </div>
+        <div class="words">one · two · three · four · five · six · seven · eight · nine · ten · eleven · twelve · thirteen · fourteen · fifteen · twenty — Count everything!</div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-header">
+          <span class="cat-icon">📅</span>
+          <span class="cat-name">Dias & Meses</span>
+          <span class="cat-badge badge-core">CORE</span>
+        </div>
+        <div class="words">Monday · Tuesday · Wednesday · Thursday · Friday · Saturday · Sunday — January · February · March · April · May · June · July... · morning · afternoon · night</div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-header">
+          <span class="cat-icon">💖</span>
+          <span class="cat-name">Sentimentos</span>
+          <span class="cat-badge badge-core">CORE</span>
+        </div>
+        <div class="words">happy · sad · angry · scared · surprised · excited · tired · bored · proud · nervous · lonely · confused · disgusted · embarrassed · grateful</div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-header">
+          <span class="cat-icon">📏</span>
+          <span class="cat-name">Formas Completas</span>
+          <span class="cat-badge badge-comp">COMPLEMENTAR</span>
+        </div>
+        <div class="words">circle · square · triangle · rectangle · oval · diamond · heart · star · hexagon · octagon — "The stop sign is an <strong>octagon</strong>!"</div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-header">
+          <span class="cat-icon">✏️</span>
+          <span class="cat-name">Material Escolar</span>
+          <span class="cat-badge badge-core">CORE</span>
+        </div>
+        <div class="words">pencil · book · paper · scissors · glue · ruler · backpack · eraser · crayon · marker · notebook · desk · chair · classroom · teacher</div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-header">
+          <span class="cat-icon">🚀</span>
+          <span class="cat-name">Profissões (expand.)</span>
+          <span class="cat-badge badge-comp">COMPLEMENTAR</span>
+        </div>
+        <div class="words">astronaut · scientist · engineer · artist · detective · photographer · singer · ballerina · painter · cashier · detective · librarian · vet</div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-header">
+          <span class="cat-icon">💬</span>
+          <span class="cat-name">Frases Sociais</span>
+          <span class="cat-badge badge-core">CORE</span>
+        </div>
+        <div class="words">Can you help me? · I don't understand · Can I have...? · It's my turn · Let's share! · I'm sorry · You're welcome · Excuse me · What does that mean?</div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-header">
+          <span class="cat-icon">🕰️</span>
+          <span class="cat-name">Tempo & Sequência</span>
+          <span class="cat-badge badge-adv">AVANÇADO</span>
+        </div>
+        <div class="words">first · then · next · finally · yesterday · today · tomorrow · now · later · always · never · sometimes · before · after · soon</div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-header">
+          <span class="cat-icon">💻</span>
+          <span class="cat-name">Escritório (cômodo)</span>
+          <span class="cat-badge badge-comp">COMPLEMENTAR</span>
+        </div>
+        <div class="words">desk · computer · keyboard · screen · mouse · printer · tablet · phone · charger · book · shelf · pencil · paper · scissors · glue</div>
+      </div>
+    </div>
+
+    <div class="section-label">💪 Phrasal Verbs — Fase 6</div>
+    <div class="pv-grid">
+      <div class="pv-item"><span class="pv-verb">figure out</span><span class="pv-ex">"Can you figure out how to open it?"</span></div>
+      <div class="pv-item"><span class="pv-verb">work out</span><span class="pv-ex">"Let's work out this puzzle together."</span></div>
+      <div class="pv-item"><span class="pv-verb">think about</span><span class="pv-ex">"Think about what you want for breakfast."</span></div>
+      <div class="pv-item"><span class="pv-verb">dream of</span><span class="pv-ex">"What do you dream of being one day?"</span></div>
+      <div class="pv-item"><span class="pv-verb">turn into</span><span class="pv-ex">"The caterpillar turns into a butterfly!"</span></div>
+      <div class="pv-item"><span class="pv-verb">come up with</span><span class="pv-ex">"Can you come up with a funny story?"</span></div>
+      <div class="pv-item"><span class="pv-verb">grow up</span><span class="pv-ex">"When I grow up, I want to be..."</span></div>
+      <div class="pv-item"><span class="pv-verb">make believe</span><span class="pv-ex">"Let's make believe we're pirates!"</span></div>
+    </div>
+
+    <div class="section-label">🧠 Gramática Contextual — Fase 6</div>
+    <div class="grammar-grid">
+      <div class="grammar-card">
+        <span class="grammar-tag">"Did you...?" Passado</span>
+        <div class="grammar-desc">Ela agora faz E responde perguntas no passado. É a prova de que o passado simples está consolidado.</div>
+        <div class="grammar-exs">"Did you sleep well?" · "Did you like the food?" · "What did you dream about?" · "Who did you play with?"</div>
+      </div>
+      <div class="grammar-card">
+        <span class="grammar-tag">Present Perfect ⭐</span>
+        <div class="grammar-desc">Conecta passado ao presente — aparece naturalmente em conversas do dia a dia. "Have you been to...?" é a forma mais usada.</div>
+        <div class="grammar-exs">"Have you eaten your breakfast?" · "Have you been to that park before?" · "I've already told you!" · "Have you finished?"</div>
+      </div>
+      <div class="grammar-card">
+        <span class="grammar-tag">Conjunções &amp; Causa</span>
+        <div class="grammar-desc">Ela começa a conectar ideias. Modele "because", "so", "but", "when" — a base do pensamento lógico em inglês.</div>
+        <div class="grammar-exs">"I'm tired because I didn't sleep well." · "It's raining, so we can't go out." · "I wanted to help, but it was too heavy."</div>
+      </div>
+      <div class="grammar-card">
+        <span class="grammar-tag">Condicional Simples</span>
+        <div class="grammar-desc">Se/então — lógica de causa e efeito. Ótimo para disciplina positiva e para desenvolver raciocínio sequencial.</div>
+        <div class="grammar-exs">"If you eat your veggies, we can have dessert!" · "If it stops raining, we'll go to the park." · "If you're kind, people will like you."</div>
+      </div>
+      <div class="grammar-card">
+        <span class="grammar-tag">Storytelling (narrativa)</span>
+        <div class="grammar-desc">A maior conquista bilíngue desta fase: recontar histórias com sequência temporal. Use marcadores narrativos todo dia.</div>
+        <div class="grammar-exs">"Yesterday we went to..." · "First... then... and finally..." · "Once upon a time there was a..." · "The end! Did you like it?"</div>
+      </div>
+    </div>
+
+    <div class="bottom-row">
+      <div class="info-box">
+        <h4>🎵 Músicas Essenciais</h4>
+        <div class="song-item">Days of the Week Song</div>
+        <div class="song-item">Months of the Year Song</div>
+        <div class="song-item">Count to 20 Song</div>
+        <div class="song-item">The Feelings Song</div>
+        <div class="song-item">Alphabet Adventure Songs</div>
+        <div class="song-item">Story Songs (Pete the Cat)</div>
+      </div>
+      <div class="info-box">
+        <h4>🏠 Cômodo da Fase 6</h4>
+        <ul>
+          <li>desk (mesa/escrivaninha)</li>
+          <li>computer (computador)</li>
+          <li>keyboard (teclado)</li>
+          <li>tablet</li>
+          <li>book (livro)</li>
+          <li>pencil (lápis)</li>
+          <li>paper (papel)</li>
+          <li>shelf (estante)</li>
+          <li>printer (impressora)</li>
+        </ul>
+      </div>
+      <div class="info-box">
+        <h4>💡 Frases de Contexto</h4>
+        <ul>
+          <li>"Today is Monday! Yesterday was Sunday."</li>
+          <li>"Can you count to ten for me?"</li>
+          <li>"A is for Amy! B is for ball!"</li>
+          <li>"How are you feeling today?"</li>
+          <li>"The stop sign is an octagon."</li>
+          <li>"Let's pretend you're the doctor!"</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="section-label">📋 Guia Prático — Fase 6</div>
+    <div class="details-grid">
+      <div class="detail-card">
+        <h4>📺 Mídia em Inglês</h4>
+        <ul>
+          <li>60-90 min/dia — co-viewing ativo pelo menos 3x/semana</li>
+          <li>🏆 Bluey — ainda top, agora ela entende as nuances</li>
+          <li>🏆 Numberblocks / Alphablocks — matemática e alfabeto</li>
+          <li>Audiobooks simples: Pete the Cat, Elephant &amp; Piggie</li>
+          <li>Biblioteca bilíngue — livros em inglês toda semana</li>
+        </ul>
+      </div>
+      <div class="detail-card">
+        <h4>💗 Linguagem Emocional</h4>
+        <div class="ex">"How are you feeling about that?" · "I notice you seem [emoção] — want to talk?" · "That must have been really hard. Tell me what happened." · "I'm so proud of you for trying even when it was difficult."</div>
+      </div>
+      <div class="detail-card">
+        <h4>💬 Starters de Conversa</h4>
+        <ul>
+          <li>"What would you do if you were the teacher?"</li>
+          <li>"Tell me a story about a dragon who..."</li>
+          <li>"What was the hardest thing you did today?"</li>
+          <li>"If you could go anywhere in the world..."</li>
+          <li>"Why do you think that character did that?"</li>
+        </ul>
+      </div>
+      <div class="detail-card">
+        <h4>🤔 Perguntas que ela vai fazer</h4>
+        <ul>
+          <li>"Why don't Grandma and Grandpa speak English?" — explique com amor e sem drama</li>
+          <li>"Am I English or Brazilian?" — "Você é brasileira E fala inglês — melhor dos dois mundos!"</li>
+          <li>"Why can I speak two languages and my friend can't?" — "Because Daddy worked really hard to give you that gift."</li>
+          <li>"Will I always speak English?" — "Always. It's yours forever, no matter what."</li>
+        </ul>
+      </div>
+    </div>
+    <div class="transition-bar">
+      <div class="tb-icon">🎓</div>
+      <div>
+        <h4>Conquistas desta fase — Amy é bilíngue!</h4>
+        <ul>
+          <li>1.000+ palavras em inglês</li>
+          <li>Conta histórias com início, meio e fim</li>
+          <li>Usa passado, presente e futuro</li>
+          <li>Faz perguntas complexas</li>
+          <li>Pronta para escola bilíngue ou imersão</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- REGRAS DE OURO -->
+<div class="rules-box">
+  <h3>⭐ As 7 Regras de Ouro do Bilinguismo</h3>
+  <div class="rules-grid">
+    <div class="rule-item">
+      <strong>🔒 OPOL Rigoroso</strong>
+      <span>Você = inglês SEMPRE. Nunca mude para português com ela, mesmo que ela responda em PT.</span>
+    </div>
+    <div class="rule-item">
+      <strong>📊 20%+ de Exposição</strong>
+      <span>Amy precisa de pelo menos 20-23% do tempo de vigília em inglês para manter o bilinguismo ativo.</span>
+    </div>
+    <div class="rule-item">
+      <strong>🔁 Repetição Estratégica</strong>
+      <span>Mesmas frases, mesmos contextos, sempre. O cérebro aprende por repetição + variação gradual.</span>
+    </div>
+    <div class="rule-item">
+      <strong>📖 Livros em Inglês</strong>
+      <span>1 livro em inglês por dia, desde o nascimento. Livros ampliam vocabulário de forma única.</span>
+    </div>
+    <div class="rule-item">
+      <strong>🎵 Música Sempre</strong>
+      <span>Músicas em inglês no carro, no banho, nas refeições. Ritmo e melodia fixam vocabulário.</span>
+    </div>
+    <div class="rule-item">
+      <strong>❤️ Emoção = Aprendizado</strong>
+      <span>Palavras aprendidas em contextos emocionais (amor, riso, surpresa) ficam muito mais gravadas.</span>
+    </div>
+    <div class="rule-item">
+      <strong>🚫 Sem Julgamento</strong>
+      <span>Se ela misturar idiomas (code-switching) é normal e saudável. Nunca corrija duramente.</span>
+    </div>
+  </div>
+</div>
+
+</main>
+
+<!-- FOOTER -->
+<div class="footer">
+  <h2>🌟 Amy vai ser incrível, Luiz!</h2>
+  <p>Este plano é um guia — não uma obrigação. Adapte ao ritmo dela, curta cada fase, e lembre: seu amor e presença são o melhor combustível do aprendizado.</p>
+</div>
+
+</body>
+</html>

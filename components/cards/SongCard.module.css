@@ -1,0 +1,28 @@
+.card {
+  background: var(--card-bg);
+  border-radius: var(--radius-card);
+  padding: 16px 18px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  transition: transform 0.2s;
+  border-left: var(--border-left);
+  cursor: pointer;
+  position: relative;
+  user-select: none;
+}
+
+.card:hover {
+  transform: scale(1.04);
+}
+
+.note {
+  font-size: 2rem;
+  margin-bottom: 8px;
+}
+
+.title {
+  font-weight: 700;
+  font-size: 0.92rem;
+  line-height: 1.3;
+  color: #f5c800; /* Darker yellow for text */
+}

@@ -35,7 +35,7 @@
 
 /* ── Grammar Box ── */
 .grammarBox {
-  background: linear-gradient(135deg, #e8f4fd, #d5eaf8);
+  background: linear-gradient(135deg, #fff8ee, #ffe8cc);
   border-radius: 22px;
   padding: 28px 30px;
   box-shadow: 0 4px 14px rgba(0, 0, 0, 0.07);
@@ -49,7 +49,7 @@
 }
 
 .grammarTag {
-  background: var(--blue);
+  background: var(--orange);
   color: white;
   border-radius: 20px;
   padding: 4px 14px;
@@ -80,7 +80,7 @@
 
 /* ── Tips Box ── */
 .tipsBox {
-  background: linear-gradient(135deg, #fff9c4, #fff3e0);
+  background: linear-gradient(135deg, #fff0f0, #ffe0e0);
   border-radius: 22px;
   padding: 28px 30px;
   box-shadow: 0 4px 14px rgba(0, 0, 0, 0.07);
@@ -96,7 +96,7 @@
 .tipNum {
   width: 28px;
   height: 28px;
-  background: var(--orange);
+  background: var(--red);
   color: #fff;
   border-radius: 50%;
   display: flex;
@@ -115,7 +115,7 @@
 }
 
 .tipItem strong {
-  color: var(--pink);
+  color: var(--red);
 }
 
 /* ── Footer ── */

@@ -2,20 +2,21 @@
 
 import { useAudio } from '@/hooks/useAudio';
 import PlayButton from '@/components/ui/PlayButton';
-import type { SongCardData } from '@/data/types';
+import type { Color, SongCardData } from '@/data/types';
 import styles from './SongCard.module.css';
 
 interface Props extends SongCardData {
   audioKey?: string; // Optional if we generate audio for songs
+  color: Color;
 }
 
-export default function SongCard({ note, title, audioKey }: Props) {
+export default function SongCard({ note, title, audioKey, color }: Props) {
   const { play, currentKey } = useAudio();
   const isPlaying = currentKey === (audioKey ?? title);
 
   return (
     <div
-      className={`song-card c-yellow ${styles.card}`}
+      className={`song-card c-${color} ${styles.card}`}
       onClick={() => play(audioKey, title)}
       role="button"
       tabIndex={0}

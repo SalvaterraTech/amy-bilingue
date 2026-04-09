@@ -139,7 +139,7 @@ export default function PhaseOne() {
           <SectionTitle icon="🎵" title="Músicas Essenciais para Cantar" color="teal" />
           <div className={styles.songsGrid}>
             {songs.map((song, idx) => (
-              <SongCard key={idx} {...song} />
+              <SongCard key={idx} {...song} color="teal" />
             ))}
           </div>
         </section>
@@ -149,7 +149,7 @@ export default function PhaseOne() {
           <SectionTitle icon="💬" title="Phrasal Verbs do Dia a Dia" color="yellow" />
           <div className={styles.pvGrid}>
             {phrasalVerbs.map((pv, idx) => (
-              <PhrasalVerbCard key={idx} {...pv} audioKey={pv.audioKey ?? nextKey()} />
+              <PhrasalVerbCard key={idx} {...pv} color="yellow" audioKey={pv.audioKey ?? nextKey()} />
             ))}
           </div>
         </section>
@@ -168,7 +168,7 @@ export default function PhaseOne() {
         <section className={styles.section} id="gramatica">
           <SectionTitle icon="🧠" title="Gramática Contextual" color="orange" />
           <div className={styles.grammarBox}>
-            <h3 style={{ fontFamily: 'var(--font-display)', fontSize: '1.4rem', marginBottom: '18px', color: '#1a78c2' }}>
+            <h3 style={{ fontFamily: 'var(--font-display)', fontSize: '1.4rem', marginBottom: '18px', color: 'var(--orange)' }}>
               Como o inglês entra no cérebro dela agora
             </h3>
             {grammar.map((item, idx) => (

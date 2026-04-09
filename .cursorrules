@@ -1,0 +1,36 @@
+# Amy Bilingue - AI Agent Context & Rules
+
+## Project Context
+"Amy Bilingue" is a Next.js 15 web application. It acts as a comprehensive, bilingual (English & Portuguese) parenting guide for raising a baby girl (Amy) bilingually. It includes interactive cards displaying phrases, vocabulary, and grammar tips, alongside audio pronunciations. 
+
+## Technology Stack
+- **Framework**: Next.js 15 (App Router)
+- **Language**: TypeScript (`.ts`, `.tsx`)
+- **Styling**: Vanilla CSS, CSS Modules (`*.module.css`), and global CSS variables (`globals.css`). **DO NOT** use Tailwind CSS.
+- **Audio Generation**: OpenAI TTS API (via `scripts/generate-audio.ts`).
+
+## Architecture & Conventions
+
+### 1. File Structure
+- `app/`: Next.js page routing. Contains `page.tsx` (Home) and `phase-one/page.tsx` (Phase 1).
+- `components/`: Reusable React components divided into `cards`, `layout`, and `ui`. 
+- `data/`: Static data sources. `data/phase-one.ts` exports all content categories (morning, feeding, diaper, etc.).
+- `public/sounds/`: Pre-generated `.mp3` audio files.
+- `scripts/generate-audio.ts`: Script that parses `data/`, mimicking the frontend's sequential audioKey logic, and downloads missing audio using the OpenAI API.
+
+### 2. The Audio Sequence Rule (CRITICAL)
+- The components use a sequential `audioKey` variable (e.g., `001`, `002`, `003`) that corresponds to `public/sounds/sage-[audioKey].mp3`. 
+- This key is generated **dynamically in order** during the render of `app/phase-one/page.tsx`.
+- The Node script `scripts/generate-audio.ts` exactly mimics this array ordering to generate the matching keys.
+- **Rule**: If you add, remove, or reorder items in `data/phase-one.ts`, you **must** run `npm run generate:audio` to synchronize and re-generate the correct audio files.
+
+### 3. Styling & Aesthetics 
+- This project relies on a deeply curated color palette ("rainbow flow": pink, teal, yellow, green, orange, red, purple, blue). 
+- Use the CSS variables in your styles, such as `var(--pink)`, `var(--teal)`.
+- Use a playful, premium, interactive design approach with animations and hover effects.
+
+## Coding Style
+- Write clean and strictly typed TypeScript code.
+- Prefer React functional components and hooks.
+- Prefix React events properly.
+- All copy should maintain the bilingual format (e.g., `en`: English phrase, `pt`: Portuguese translation).

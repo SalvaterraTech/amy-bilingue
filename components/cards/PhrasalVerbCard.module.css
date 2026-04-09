@@ -16,7 +16,6 @@
 
 .pill {
   display: inline-block;
-  background: var(--purple);
   color: #fff;
   font-weight: 800;
   font-size: 0.8rem;
@@ -37,7 +36,6 @@
   font-size: 0.95rem;
   font-weight: 700;
   font-style: italic;
-  color: var(--purple);
   line-height: 1.4;
   margin-bottom: 4px;
 }

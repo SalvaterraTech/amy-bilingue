@@ -9,7 +9,7 @@ interface Props extends ObjectItem {
   color: Color;
 }
 
-export default function ObjCard({ emoji, en, pt, phrase, phrasePt, audioFile, color }: Props) {
+export default function ObjCard({ icon, en, pt, phrase, phrasePt, audioFile, color }: Props) {
   const { play, currentFile } = useAudio();
   const isPlaying = currentFile === audioFile;
 
@@ -22,7 +22,7 @@ export default function ObjCard({ emoji, en, pt, phrase, phrasePt, audioFile, co
       aria-label={`Play: ${phrase}`}
       onKeyDown={e => e.key === 'Enter' && play(audioFile, phrase)}
     >
-      <div className={styles.emoji}>{emoji}</div>
+      <div className={styles.emoji}>{icon}</div>
       <p className={styles.name}>{en}</p>
       <p className={styles.namePt}>{pt}</p>
       <p className={styles.phrase}>&ldquo;{phrase}&rdquo;</p>

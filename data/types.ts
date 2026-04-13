@@ -47,7 +47,7 @@ export interface PhrasalVerbItem {
 /** Room/environment object: emoji icon + vocabulary + example sentence */
 export interface ObjectItem {
   type: 'object';
-  emoji: string;
+  icon: ReactNode;
   en: string;        // object name in English
   pt: string;        // object name in Portuguese
   phrase: string;    // example sentence (English) — also used as TTS input

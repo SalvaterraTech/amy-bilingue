@@ -73,3 +73,10 @@
   text-shadow: 2px 2px 0 rgba(0,0,0,0.1);
   opacity: 0.95;
 }
+
+@media (max-width: 600px) {
+  .badge {
+    font-size: 1rem;
+    letter-spacing: 0.5px;
+  }
+}

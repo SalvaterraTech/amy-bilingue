@@ -1,4 +1,5 @@
 // ── Amy Bilingue — Type Definitions ──────────────────────────────────────────
+import type { ReactNode } from 'react';
 
 export type Color =
   | 'pink'
@@ -114,7 +115,7 @@ export interface Section {
   title: string;
   /** Inner heading for grammar/tips boxes (optional) */
   boxTitle?: string;
-  icon: string;
+  icon: ReactNode;
   color: Color;
   layout: SectionLayout;
   items: CardItem[];

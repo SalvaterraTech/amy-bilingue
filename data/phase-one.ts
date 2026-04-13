@@ -4,6 +4,7 @@
 // To regenerate audio: npm run generate:audio
 
 import type { PhaseData } from './types';
+import { Icons } from './icons';
 
 export const phaseOne: PhaseData = {
   id: 'phase-one',
@@ -19,7 +20,7 @@ export const phaseOne: PhaseData = {
       id: 'manha',
       navTag: 'Manhã',
       title: 'Bom dia / Acordando',
-      icon: '🌅',
+      icon: Icons.manha,
       color: 'pink',
       layout: 'phrase-grid',
       items: [
@@ -43,7 +44,7 @@ export const phaseOne: PhaseData = {
       id: 'alimentacao',
       navTag: 'Alimentação',
       title: 'Alimentação',
-      icon: '🍼',
+      icon: Icons.alimentacao,
       color: 'teal',
       layout: 'phrase-grid',
       items: [
@@ -63,7 +64,7 @@ export const phaseOne: PhaseData = {
       id: 'fralda',
       navTag: 'Fralda',
       title: 'Troca de Fralda',
-      icon: '👶',
+      icon: Icons.fralda,
       color: 'yellow',
       layout: 'phrase-grid',
       items: [
@@ -81,7 +82,7 @@ export const phaseOne: PhaseData = {
       id: 'banho',
       navTag: 'Banho',
       title: 'Banho',
-      icon: '🛁',
+      icon: Icons.banho,
       color: 'green',
       layout: 'phrase-grid',
       items: [
@@ -103,7 +104,7 @@ export const phaseOne: PhaseData = {
       id: 'dormir',
       navTag: 'Dormir',
       title: 'Hora de Dormir',
-      icon: '😴',
+      icon: Icons.dormir,
       color: 'orange',
       layout: 'phrase-grid',
       items: [
@@ -123,7 +124,7 @@ export const phaseOne: PhaseData = {
       id: 'consolar',
       navTag: 'Consolar',
       title: 'Quando Ela Está Chorando',
-      icon: '😢',
+      icon: Icons.consolar,
       color: 'red',
       layout: 'phrase-grid',
       items: [
@@ -141,7 +142,7 @@ export const phaseOne: PhaseData = {
       id: 'brincar',
       navTag: 'Brincar',
       title: 'Brincando e Estimulando',
-      icon: '🎮',
+      icon: Icons.brincar,
       color: 'purple',
       layout: 'phrase-grid',
       items: [
@@ -162,7 +163,7 @@ export const phaseOne: PhaseData = {
       id: 'carinho',
       navTag: 'Carinho',
       title: 'Carinho e Afeto',
-      icon: '🤗',
+      icon: Icons.carinho,
       color: 'blue',
       layout: 'phrase-grid',
       items: [
@@ -182,7 +183,7 @@ export const phaseOne: PhaseData = {
       id: 'itens',
       navTag: 'Itens',
       title: 'Itens do Bebê',
-      icon: '🍼',
+      icon: Icons.itens,
       color: 'pink',
       layout: 'vocab-grid',
       items: [
@@ -206,7 +207,7 @@ export const phaseOne: PhaseData = {
       id: 'musicas',
       navTag: 'Músicas',
       title: 'Músicas Essenciais para Cantar',
-      icon: '🎵',
+      icon: Icons.musicas,
       color: 'teal',
       layout: 'songs-grid',
       items: [
@@ -224,7 +225,7 @@ export const phaseOne: PhaseData = {
       id: 'phrasal',
       navTag: 'Phrasal Verbs',
       title: 'Phrasal Verbs do Dia a Dia',
-      icon: '💬',
+      icon: Icons.phrasal,
       color: 'yellow',
       layout: 'phrasal-grid',
       items: [
@@ -243,7 +244,7 @@ export const phaseOne: PhaseData = {
       id: 'objetos',
       navTag: 'Quarto',
       title: 'Quarto do Bebê',
-      icon: '🛏️',
+      icon: Icons.objetos,
       color: 'green',
       layout: 'object-grid',
       items: [
@@ -270,7 +271,7 @@ export const phaseOne: PhaseData = {
       navTag: 'Gramática',
       title: 'Gramática Contextual',
       boxTitle: 'Como o inglês entra no cérebro dela agora',
-      icon: '🧠',
+      icon: Icons.gramatica,
       color: 'orange',
       layout: 'grammar-box',
       items: [
@@ -307,7 +308,7 @@ export const phaseOne: PhaseData = {
       navTag: 'Dicas',
       title: 'Dicas',
       boxTitle: 'Regras de Ouro para os Papais',
-      icon: '⚙️',
+      icon: Icons.dicas,
       color: 'red',
       layout: 'tips-box',
       items: [

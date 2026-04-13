@@ -78,6 +78,22 @@
   line-height: 1.6;
 }
 
+@media (max-width: 600px) {
+  .grammarBox {
+    padding: 20px 18px;
+  }
+
+  .grammarItem {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .grammarTag {
+    min-width: unset;
+    align-self: flex-start;
+  }
+}
+
 /* ── Tips Box ── */
 .tipsBox {
   background: linear-gradient(135deg, #fff0f0, #ffe0e0);

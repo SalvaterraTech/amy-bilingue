@@ -67,12 +67,12 @@ export const phaseOne: PhaseData = {
       color: 'yellow',
       layout: 'phrase-grid',
       items: [
-        { type: 'phrase', en: "Let's change your diaper!",  pt: 'Vamos trocar sua fralda!',        audioFile: '/sounds/phase-one/fralda-001.mp3' },
-        { type: 'phrase', en: 'You have a dirty diaper!',   pt: 'Você está com a fralda suja!',    audioFile: '/sounds/phase-one/fralda-002.mp3' },
-        { type: 'phrase', en: 'Let me clean you up.',       pt: 'Deixa eu te limpar.',             audioFile: '/sounds/phase-one/fralda-003.mp3' },
-        { type: 'phrase', en: 'There we go! All clean!',    pt: 'Pronto! Toda limpinha!',          audioFile: '/sounds/phase-one/fralda-004.mp3' },
-        { type: 'phrase', en: "Doesn't that feel better?",  pt: 'Não está melhor assim?',          audioFile: '/sounds/phase-one/fralda-005.mp3' },
-        { type: 'phrase', en: "You're all fresh now!",      pt: 'Você está toda fresquinha agora!', audioFile: '/sounds/phase-one/fralda-006.mp3' },
+        { type: 'phrase', en: "Let's change your diaper!",  pt: 'Vamos trocar sua fralda!',        audioFile: '/sounds/phase-one/fralda-001-ash.mp3' },
+        { type: 'phrase', en: 'You have a dirty diaper!',   pt: 'Você está com a fralda suja!',    audioFile: '/sounds/phase-one/fralda-002-ash.mp3' },
+        { type: 'phrase', en: 'Let me clean you up.',       pt: 'Deixa eu te limpar.',             audioFile: '/sounds/phase-one/fralda-003-ash.mp3' },
+        { type: 'phrase', en: 'There we go! All clean!',    pt: 'Pronto! Toda limpinha!',          audioFile: '/sounds/phase-one/fralda-004-ash.mp3' },
+        { type: 'phrase', en: "Doesn't that feel better?",  pt: 'Não está melhor assim?',          audioFile: '/sounds/phase-one/fralda-005-ash.mp3' },
+        { type: 'phrase', en: "You're all fresh now!",      pt: 'Você está toda fresquinha agora!', audioFile: '/sounds/phase-one/fralda-006-ash.mp3' },
       ],
     },
 

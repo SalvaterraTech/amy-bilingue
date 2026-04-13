@@ -127,12 +127,12 @@ export const phaseOne: PhaseData = {
       color: 'red',
       layout: 'phrase-grid',
       items: [
-        { type: 'phrase', en: "What's wrong, baby?",             pt: 'O que foi, bebê?',                     audioFile: '/sounds/phase-one/consolar-001.mp3' },
-        { type: 'phrase', en: "It's okay, I'm here.",            pt: 'Está tudo bem, estou aqui.',           audioFile: '/sounds/phase-one/consolar-002.mp3' },
-        { type: 'phrase', en: "Don't cry, don't cry.",           pt: 'Não chora, não chora.',                audioFile: '/sounds/phase-one/consolar-003.mp3' },
-        { type: 'phrase', en: "Daddy's got you.",                pt: 'O papai está com você.',               audioFile: '/sounds/phase-one/consolar-004.mp3' },
-        { type: 'phrase', en: 'Are you cold? Are you hot?',      pt: 'Você está com frio? Com calor?',       audioFile: '/sounds/phase-one/consolar-005.mp3' },
-        { type: 'phrase', en: 'Everything is going to be okay.', pt: 'Vai ficar tudo bem.',                  audioFile: '/sounds/phase-one/consolar-006.mp3' },
+        { type: 'phrase', en: "What's wrong, baby?",             pt: 'O que foi, bebê?',                     audioFile: '/sounds/phase-one/consolar-001-shimmer.mp3' },
+        { type: 'phrase', en: "It's okay, I'm here.",            pt: 'Está tudo bem, estou aqui.',           audioFile: '/sounds/phase-one/consolar-002-shimmer.mp3' },
+        { type: 'phrase', en: "Don't cry, don't cry.",           pt: 'Não chora, não chora.',                audioFile: '/sounds/phase-one/consolar-003-shimmer.mp3' },
+        { type: 'phrase', en: "Daddy's got you.",                pt: 'O papai está com você.',               audioFile: '/sounds/phase-one/consolar-004-shimmer.mp3' },
+        { type: 'phrase', en: 'Are you cold? Are you hot?',      pt: 'Você está com frio? Com calor?',       audioFile: '/sounds/phase-one/consolar-005-shimmer.mp3' },
+        { type: 'phrase', en: 'Everything is going to be okay.', pt: 'Vai ficar tudo bem.',                  audioFile: '/sounds/phase-one/consolar-006-shimmer.mp3' },
       ],
     },
 

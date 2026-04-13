@@ -77,7 +77,8 @@ function renderSectionContent(section: Section) {
       return (
         <div className={styles.grammarBox}>
           {section.boxTitle && (
-            <h3 style={{ fontFamily: 'var(--font-display)', fontSize: '1.4rem', marginBottom: '18px', color: `var(--${section.color})` }}>
+            <h3 className={styles.boxTitleHeader} style={{ color: `var(--${section.color})` }}>
+              {section.icon}
               {section.boxTitle}
             </h3>
           )}
@@ -97,8 +98,9 @@ function renderSectionContent(section: Section) {
       return (
         <div className={styles.tipsBox}>
           {section.boxTitle && (
-            <h3 style={{ fontFamily: 'var(--font-display)', fontSize: '1.4rem', marginBottom: '16px', color: `var(--${section.color})` }}>
-              {section.icon} {section.boxTitle}
+            <h3 className={styles.boxTitleHeader} style={{ color: `var(--${section.color})` }}>
+              {section.icon}
+              {section.boxTitle}
             </h3>
           )}
           {(section.items as TipItem[]).map((item, i) => (

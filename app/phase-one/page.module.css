@@ -94,6 +94,34 @@
   }
 }
 
+/* ── Box title shared header ── */
+.boxTitleHeader {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  margin-bottom: 18px;
+}
+
+.boxTitleHeader svg {
+  flex-shrink: 0;
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+@media (max-width: 600px) {
+  .boxTitleHeader {
+    align-items: flex-start;
+  }
+
+  .boxTitleHeader svg {
+    width: 2rem;
+    height: 2rem;
+    margin-top: 2px;
+  }
+}
+
 /* ── Tips Box ── */
 .tipsBox {
   background: linear-gradient(135deg, #fff0f0, #ffe0e0);

@@ -3,16 +3,16 @@
 import { useRef, useState, useCallback } from 'react';
 
 interface UseAudioReturn {
-  play: (audioKey: string | undefined, fallbackText: string) => void;
+  play: (audioFile: string | undefined, fallbackText: string) => void;
   stop: () => void;
   isPlaying: boolean;
-  currentKey: string | null;
+  currentFile: string | null;
 }
 
 export function useAudio(): UseAudioReturn {
-  const audioRef   = useRef<HTMLAudioElement | null>(null);
-  const [isPlaying, setIsPlaying] = useState(false);
-  const [currentKey, setCurrentKey] = useState<string | null>(null);
+  const audioRef    = useRef<HTMLAudioElement | null>(null);
+  const [isPlaying,   setIsPlaying]   = useState(false);
+  const [currentFile, setCurrentFile] = useState<string | null>(null);
 
   const stop = useCallback(() => {
     if (audioRef.current) {
@@ -24,13 +24,13 @@ export function useAudio(): UseAudioReturn {
       window.speechSynthesis?.cancel();
     }
     setIsPlaying(false);
-    setCurrentKey(null);
+    setCurrentFile(null);
   }, []);
 
   const speakSynthesis = useCallback((text: string) => {
     if (typeof window === 'undefined') return;
     window.speechSynthesis?.cancel();
-    const clean = text.replace(/[\u201c\u201d\u2018\u2019"']/g, '').trim();
+    const clean  = text.replace(/[\u201c\u201d\u2018\u2019"']/g, '').trim();
     const utter  = new SpeechSynthesisUtterance(clean);
     utter.lang   = 'en-US';
     utter.rate   = 0.88;
@@ -41,25 +41,24 @@ export function useAudio(): UseAudioReturn {
       voices.find(v => v.lang === 'en-US') ||
       voices.find(v => v.lang.startsWith('en'));
     if (preferred) utter.voice = preferred;
-    utter.onend  = () => { setIsPlaying(false); setCurrentKey(null); };
+    utter.onend = () => { setIsPlaying(false); setCurrentFile(null); };
     window.speechSynthesis.speak(utter);
     setIsPlaying(true);
   }, []);
 
-  const play = useCallback((audioKey: string | undefined, fallbackText: string) => {
+  const play = useCallback((audioFile: string | undefined, fallbackText: string) => {
     stop();
 
-    if (audioKey) {
-      const src   = `/sounds/sage-${audioKey}.mp3`;
-      const audio = new Audio(src);
+    if (audioFile) {
+      const audio = new Audio(audioFile);
       audioRef.current = audio;
 
-      audio.onplay  = () => { setIsPlaying(true); setCurrentKey(audioKey); };
-      audio.onended = () => { audioRef.current = null; setIsPlaying(false); setCurrentKey(null); };
+      audio.onplay  = () => { setIsPlaying(true);  setCurrentFile(audioFile); };
+      audio.onended = () => { audioRef.current = null; setIsPlaying(false); setCurrentFile(null); };
       audio.onerror = () => {
         audioRef.current = null;
         setIsPlaying(false);
-        setCurrentKey(null);
+        setCurrentFile(null);
         speakSynthesis(fallbackText);
       };
 
@@ -69,5 +68,5 @@ export function useAudio(): UseAudioReturn {
     }
   }, [stop, speakSynthesis]);
 
-  return { play, stop, isPlaying, currentKey };
+  return { play, stop, isPlaying, currentFile };
 }

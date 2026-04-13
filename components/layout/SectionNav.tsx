@@ -1,9 +1,9 @@
 import Link from 'next/link';
-import type { SectionData } from '@/data/types';
+import type { Section } from '@/data/types';
 import styles from './SectionNav.module.css';
 
 interface Props {
-  sections: SectionData[];
+  sections: Section[];
 }
 
 export default function SectionNav({ sections }: Props) {
@@ -15,7 +15,7 @@ export default function SectionNav({ sections }: Props) {
           href={`#${section.id}`}
           className={`${styles.link} bg-${section.color}`}
         >
-          {section.icon} {section.title}
+          {section.icon} {section.navTag}
         </Link>
       ))}
     </nav>

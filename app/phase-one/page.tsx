@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import Header from '@/components/layout/Header';
 import SectionNav from '@/components/layout/SectionNav';
 import SectionTitle from '@/components/ui/SectionTitle';
@@ -8,195 +9,126 @@ import PhrasalVerbCard from '@/components/cards/PhrasalVerbCard';
 import ObjCard from '@/components/cards/ObjCard';
 import SongCard from '@/components/cards/SongCard';
 
-import {
-  morning, feeding, diaper, bath, sleep, comfort, play, affection,
-  babyItems, songs, phrasalVerbs, babyRoom, grammar, tips
-} from '@/data/phase-one';
+import { phaseOne } from '@/data/phase-one';
+import type {
+  Section,
+  PhraseItem,
+  VocabItem,
+  PhrasalVerbItem,
+  ObjectItem,
+  SongItem,
+  GrammarItem,
+  TipItem,
+} from '@/data/types';
 
 import styles from './page.module.css';
-import Link from 'next/link';
+
+// ── Section content renderer — dispatches on section.layout ──────────────────
+
+function renderSectionContent(section: Section) {
+  switch (section.layout) {
+
+    case 'phrase-grid':
+      return (
+        <div className={styles.cardsGrid}>
+          {(section.items as PhraseItem[]).map((item, i) => (
+            <PhraseCard key={i} {...item} color={section.color} />
+          ))}
+        </div>
+      );
+
+    case 'vocab-grid':
+      return (
+        <div className={styles.cardsGrid}>
+          {(section.items as VocabItem[]).map((item, i) => (
+            <ItemCard key={i} {...item} color={section.color} />
+          ))}
+        </div>
+      );
+
+    case 'phrasal-grid':
+      return (
+        <div className={styles.pvGrid}>
+          {(section.items as PhrasalVerbItem[]).map((item, i) => (
+            <PhrasalVerbCard key={i} {...item} color={section.color} />
+          ))}
+        </div>
+      );
+
+    case 'object-grid':
+      return (
+        <div className={styles.objGrid}>
+          {(section.items as ObjectItem[]).map((item, i) => (
+            <ObjCard key={i} {...item} color={section.color} />
+          ))}
+        </div>
+      );
+
+    case 'songs-grid':
+      return (
+        <div className={styles.songsGrid}>
+          {(section.items as SongItem[]).map((item, i) => (
+            <SongCard key={i} {...item} color={section.color} />
+          ))}
+        </div>
+      );
+
+    case 'grammar-box':
+      return (
+        <div className={styles.grammarBox}>
+          {section.boxTitle && (
+            <h3 style={{ fontFamily: 'var(--font-display)', fontSize: '1.4rem', marginBottom: '18px', color: `var(--${section.color})` }}>
+              {section.boxTitle}
+            </h3>
+          )}
+          {(section.items as GrammarItem[]).map((item, i) => (
+            <div key={i} className={styles.grammarItem}>
+              <span className={styles.grammarTag}>{item.tag}</span>
+              <div className={styles.grammarContent}>
+                {item.content}
+                <em>{item.example}</em>
+              </div>
+            </div>
+          ))}
+        </div>
+      );
+
+    case 'tips-box':
+      return (
+        <div className={styles.tipsBox}>
+          {section.boxTitle && (
+            <h3 style={{ fontFamily: 'var(--font-display)', fontSize: '1.4rem', marginBottom: '16px', color: `var(--${section.color})` }}>
+              {section.icon} {section.boxTitle}
+            </h3>
+          )}
+          {(section.items as TipItem[]).map((item, i) => (
+            <div key={i} className={styles.tipItem}>
+              <div className={styles.tipNum}>{item.number}</div>
+              <p dangerouslySetInnerHTML={{ __html: item.text }} />
+            </div>
+          ))}
+        </div>
+      );
+  }
+}
+
+// ── Page ─────────────────────────────────────────────────────────────────────
 
 export default function PhaseOne() {
-  // A ordem flui exatamente como o arco-íris original (pink, teal, yellow, green, orange, red, purple, blue)
-  const sections = [
-    { id: 'manha',       icon: '🌅', title: 'Manhã',         color: 'pink' as const },
-    { id: 'alimentacao', icon: '🍼', title: 'Alimentação',   color: 'teal' as const },
-    { id: 'fralda',      icon: '👶', title: 'Fralda',        color: 'yellow' as const },
-    { id: 'banho',       icon: '🛁', title: 'Banho',         color: 'green' as const },
-    { id: 'dormir',      icon: '😴', title: 'Dormir',        color: 'orange' as const },
-    { id: 'consolar',    icon: '😢', title: 'Consolar',      color: 'red' as const },
-    { id: 'brincar',     icon: '🎮', title: 'Brincar',       color: 'purple' as const },
-    { id: 'carinho',     icon: '🤗', title: 'Carinho',       color: 'blue' as const },
-    { id: 'itens',       icon: '🍼', title: 'Itens do Bebê', color: 'pink' as const },
-    { id: 'musicas',     icon: '🎵', title: 'Músicas',       color: 'teal' as const },
-    { id: 'phrasal',     icon: '💬', title: 'Phrasal Verbs', color: 'yellow' as const },
-    { id: 'objetos',     icon: '🛏️', title: 'Quarto do Bebê',color: 'green' as const },
-    { id: 'gramatica',   icon: '🧠', title: 'Gramática',     color: 'orange' as const },
-    { id: 'dicas',       icon: '⚙️', title: 'Dicas',         color: 'red' as const },
-  ];
-
-  let audioIndex = 1;
-  const nextKey = () => String(audioIndex++).padStart(3, '0');
-
   return (
     <>
       <Header />
-      <SectionNav sections={sections} />
+      <SectionNav sections={phaseOne.sections} />
 
       <main className={styles.main}>
-        {/* ── MANHÃ ── */}
-        <section className={styles.section} id="manha">
-          <SectionTitle icon="🌅" title="Bom dia / Acordando" color="pink" />
-          <div className={styles.cardsGrid}>
-            {morning.map((card, idx) => (
-              <PhraseCard key={idx} {...card} color="pink" audioKey={card.audioKey ?? nextKey()} />
-            ))}
-          </div>
-        </section>
-
-        {/* ── ALIMENTAÇÃO ── */}
-        <section className={styles.section} id="alimentacao">
-          <SectionTitle icon="🍼" title="Alimentação" color="teal" />
-          <div className={styles.cardsGrid}>
-            {feeding.map((card, idx) => (
-              <PhraseCard key={idx} {...card} color="teal" audioKey={card.audioKey ?? nextKey()} />
-            ))}
-          </div>
-        </section>
-
-        {/* ── FRALDA ── */}
-        <section className={styles.section} id="fralda">
-          <SectionTitle icon="👶" title="Troca de Fralda" color="yellow" />
-          <div className={styles.cardsGrid}>
-            {diaper.map((card, idx) => (
-              <PhraseCard key={idx} {...card} color="yellow" audioKey={card.audioKey ?? nextKey()} />
-            ))}
-          </div>
-        </section>
-
-        {/* ── BANHO ── */}
-        <section className={styles.section} id="banho">
-          <SectionTitle icon="🛁" title="Banho" color="green" />
-          <div className={styles.cardsGrid}>
-            {bath.map((card, idx) => (
-              <PhraseCard key={idx} {...card} color="green" audioKey={card.audioKey ?? nextKey()} />
-            ))}
-          </div>
-        </section>
-
-        {/* ── DORMIR ── */}
-        <section className={styles.section} id="dormir">
-          <SectionTitle icon="😴" title="Hora de Dormir" color="orange" />
-          <div className={styles.cardsGrid}>
-            {sleep.map((card, idx) => (
-              <PhraseCard key={idx} {...card} color="orange" audioKey={card.audioKey ?? nextKey()} />
-            ))}
-          </div>
-        </section>
-
-        {/* ── CONSOLAR ── */}
-        <section className={styles.section} id="consolar">
-          <SectionTitle icon="😢" title="Quando Ela Está Chorando" color="red" />
-          <div className={styles.cardsGrid}>
-            {comfort.map((card, idx) => (
-              <PhraseCard key={idx} {...card} color="red" audioKey={card.audioKey ?? nextKey()} />
-            ))}
-          </div>
-        </section>
-
-        {/* ── BRINCAR ── */}
-        <section className={styles.section} id="brincar">
-          <SectionTitle icon="🎮" title="Brincando e Estimulando" color="purple" />
-          <div className={styles.cardsGrid}>
-            {play.map((card, idx) => (
-              <PhraseCard key={idx} {...card} color="purple" audioKey={card.audioKey ?? nextKey()} />
-            ))}
-          </div>
-        </section>
-
-        {/* ── CARINHO ── */}
-        <section className={styles.section} id="carinho">
-          <SectionTitle icon="🤗" title="Carinho e Afeto" color="blue" />
-          <div className={styles.cardsGrid}>
-            {affection.map((card, idx) => (
-              <PhraseCard key={idx} {...card} color="blue" audioKey={card.audioKey ?? nextKey()} />
-            ))}
-          </div>
-        </section>
-
-        {/* ── ITENS DO BEBÊ ── */}
-        <section className={styles.section} id="itens">
-          <SectionTitle icon="🍼" title="Itens do Bebê" color="pink" />
-          <div className={styles.cardsGrid}>
-            {babyItems.map((item, idx) => (
-              <ItemCard key={idx} {...item} color="pink" audioKey={item.audioKey ?? nextKey()} />
-            ))}
-          </div>
-        </section>
-
-        {/* ── MÚSICAS ── */}
-        <section className={styles.section} id="musicas">
-          <SectionTitle icon="🎵" title="Músicas Essenciais para Cantar" color="teal" />
-          <div className={styles.songsGrid}>
-            {songs.map((song, idx) => (
-              <SongCard key={idx} {...song} color="teal" />
-            ))}
-          </div>
-        </section>
-
-        {/* ── PHRASAL VERBS ── */}
-        <section className={styles.section} id="phrasal">
-          <SectionTitle icon="💬" title="Phrasal Verbs do Dia a Dia" color="yellow" />
-          <div className={styles.pvGrid}>
-            {phrasalVerbs.map((pv, idx) => (
-              <PhrasalVerbCard key={idx} {...pv} color="yellow" audioKey={pv.audioKey ?? nextKey()} />
-            ))}
-          </div>
-        </section>
-
-        {/* ── OBJETOS DA CASA ── */}
-        <section className={styles.section} id="objetos">
-          <SectionTitle icon="🛏️" title="Quarto do Bebê" color="green" />
-          <div className={styles.objGrid}>
-            {babyRoom.map((obj, idx) => (
-              <ObjCard key={idx} {...obj} color="green" audioKey={obj.audioKey ?? nextKey()} />
-            ))}
-          </div>
-        </section>
-
-        {/* ── GRAMÁTICA ── */}
-        <section className={styles.section} id="gramatica">
-          <SectionTitle icon="🧠" title="Gramática Contextual" color="orange" />
-          <div className={styles.grammarBox}>
-            <h3 style={{ fontFamily: 'var(--font-display)', fontSize: '1.4rem', marginBottom: '18px', color: 'var(--orange)' }}>
-              Como o inglês entra no cérebro dela agora
-            </h3>
-            {grammar.map((item, idx) => (
-              <div key={idx} className={styles.grammarItem}>
-                <span className={styles.grammarTag}>{item.tag}</span>
-                <div className={styles.grammarContent}>
-                  {item.content}
-                  <em>{item.example}</em>
-                </div>
-              </div>
-            ))}
-          </div>
-        </section>
-
-        {/* ── DICAS ── */}
-        <section className={styles.section} id="dicas">
-          <div className={styles.tipsBox}>
-            <h3 style={{ fontFamily: 'var(--font-display)', fontSize: '1.4rem', marginBottom: '16px', color: 'var(--red)' }}>
-              ⚙️ Regras de Ouro para os Papais
-            </h3>
-            {tips.map((tip, idx) => (
-              <div key={idx} className={styles.tipItem}>
-                <div className={styles.tipNum}>{tip.number}</div>
-                <p dangerouslySetInnerHTML={{ __html: tip.text }} />
-              </div>
-            ))}
-          </div>
-        </section>
+        {phaseOne.sections.map(section => (
+          <section key={section.id} className={styles.section} id={section.id}>
+            {section.layout !== 'grammar-box' && section.layout !== 'tips-box' && (
+              <SectionTitle icon={section.icon} title={section.title} color={section.color} />
+            )}
+            {renderSectionContent(section)}
+          </section>
+        ))}
       </main>
 
       <footer className={styles.footer}>

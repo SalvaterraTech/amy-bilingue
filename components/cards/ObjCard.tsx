@@ -2,25 +2,25 @@
 
 import { useAudio } from '@/hooks/useAudio';
 import PlayButton from '@/components/ui/PlayButton';
-import type { Color, ObjCardData } from '@/data/types';
+import type { Color, ObjectItem } from '@/data/types';
 import styles from './ObjCard.module.css';
 
-interface Props extends ObjCardData {
+interface Props extends ObjectItem {
   color: Color;
 }
 
-export default function ObjCard({ emoji, en, pt, phrase, phrasePt, audioKey, color }: Props) {
-  const { play, currentKey } = useAudio();
-  const isPlaying = currentKey === (audioKey ?? phrase);
+export default function ObjCard({ emoji, en, pt, phrase, phrasePt, audioFile, color }: Props) {
+  const { play, currentFile } = useAudio();
+  const isPlaying = currentFile === audioFile;
 
   return (
     <div
       className={`obj-card c-${color} ${styles.card}`}
-      onClick={() => play(audioKey, phrase)}
+      onClick={() => play(audioFile, phrase)}
       role="button"
       tabIndex={0}
       aria-label={`Play: ${phrase}`}
-      onKeyDown={e => e.key === 'Enter' && play(audioKey, phrase)}
+      onKeyDown={e => e.key === 'Enter' && play(audioFile, phrase)}
     >
       <div className={styles.emoji}>{emoji}</div>
       <p className={styles.name}>{en}</p>

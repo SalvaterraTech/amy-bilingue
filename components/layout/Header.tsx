@@ -3,7 +3,13 @@ import styles from './Header.module.css';
 export default function Header() {
   return (
     <header className={styles.header}>
-      <div className={styles.stars}>⭐ 🌙 ⭐ 🌟 ⭐</div>
+      <div className={styles.stars}>
+        <span>⭐</span>
+        <span>🌙</span>
+        <span>⭐</span>
+        <span>☀️</span>
+        <span>⭐</span>
+      </div>
       <h1 className={styles.title}>
         Amy <span>Bilingue</span> <span className={styles.bottle}>🍼</span>
       </h1>

@@ -119,7 +119,14 @@ function renderSectionContent(section: Section) {
 export default function PhaseOne() {
   return (
     <>
-      <Header />
+      <Header
+        phaseNumber={phaseOne.number}
+        phaseTitle={phaseOne.title}
+        ageRange={phaseOne.ageRange}
+        emoji="🍼"
+        gradient="linear-gradient(135deg, #FF6B9D 0%, #FFB347 50%, #FFD93D 100%)"
+        accentColor="rgba(255,255,255,0.9)"
+      />
       <SectionNav sections={phaseOne.sections} />
 
       <main className={styles.main}>
@@ -136,7 +143,7 @@ export default function PhaseOne() {
       <footer className={styles.footer}>
         <Link href="/" style={{ color: '#bbb', textDecoration: 'none' }}>🏠 Início</Link>
         &nbsp;·&nbsp;
-        Próxima: <Link href="#" style={{ color: '#FF9A3C', textDecoration: 'none' }}>Fase 2 — Bebê Exploradora 🌱 →</Link>
+        Próxima: <Link href="/phase-two" style={{ color: '#FF9A3C', textDecoration: 'none' }}>Fase 2 — Bebê Exploradora 🌱 →</Link>
       </footer>
     </>
   );

@@ -15,6 +15,13 @@ import {
   Brain,
   Lightbulb,
   FirstAid,
+  // Phase 2 section icons
+  Dog,
+  Person,
+  HandWaving,
+  Palette,
+  HandsClapping,
+  Rainbow,
   // Song icons
   Star,
   Boat,
@@ -22,7 +29,9 @@ import {
   Moon as MoonSong,
   Bus,
   SmileyWink,
-  // Object icons
+  Horse,
+  Fish,
+  // Object icons (Phase 1)
   Lamp,
   PawPrint,
   Armchair,
@@ -37,6 +46,14 @@ import {
   Books,
   Sparkle,
   PicnicTable,
+  // Object icons (Phase 2 — Banheiro)
+  Towel,
+  Tooth,
+  Toilet,
+  SprayBottle,
+  HairDryer,
+  Shower,
+  HandSoap,
 } from '@phosphor-icons/react/dist/ssr';
 
 const SIZE  = 20;
@@ -58,18 +75,30 @@ export const Icons = {
   gramatica:   <Brain          size={SIZE} weight={WEIGHT} />,
   dicas:       <Lightbulb      size={SIZE} weight={WEIGHT} />,
   saude:       <FirstAid       size={SIZE} weight={WEIGHT} />,
+  // Phase 2
+  animais:     <Dog            size={SIZE} weight={WEIGHT} />,
+  corpo:       <Person         size={SIZE} weight={WEIGHT} />,
+  acoes:       <HandWaving     size={SIZE} weight={WEIGHT} />,
+  cores:       <Palette        size={SIZE} weight={WEIGHT} />,
 } as const;
 
 const SONG_SIZE   = 32;
 const SONG_WEIGHT = 'bold' as const;
 
 export const SongIcons = {
-  twinkle:    <Star       size={SONG_SIZE} weight={SONG_WEIGHT} />,
-  rowRow:     <Boat       size={SONG_SIZE} weight={SONG_WEIGHT} />,
-  sunshine:   <SunSong    size={SONG_SIZE} weight={SONG_WEIGHT} />,
-  hush:       <MoonSong   size={SONG_SIZE} weight={SONG_WEIGHT} />,
-  wheels:     <Bus        size={SONG_SIZE} weight={SONG_WEIGHT} />,
-  happy:      <SmileyWink size={SONG_SIZE} weight={SONG_WEIGHT} />,
+  twinkle:      <Star          size={SONG_SIZE} weight={SONG_WEIGHT} />,
+  rowRow:       <Boat          size={SONG_SIZE} weight={SONG_WEIGHT} />,
+  sunshine:     <SunSong       size={SONG_SIZE} weight={SONG_WEIGHT} />,
+  hush:         <MoonSong      size={SONG_SIZE} weight={SONG_WEIGHT} />,
+  wheels:       <Bus           size={SONG_SIZE} weight={SONG_WEIGHT} />,
+  happy:        <SmileyWink    size={SONG_SIZE} weight={SONG_WEIGHT} />,
+  // Phase 2
+  headShoulders: <Person       size={SONG_SIZE} weight={SONG_WEIGHT} />,
+  oldMacdonald:  <Horse        size={SONG_SIZE} weight={SONG_WEIGHT} />,
+  animalSounds:  <Dog          size={SONG_SIZE} weight={SONG_WEIGHT} />,
+  clapHands:     <HandsClapping size={SONG_SIZE} weight={SONG_WEIGHT} />,
+  openShut:      <HandWaving   size={SONG_SIZE} weight={SONG_WEIGHT} />,
+  babyShark:     <Fish         size={SONG_SIZE} weight={SONG_WEIGHT} />,
 } as const;
 
 const OBJ_SIZE   = 28;
@@ -90,4 +119,15 @@ export const ObjIcons = {
   dresser:       <Dresser      size={OBJ_SIZE} weight={OBJ_WEIGHT} />,
   rug:           <GridFour     size={OBJ_SIZE} weight={OBJ_WEIGHT} />,
   shelf:         <Books        size={OBJ_SIZE} weight={OBJ_WEIGHT} />,
+  // Phase 2 — Banheiro
+  bathtub:       <Bathtub      size={OBJ_SIZE} weight={OBJ_WEIGHT} />,
+  soap:          <HandSoap     size={OBJ_SIZE} weight={OBJ_WEIGHT} />,
+  shampoo:       <SprayBottle  size={OBJ_SIZE} weight={OBJ_WEIGHT} />,
+  towel:         <Towel        size={OBJ_SIZE} weight={OBJ_WEIGHT} />,
+  bathMirror:    <FrameCorners size={OBJ_SIZE} weight={OBJ_WEIGHT} />,
+  sink:          <Shower       size={OBJ_SIZE} weight={OBJ_WEIGHT} />,
+  toothbrush:    <Tooth        size={OBJ_SIZE} weight={OBJ_WEIGHT} />,
+  hairbrush:     <HairDryer    size={OBJ_SIZE} weight={OBJ_WEIGHT} />,
+  toilet:        <Toilet       size={OBJ_SIZE} weight={OBJ_WEIGHT} />,
+  potty:         <Baby         size={OBJ_SIZE} weight={OBJ_WEIGHT} />,
 } as const;

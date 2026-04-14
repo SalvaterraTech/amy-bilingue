@@ -43,9 +43,13 @@
 
 .grammarItem {
   display: flex;
-  align-items: flex-start;
-  gap: 14px;
-  margin-bottom: 16px;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 22px;
+}
+
+.grammarItem:last-child {
+  margin-bottom: 0;
 }
 
 .grammarTag {
@@ -55,18 +59,14 @@
   padding: 4px 14px;
   font-weight: 800;
   font-size: 0.76rem;
-  white-space: nowrap;
-  margin-top: 2px;
-  flex-shrink: 0;
   letter-spacing: 0.5px;
-  min-width: 155px;
-  text-align: center;
+  align-self: flex-start;
 }
 
 .grammarContent {
   font-size: 0.9rem;
   font-weight: 600;
-  line-height: 1.5;
+  line-height: 1.55;
 }
 
 .grammarContent em {
@@ -81,16 +81,6 @@
 @media (max-width: 600px) {
   .grammarBox {
     padding: 20px 18px;
-  }
-
-  .grammarItem {
-    flex-direction: column;
-    gap: 8px;
-  }
-
-  .grammarTag {
-    min-width: unset;
-    align-self: flex-start;
   }
 }
 

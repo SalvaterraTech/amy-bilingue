@@ -20,12 +20,13 @@ export default function Home() {
           🇺🇸 Fase 1: Recém-Nascida (0–6 meses)
         </Link>
         
-        <Link href="#" style={{
-          display: 'inline-block', background: '#ccc', color: '#fff', 
-          padding: '15px 30px', borderRadius: '50px', textDecoration: 'none', 
-          fontWeight: 700, fontSize: '1.1rem', pointerEvents: 'none'
+        <Link href="/phase-two" style={{
+          display: 'inline-block', background: '#FF9A3C', color: '#fff',
+          padding: '15px 30px', borderRadius: '50px', textDecoration: 'none',
+          fontWeight: 700, fontSize: '1.1rem', boxShadow: '0 4px 14px rgba(0,0,0,0.1)',
+          transition: 'transform 0.2s'
         }}>
-          Fase 2: Bebê Exploradora 🌱 (Em breve)
+          🌱 Fase 2: Bebê Exploradora (6–12 meses)
         </Link>
       </div>
     </div>

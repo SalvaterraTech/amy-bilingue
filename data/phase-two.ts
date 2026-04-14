@@ -1,0 +1,313 @@
+// ── Amy Bilingue — Phase Two Data ─────────────────────────────────────────────
+// Audio files live at /public/sounds/phase-two/{sectionId}-{001}.mp3
+// Each section has its own independent numbering (not a global counter).
+// To regenerate audio: npm run generate:audio --phase phase-two
+
+import type { PhaseData } from './types';
+import { Icons, ObjIcons, SongIcons } from './icons';
+
+export const phaseTwo: PhaseData = {
+  id: 'phase-two',
+  number: 2,
+  label: 'Fase 2',
+  title: 'Bebê Exploradora',
+  ageRange: '6–12 meses',
+
+  sections: [
+
+    // ── 1. MANHÃ ───────────────────────────────────────────────────────────────
+    {
+      id: 'manha',
+      navTag: 'Manhã',
+      title: 'Bom dia / Acordando',
+      icon: Icons.manha,
+      color: 'pink',
+      layout: 'phrase-grid',
+      items: [
+        { type: 'phrase', en: 'Good morning, little explorer!',      pt: 'Bom dia, pequena exploradora!',               audioFile: '/sounds/phase-two/manha-001-sage.mp3' },
+        { type: 'phrase', en: 'Good morning, sunshine!',             pt: 'Bom dia, meu sol!',                           audioFile: '/sounds/phase-two/manha-002-sage.mp3' },
+        { type: 'phrase', en: 'Rise and shine!',                     pt: 'Acorda e brilha!',                            audioFile: '/sounds/phase-two/manha-003-sage.mp3' },
+        { type: 'phrase', en: "Look who's awake and ready to play!", pt: 'Olha quem acordou e quer brincar!',           audioFile: '/sounds/phase-two/manha-004-sage.mp3' },
+        { type: 'phrase', en: 'Did you sleep well, my big girl?',    pt: 'Você dormiu bem, minha menina grande?',       audioFile: '/sounds/phase-two/manha-005-sage.mp3' },
+        { type: 'phrase', en: "There's my curious baby!",            pt: 'Aí está minha bebê curiosinha!',              audioFile: '/sounds/phase-two/manha-006-sage.mp3' },
+        { type: 'phrase', en: "It's morning! Time to explore!",      pt: 'É de manhã! Hora de explorar!',               audioFile: '/sounds/phase-two/manha-007-sage.mp3' },
+        { type: 'phrase', en: 'How are you feeling this morning?',   pt: 'Como você está se sentindo essa manhã?',      audioFile: '/sounds/phase-two/manha-008-sage.mp3' },
+        { type: 'phrase', en: "Look at that beautiful smile!",       pt: 'Olha esse sorriso lindo!',                    audioFile: '/sounds/phase-two/manha-009-sage.mp3' },
+        { type: 'phrase', en: "Let's start our day together!",       pt: 'Vamos começar nosso dia juntos!',             audioFile: '/sounds/phase-two/manha-010-sage.mp3' },
+      ],
+    },
+
+    // ── 2. ANIMAIS ────────────────────────────────────────────────────────────
+    {
+      id: 'animais',
+      navTag: 'Animais',
+      title: 'Primeiros Animais',
+      icon: Icons.animais,
+      color: 'green',
+      layout: 'phrase-grid',
+      items: [
+        { type: 'phrase', en: 'Look! A dog! The dog says woof woof!',         pt: 'Olha! Um cachorro! O cachorro faz au au!',         audioFile: '/sounds/phase-two/animais-001-alloy.mp3' },
+        { type: 'phrase', en: 'What does the cat say? Meow! Meow!',           pt: 'O que o gato faz? Miau! Miau!',                   audioFile: '/sounds/phase-two/animais-002-alloy.mp3' },
+        { type: 'phrase', en: 'The cow says moo! Mooooo!',                    pt: 'A vaca faz muuu! Muuuuu!',                        audioFile: '/sounds/phase-two/animais-003-alloy.mp3' },
+        { type: 'phrase', en: 'Look at the duck! Quack quack quack!',         pt: 'Olha o pato! Quá quá quá!',                      audioFile: '/sounds/phase-two/animais-004-alloy.mp3' },
+        { type: 'phrase', en: 'The horse says neigh! Neigh!',                 pt: 'O cavalo faz iiiii! Iiiiii!',                    audioFile: '/sounds/phase-two/animais-005-alloy.mp3' },
+        { type: 'phrase', en: 'What does the sheep say? Baa baa baa!',        pt: 'O que a ovelha faz? Béé béé béé!',               audioFile: '/sounds/phase-two/animais-006-alloy.mp3' },
+        { type: 'phrase', en: 'The pig says oink oink!',                      pt: 'O porquinho faz óinc óinc!',                     audioFile: '/sounds/phase-two/animais-007-alloy.mp3' },
+        { type: 'phrase', en: 'Look at the bird! Tweet tweet tweet!',         pt: 'Olha o passarinho! Piu piu piu!',                audioFile: '/sounds/phase-two/animais-008-alloy.mp3' },
+        { type: 'phrase', en: 'The lion says roar! ROAR!',                    pt: 'O leão faz rooar! ROOAR!',                       audioFile: '/sounds/phase-two/animais-009-alloy.mp3' },
+        { type: 'phrase', en: 'Can you say dog? Dog! Woof woof!',             pt: 'Você consegue falar cachorro? Cachorro! Au au!',  audioFile: '/sounds/phase-two/animais-010-alloy.mp3' },
+        { type: 'phrase', en: 'What does the fish do? Swim swim swim!',       pt: 'O que o peixe faz? Nada nada nada!',             audioFile: '/sounds/phase-two/animais-011-alloy.mp3' },
+        { type: 'phrase', en: 'So many animals! Which one do you like best?', pt: 'Tantos animais! Qual você gosta mais?',          audioFile: '/sounds/phase-two/animais-012-alloy.mp3' },
+      ],
+    },
+
+    // ── 3. CORPO ──────────────────────────────────────────────────────────────
+    {
+      id: 'corpo',
+      navTag: 'Corpo',
+      title: 'Partes do Corpo',
+      icon: Icons.corpo,
+      color: 'teal',
+      layout: 'phrase-grid',
+      items: [
+        { type: 'phrase', en: "Where's your nose? There it is!",       pt: 'Cadê seu narizinho? Aqui está!',              audioFile: '/sounds/phase-two/corpo-001-ash.mp3' },
+        { type: 'phrase', en: 'Touch your head! Good girl!',           pt: 'Toca a cabeça! Boa menina!',                  audioFile: '/sounds/phase-two/corpo-002-ash.mp3' },
+        { type: 'phrase', en: 'Where are your eyes? Open, close!',     pt: 'Cadê seus olhos? Abre, fecha!',               audioFile: '/sounds/phase-two/corpo-003-ash.mp3' },
+        { type: 'phrase', en: 'Can you show me your mouth?',           pt: 'Você consegue me mostrar sua boquinha?',      audioFile: '/sounds/phase-two/corpo-004-ash.mp3' },
+        { type: 'phrase', en: 'Touch your tummy! Round and round!',    pt: 'Toca a barriguinha! Rodinha rodinha!',        audioFile: '/sounds/phase-two/corpo-005-ash.mp3' },
+        { type: 'phrase', en: "Where are your little feet?",           pt: 'Cadê seus pezinhos?',                         audioFile: '/sounds/phase-two/corpo-006-ash.mp3' },
+        { type: 'phrase', en: 'Show me your hands! Clap clap clap!',   pt: 'Me mostra as mãozinhas! Bate palma!',        audioFile: '/sounds/phase-two/corpo-007-ash.mp3' },
+        { type: 'phrase', en: 'Where are your ears? Can you hear me?', pt: 'Cadê suas orelhinhas? Você me ouve?',        audioFile: '/sounds/phase-two/corpo-008-ash.mp3' },
+        { type: 'phrase', en: 'Touch your belly button! Boop!',        pt: 'Toca o umbiguinho! Bup!',                    audioFile: '/sounds/phase-two/corpo-009-ash.mp3' },
+        { type: 'phrase', en: "Where are your toes? One, two, three!", pt: 'Cadê os dedinhos do pé? Um, dois, três!',   audioFile: '/sounds/phase-two/corpo-010-ash.mp3' },
+        { type: 'phrase', en: 'You have the cutest little nose!',      pt: 'Você tem o narizinho mais fofo do mundo!',   audioFile: '/sounds/phase-two/corpo-011-ash.mp3' },
+        { type: 'phrase', en: 'Your legs are getting so strong!',      pt: 'Suas perninhas estão ficando tão fortes!',   audioFile: '/sounds/phase-two/corpo-012-ash.mp3' },
+      ],
+    },
+
+    // ── 4. ALIMENTAÇÃO ────────────────────────────────────────────────────────
+    {
+      id: 'alimentacao',
+      navTag: 'Alimentação',
+      title: 'Primeiros Alimentos Sólidos',
+      icon: Icons.alimentacao,
+      color: 'orange',
+      layout: 'phrase-grid',
+      items: [
+        { type: 'phrase', en: "Time for solid foods! Let's try something yummy!", pt: 'Hora dos sólidos! Vamos experimentar algo gostoso!', audioFile: '/sounds/phase-two/alimentacao-001-coral.mp3' },
+        { type: 'phrase', en: 'Open wide! Here comes the spoon!',                 pt: 'Abre a boquinha! Aí vem a colherinha!',              audioFile: '/sounds/phase-two/alimentacao-002-coral.mp3' },
+        { type: 'phrase', en: 'Mmm, is that yummy? Do you like it?',             pt: 'Mmm, está gostoso? Você gostou?',                    audioFile: '/sounds/phase-two/alimentacao-003-coral.mp3' },
+        { type: 'phrase', en: 'All gone! You ate it all up!',                    pt: 'Acabou! Você comeu tudo!',                           audioFile: '/sounds/phase-two/alimentacao-004-coral.mp3' },
+        { type: 'phrase', en: 'Do you want more?',                               pt: 'Você quer mais?',                                     audioFile: '/sounds/phase-two/alimentacao-005-coral.mp3' },
+        { type: 'phrase', en: "Let me put your bib on — time to eat!",           pt: 'Deixa eu colocar seu babador — hora de comer!',      audioFile: '/sounds/phase-two/alimentacao-006-coral.mp3' },
+        { type: 'phrase', en: "You're such a good eater!",                       pt: 'Você come tão bem!',                                  audioFile: '/sounds/phase-two/alimentacao-007-coral.mp3' },
+        { type: 'phrase', en: "Let's try a new flavor today!",                   pt: 'Vamos experimentar um sabor novo hoje!',              audioFile: '/sounds/phase-two/alimentacao-008-coral.mp3' },
+        { type: 'phrase', en: 'Yummy yummy in your tummy!',                      pt: 'Delicioso delicioso na barriguinha!',                 audioFile: '/sounds/phase-two/alimentacao-009-coral.mp3' },
+        { type: 'phrase', en: 'Time to sit in your high chair!',                 pt: 'Hora de sentar na cadeirinha!',                       audioFile: '/sounds/phase-two/alimentacao-010-coral.mp3' },
+      ],
+    },
+
+    // ── 5. BANHO ──────────────────────────────────────────────────────────────
+    {
+      id: 'banho',
+      navTag: 'Banho',
+      title: 'Hora do Banho',
+      icon: Icons.banho,
+      color: 'blue',
+      layout: 'phrase-grid',
+      items: [
+        { type: 'phrase', en: "Bath time! Let's splash and play!",         pt: 'Hora do banho! Vamos espirrar e brincar!',    audioFile: '/sounds/phase-two/banho-001-nova.mp3' },
+        { type: 'phrase', en: 'Is the water warm? Let me check!',          pt: 'A água está quentinha? Deixa eu verificar!',   audioFile: '/sounds/phase-two/banho-002-nova.mp3' },
+        { type: 'phrase', en: 'Splash splash splash! You love the water!', pt: 'Espirra espirra! Você ama a água!',           audioFile: '/sounds/phase-two/banho-003-nova.mp3' },
+        { type: 'phrase', en: "Shampoo time! Let's wash your hair.",       pt: 'Hora do xampu! Vamos lavar seu cabelo.',       audioFile: '/sounds/phase-two/banho-004-nova.mp3' },
+        { type: 'phrase', en: 'Look at the rubber duck! Quack quack!',     pt: 'Olha o patinho de borracha! Quá quá!',        audioFile: '/sounds/phase-two/banho-005-nova.mp3' },
+        { type: 'phrase', en: "Let me wash your tummy. Round and round!",  pt: 'Deixa eu lavar sua barriguinha. Rodinha!',    audioFile: '/sounds/phase-two/banho-006-nova.mp3' },
+        { type: 'phrase', en: 'Rinse time! Close your eyes!',              pt: 'Hora de enxaguar! Fecha os olhinhos!',        audioFile: '/sounds/phase-two/banho-007-nova.mp3' },
+        { type: 'phrase', en: 'All clean! You smell amazing!',             pt: 'Toda limpinha! Você cheira muito bem!',        audioFile: '/sounds/phase-two/banho-008-nova.mp3' },
+        { type: 'phrase', en: "Let me wrap you in your towel. So cozy!",   pt: 'Deixa eu te enrolar na toalha. Aconchegante!', audioFile: '/sounds/phase-two/banho-009-nova.mp3' },
+        { type: 'phrase', en: "Time to brush your first little teeth!",    pt: 'Hora de escovar os primeiros dentinhos!',     audioFile: '/sounds/phase-two/banho-010-nova.mp3' },
+      ],
+    },
+
+    // ── 6. AÇÕES ──────────────────────────────────────────────────────────────
+    {
+      id: 'acoes',
+      navTag: 'Ações',
+      title: 'Ações e Gestos',
+      icon: Icons.acoes,
+      color: 'purple',
+      layout: 'phrase-grid',
+      items: [
+        { type: 'phrase', en: 'Clap your hands! Clap clap clap!',    pt: 'Bate palminhas! Bate bate bate!',               audioFile: '/sounds/phase-two/acoes-001-shimmer.mp3' },
+        { type: 'phrase', en: 'Wave bye-bye! Bye-bye!',               pt: 'Faz tchau! Tchau tchau!',                       audioFile: '/sounds/phase-two/acoes-002-shimmer.mp3' },
+        { type: 'phrase', en: 'Can you shake shake shake?',           pt: 'Você consegue sacudir sacudir?',                audioFile: '/sounds/phase-two/acoes-003-shimmer.mp3' },
+        { type: 'phrase', en: 'Look up! What do you see?',            pt: 'Olha pra cima! O que você vê?',                audioFile: '/sounds/phase-two/acoes-004-shimmer.mp3' },
+        { type: 'phrase', en: 'Crawl, crawl, crawl! So fast!',        pt: 'Engatinha, engatinha! Tão rápido!',            audioFile: '/sounds/phase-two/acoes-005-shimmer.mp3' },
+        { type: 'phrase', en: 'Can you sit up? Good girl!',           pt: 'Você consegue sentar? Boa menina!',             audioFile: '/sounds/phase-two/acoes-006-shimmer.mp3' },
+        { type: 'phrase', en: 'Point to the doggy! Where is it?',     pt: 'Aponta pro cachorrinho! Onde está?',           audioFile: '/sounds/phase-two/acoes-007-shimmer.mp3' },
+        { type: 'phrase', en: 'Give me five! High five!',             pt: 'Me dá um toco! High five!',                    audioFile: '/sounds/phase-two/acoes-008-shimmer.mp3' },
+        { type: 'phrase', en: 'Can you stand up? Hold on tight!',     pt: 'Você consegue se levantar? Segura firme!',     audioFile: '/sounds/phase-two/acoes-009-shimmer.mp3' },
+        { type: 'phrase', en: 'Give it to Daddy, please!',            pt: 'Dá pro papai, por favor!',                     audioFile: '/sounds/phase-two/acoes-010-shimmer.mp3' },
+        { type: 'phrase', en: 'Reach for it! You can do it!',         pt: 'Pega! Você consegue!',                         audioFile: '/sounds/phase-two/acoes-011-shimmer.mp3' },
+        { type: 'phrase', en: 'Dance! Move your little body!',        pt: 'Dança! Mexe seu corpinho!',                    audioFile: '/sounds/phase-two/acoes-012-shimmer.mp3' },
+      ],
+    },
+
+    // ── 7. CORES ──────────────────────────────────────────────────────────────
+    {
+      id: 'cores',
+      navTag: 'Cores',
+      title: 'Primeiras Cores',
+      icon: Icons.cores,
+      color: 'pink',
+      layout: 'phrase-grid',
+      items: [
+        { type: 'phrase', en: 'Look at the red ball! Red!',                   pt: 'Olha a bola vermelha! Vermelho!',                      audioFile: '/sounds/phase-two/cores-001-sage.mp3' },
+        { type: 'phrase', en: "Here's your blue cup! Blue!",                  pt: 'Aqui está sua xícara azul! Azul!',                    audioFile: '/sounds/phase-two/cores-002-sage.mp3' },
+        { type: 'phrase', en: 'The banana is yellow! Yellow!',                pt: 'A banana é amarela! Amarelo!',                        audioFile: '/sounds/phase-two/cores-003-sage.mp3' },
+        { type: 'phrase', en: 'Look at the green grass! Green!',              pt: 'Olha a grama verde! Verde!',                          audioFile: '/sounds/phase-two/cores-004-sage.mp3' },
+        { type: 'phrase', en: 'What color is the apple? Red!',                pt: 'Que cor é a maçã? Vermelha!',                         audioFile: '/sounds/phase-two/cores-005-sage.mp3' },
+        { type: 'phrase', en: 'The sun is yellow, just like your hat!',       pt: 'O sol é amarelo, igual ao seu chapéu!',               audioFile: '/sounds/phase-two/cores-006-sage.mp3' },
+        { type: 'phrase', en: 'Point to the red one! Good girl!',             pt: 'Aponta para o vermelho! Boa menina!',                 audioFile: '/sounds/phase-two/cores-007-sage.mp3' },
+        { type: 'phrase', en: 'Red, blue, yellow, green — so many colors!',   pt: 'Vermelho, azul, amarelo, verde — tantas cores!',      audioFile: '/sounds/phase-two/cores-008-sage.mp3' },
+        { type: 'phrase', en: "Here's a white bunny and a black cat!",        pt: 'Aqui está um coelho branco e um gato preto!',        audioFile: '/sounds/phase-two/cores-009-sage.mp3' },
+        { type: 'phrase', en: 'Colors are everywhere! Look around you!',      pt: 'Cores estão em todo lugar! Olha ao redor!',           audioFile: '/sounds/phase-two/cores-010-sage.mp3' },
+      ],
+    },
+
+    // ── 8. SAÚDE ──────────────────────────────────────────────────────────────
+    {
+      id: 'saude',
+      navTag: 'Saúde',
+      title: 'Saúde & Primeiros Machucados',
+      icon: Icons.saude,
+      color: 'red',
+      layout: 'phrase-grid',
+      items: [
+        { type: 'phrase', en: 'Ouch! Did you bump your head?',       pt: 'Ai! Você bateu a cabeça?',                      audioFile: '/sounds/phase-two/saude-001-alloy.mp3' },
+        { type: 'phrase', en: 'Oh no! Let me kiss it better!',       pt: 'Ai não! Deixa eu dar um beijo pra sarar!',      audioFile: '/sounds/phase-two/saude-002-alloy.mp3' },
+        { type: 'phrase', en: 'Does it hurt here? Let me check.',    pt: 'Está doendo aqui? Deixa eu ver.',               audioFile: '/sounds/phase-two/saude-003-alloy.mp3' },
+        { type: 'phrase', en: "You're okay! You're so brave!",       pt: 'Você está bem! Você é tão corajosa!',           audioFile: '/sounds/phase-two/saude-004-alloy.mp3' },
+        { type: 'phrase', en: 'Let me put a bandage on it.',         pt: 'Deixa eu colocar um curativo.',                 audioFile: '/sounds/phase-two/saude-005-alloy.mp3' },
+        { type: 'phrase', en: "Shh, it's okay. You're safe.",        pt: 'Sshh, está tudo bem. Você está segura.',        audioFile: '/sounds/phase-two/saude-006-alloy.mp3' },
+        { type: 'phrase', en: 'Are you feeling sick, my love?',      pt: 'Você está se sentindo mal, meu amor?',          audioFile: '/sounds/phase-two/saude-007-alloy.mp3' },
+        { type: 'phrase', en: "You feel warm. Let's rest together.", pt: 'Você está quentinha. Vamos descansar juntos.',  audioFile: '/sounds/phase-two/saude-008-alloy.mp3' },
+      ],
+    },
+
+    // ── 9. MÚSICAS ────────────────────────────────────────────────────────────
+    {
+      id: 'musicas',
+      navTag: 'Músicas',
+      title: 'Músicas Essenciais para Cantar',
+      icon: Icons.musicas,
+      color: 'teal',
+      layout: 'songs-grid',
+      items: [
+        { type: 'song', icon: SongIcons.headShoulders, title: 'Head, Shoulders, Knees and Toes', youtubeUrl: 'https://www.youtube.com/watch?v=h4eueDYPTIg' },
+        { type: 'song', icon: SongIcons.oldMacdonald,  title: 'Old MacDonald Had a Farm',        youtubeUrl: 'https://www.youtube.com/watch?v=5_oVWZYBHgA' },
+        { type: 'song', icon: SongIcons.happy,         title: "If You're Happy and You Know It", youtubeUrl: 'https://www.youtube.com/watch?v=71hqRT9U0wg' },
+        { type: 'song', icon: SongIcons.animalSounds,  title: 'The Animal Sounds Song',          youtubeUrl: 'https://www.youtube.com/watch?v=hZDa7OuDmAA' },
+        { type: 'song', icon: SongIcons.clapHands,     title: 'Clap Your Hands',                 youtubeUrl: 'https://www.youtube.com/watch?v=4aM37ioYZ7Q' },
+        { type: 'song', icon: SongIcons.openShut,      title: 'Open Shut Them',                  youtubeUrl: 'https://www.youtube.com/watch?v=m7XZMPlG3rA' },
+      ],
+    },
+
+    // ── 10. PHRASAL VERBS ─────────────────────────────────────────────────────
+    {
+      id: 'phrasal',
+      navTag: 'Phrasal Verbs',
+      title: 'Phrasal Verbs do Dia a Dia',
+      icon: Icons.phrasal,
+      color: 'yellow',
+      layout: 'phrasal-grid',
+      items: [
+        { type: 'phrasal-verb', verb: 'sit up',          meaning: 'sentar (ereto)',          example: 'Can you sit up? Good girl!',             examplePt: 'Você consegue sentar? Boa menina!',                  audioFile: '/sounds/phase-two/phrasal-001-ash.mp3' },
+        { type: 'phrasal-verb', verb: 'lie down',        meaning: 'deitar',                  example: 'Time to lie down for your nap.',          examplePt: 'Hora de deitar para a soneca.',                      audioFile: '/sounds/phase-two/phrasal-002-ash.mp3' },
+        { type: 'phrasal-verb', verb: 'come here',       meaning: 'vir aqui',                example: 'Come here, baby! Come to Daddy!',         examplePt: 'Vem aqui, bebê! Vem pro papai!',                    audioFile: '/sounds/phase-two/phrasal-003-ash.mp3' },
+        { type: 'phrasal-verb', verb: 'look at',         meaning: 'olhar para',              example: 'Look at the doggy! Look at it!',          examplePt: 'Olha pro cachorrinho! Olha!',                        audioFile: '/sounds/phase-two/phrasal-004-ash.mp3' },
+        { type: 'phrasal-verb', verb: 'point to',        meaning: 'apontar para',            example: 'Point to your nose! Where is it?',        examplePt: 'Aponta pro nariz! Onde está?',                       audioFile: '/sounds/phase-two/phrasal-005-ash.mp3' },
+        { type: 'phrasal-verb', verb: 'put in / take out', meaning: 'colocar / tirar',       example: 'Put it in the box! Now take it out!',     examplePt: 'Coloca na caixa! Agora tira!',                       audioFile: '/sounds/phase-two/phrasal-006-ash.mp3' },
+        { type: 'phrasal-verb', verb: 'hold on',         meaning: 'se segurar / esperar',    example: 'Hold on tight! You can do it!',           examplePt: 'Segura firme! Você consegue!',                       audioFile: '/sounds/phase-two/phrasal-007-ash.mp3' },
+      ],
+    },
+
+    // ── 11. BANHEIRO ──────────────────────────────────────────────────────────
+    {
+      id: 'objetos',
+      navTag: 'Banheiro',
+      title: 'Banheiro',
+      icon: Icons.objetos,
+      color: 'green',
+      layout: 'object-grid',
+      items: [
+        { type: 'object', icon: ObjIcons.bathtub,    en: 'Bathtub',      pt: 'Banheira',            phrase: 'Time for your bath! Into the bathtub!',           phrasePt: 'Hora do banho! Pra dentro da banheira!',          audioFile: '/sounds/phase-two/objetos-001-coral.mp3' },
+        { type: 'object', icon: ObjIcons.soap,       en: 'Soap',         pt: 'Sabonete',            phrase: 'Soap makes bubbles! Scrub scrub scrub!',          phrasePt: 'Sabonete faz bolinha! Esfrica esfrica!',          audioFile: '/sounds/phase-two/objetos-002-coral.mp3' },
+        { type: 'object', icon: ObjIcons.shampoo,    en: 'Shampoo',      pt: 'Xampu',               phrase: 'Shampoo time! Let me wash your hair.',            phrasePt: 'Hora do xampu! Deixa eu lavar seu cabelo.',       audioFile: '/sounds/phase-two/objetos-003-coral.mp3' },
+        { type: 'object', icon: ObjIcons.towel,      en: 'Towel',        pt: 'Toalha',              phrase: "Here's your towel — let me dry you off!",         phrasePt: 'Aqui está sua toalha — deixa eu te secar!',       audioFile: '/sounds/phase-two/objetos-004-coral.mp3' },
+        { type: 'object', icon: ObjIcons.bathMirror, en: 'Mirror',       pt: 'Espelho',             phrase: 'Look in the mirror! Who is that cute baby?',      phrasePt: 'Olha no espelho! Quem é esse bebê lindo?',        audioFile: '/sounds/phase-two/objetos-005-coral.mp3' },
+        { type: 'object', icon: ObjIcons.sink,       en: 'Sink',         pt: 'Pia',                 phrase: "Let's wash your hands at the sink!",              phrasePt: 'Vamos lavar as mãozinhas na pia!',                audioFile: '/sounds/phase-two/objetos-006-coral.mp3' },
+        { type: 'object', icon: ObjIcons.toothbrush, en: 'Toothbrush',   pt: 'Escova de dentes',    phrase: 'Time to brush your first little teeth!',          phrasePt: 'Hora de escovar os primeiros dentinhos!',         audioFile: '/sounds/phase-two/objetos-007-coral.mp3' },
+        { type: 'object', icon: ObjIcons.hairbrush,  en: 'Hairbrush',    pt: 'Escova de cabelo',    phrase: 'Let me brush your beautiful hair!',               phrasePt: 'Deixa eu escovar seu cabelo lindo!',              audioFile: '/sounds/phase-two/objetos-008-coral.mp3' },
+        { type: 'object', icon: ObjIcons.toilet,     en: 'Toilet',       pt: 'Vaso sanitário',      phrase: 'The toilet is for big kids!',                     phrasePt: 'O vaso sanitário é para crianças grandes!',       audioFile: '/sounds/phase-two/objetos-009-coral.mp3' },
+        { type: 'object', icon: ObjIcons.potty,      en: 'Potty',        pt: 'Penico',              phrase: "This is your little potty — it's just your size!", phrasePt: 'Esse é seu penicinho — é do seu tamanho!',       audioFile: '/sounds/phase-two/objetos-010-coral.mp3' },
+      ],
+    },
+
+    // ── 12. GRAMÁTICA ────────────────────────────────────────────────────────
+    {
+      id: 'gramatica',
+      navTag: 'Gramática',
+      title: 'Gramática Contextual',
+      boxTitle: 'Como o inglês entra no cérebro dela agora',
+      icon: Icons.gramatica,
+      color: 'orange',
+      layout: 'grammar-box',
+      items: [
+        {
+          type: 'grammar',
+          tag: 'Imperativo Simples',
+          content: 'Comandos curtos com gesto simultâneo. Amy ainda não fala, mas EXECUTA. Essa é a primeira gramática real que ela processa — faça sempre com entusiasmo.',
+          example: '"Come here!" · "Wave bye-bye!" · "Clap your hands!" · "Touch your nose!" · "Look!"',
+        },
+        {
+          type: 'grammar',
+          tag: 'Presente Contínuo (ela)',
+          content: 'Narre as ações dela em tempo real. Ela começa a mapear "you" com sensações que sente no próprio corpo — base da auto-referência linguística.',
+          example: '"You\'re crawling so fast!" · "Amy is clapping!" · "You\'re laughing — so funny!" · "You\'re eating!"',
+        },
+        {
+          type: 'grammar',
+          tag: 'Perguntas Yes / No',
+          content: 'Faça perguntas que ela pode "responder" com gestos, expressão ou som. Aguarde 3 segundos — ela está processando. Celebre qualquer resposta.',
+          example: '"Are you hungry?" · "Do you want more?" · "Is that your bear?" · "Shall we read a book?"',
+        },
+        {
+          type: 'grammar',
+          tag: 'Som + Palavra (Onomatopeia)',
+          content: 'Ligar sons de animais às palavras é uma das estratégias mais poderosas desta fase. O cérebro ancora a palavra ao som — acelerando o vocabulário.',
+          example: '"Dog! Woof woof!" · "Cat! Meow!" · "Duck! Quack quack!" · "Cow! Moo!"',
+        },
+      ],
+    },
+
+    // ── 13. DICAS ─────────────────────────────────────────────────────────────
+    {
+      id: 'dicas',
+      navTag: 'Dicas',
+      title: 'Dicas',
+      boxTitle: 'Regras de Ouro para esta Fase',
+      icon: Icons.dicas,
+      color: 'red',
+      layout: 'tips-box',
+      items: [
+        { type: 'tip', number: 1, text: '<strong>Nomeie tudo que ela toca</strong> — ela não está falando ainda, mas está absorvendo. Cada objeto, cada ação, cada momento merece um nome em inglês.' },
+        { type: 'tip', number: 2, text: '<strong>Sons de animais são "primeiras palavras"</strong> — muitos bebês dizem "moo" antes de "cow". Aceite e celebre cada tentativa de imitar.' },
+        { type: 'tip', number: 3, text: '<strong>Pause após os comandos</strong> — depois de "clap your hands!", espere 3 segundos. Ela está processando. Não repita imediatamente.' },
+        { type: 'tip', number: 4, text: '<strong>Reaja com entusiasmo</strong> — quando ela imitar um som ou gesto, comemore exageradamente. Isso reforça o aprendizado e motiva novas tentativas.' },
+        { type: 'tip', number: 5, text: '<strong>Bilíngues são mais lentos no vocabulário inicial</strong> — isso é normal. O que conta é o total combinado (EN + PT). Não compare com bebês monolíngues.' },
+      ],
+    },
+
+  ],
+};

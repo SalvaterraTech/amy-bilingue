@@ -4,7 +4,7 @@
 // To regenerate audio: npm run generate:audio
 
 import type { PhaseData } from './types';
-import { Icons, ObjIcons } from './icons';
+import { Icons, ObjIcons, SongIcons } from './icons';
 
 export const phaseOne: PhaseData = {
   id: 'phase-one',
@@ -211,12 +211,12 @@ export const phaseOne: PhaseData = {
       color: 'teal',
       layout: 'songs-grid',
       items: [
-        { type: 'song', emoji: '⭐', title: 'Twinkle Twinkle Little Star',   youtubeUrl: 'https://www.youtube.com/watch?v=yCjJyiqpAuU' },
-        { type: 'song', emoji: '🚣', title: 'Row, Row, Row Your Boat',       youtubeUrl: 'https://www.youtube.com/watch?v=7oAaf1GNSOY' },
-        { type: 'song', emoji: '☀️', title: 'You Are My Sunshine',           youtubeUrl: 'https://www.youtube.com/watch?v=dQw4w9WgXcQ' },
-        { type: 'song', emoji: '🌙', title: 'Hush Little Baby',              youtubeUrl: 'https://www.youtube.com/watch?v=dQw4w9WgXcQ' },
-        { type: 'song', emoji: '🚌', title: 'The Wheels on the Bus',         youtubeUrl: 'https://www.youtube.com/watch?v=dQw4w9WgXcQ' },
-        { type: 'song', emoji: '😊', title: "If You're Happy and You Know It", youtubeUrl: 'https://www.youtube.com/watch?v=dQw4w9WgXcQ' },
+        { type: 'song', icon: SongIcons.twinkle,  title: 'Twinkle Twinkle Little Star',     youtubeUrl: 'https://www.youtube.com/watch?v=yCjJyiqpAuU' },
+        { type: 'song', icon: SongIcons.rowRow,   title: 'Row, Row, Row Your Boat',         youtubeUrl: 'https://www.youtube.com/watch?v=7oAaf1GNSOY' },
+        { type: 'song', icon: SongIcons.sunshine, title: 'You Are My Sunshine',             youtubeUrl: 'https://www.youtube.com/watch?v=dQw4w9WgXcQ' },
+        { type: 'song', icon: SongIcons.hush,     title: 'Hush Little Baby',                youtubeUrl: 'https://www.youtube.com/watch?v=dQw4w9WgXcQ' },
+        { type: 'song', icon: SongIcons.wheels,   title: 'The Wheels on the Bus',           youtubeUrl: 'https://www.youtube.com/watch?v=dQw4w9WgXcQ' },
+        { type: 'song', icon: SongIcons.happy,    title: "If You're Happy and You Know It", youtubeUrl: 'https://www.youtube.com/watch?v=dQw4w9WgXcQ' },
       ],
     },
 

@@ -27,13 +27,22 @@
 }
 
 .ytBadge {
-  display: inline-block;
-  margin-top: 8px;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin-top: 10px;
   font-size: 0.75rem;
   font-weight: 700;
-  color: #fff;
-  background: #FF0000;
-  border-radius: 6px;
-  padding: 2px 8px;
+  color: currentColor;
+  background: transparent;
+  border: 1.5px solid currentColor;
+  border-radius: 20px;
+  padding: 3px 12px;
   letter-spacing: 0.02em;
+  opacity: 0.85;
+  transition: opacity 0.15s;
+}
+
+.card:hover .ytBadge {
+  opacity: 1;
 }

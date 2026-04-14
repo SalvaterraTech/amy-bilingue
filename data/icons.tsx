@@ -13,6 +13,13 @@ import {
   Bed,
   Brain,
   Lightbulb,
+  // Song icons
+  Star,
+  Boat,
+  Sun as SunSong,
+  Moon as MoonSong,
+  Bus,
+  SmileyWink,
   // Object icons
   Lamp,
   PawPrint,
@@ -48,6 +55,18 @@ export const Icons = {
   objetos:     <Bed            size={SIZE} weight={WEIGHT} />,
   gramatica:   <Brain          size={SIZE} weight={WEIGHT} />,
   dicas:       <Lightbulb      size={SIZE} weight={WEIGHT} />,
+} as const;
+
+const SONG_SIZE   = 32;
+const SONG_WEIGHT = 'bold' as const;
+
+export const SongIcons = {
+  twinkle:    <Star       size={SONG_SIZE} weight={SONG_WEIGHT} />,
+  rowRow:     <Boat       size={SONG_SIZE} weight={SONG_WEIGHT} />,
+  sunshine:   <SunSong    size={SONG_SIZE} weight={SONG_WEIGHT} />,
+  hush:       <MoonSong   size={SONG_SIZE} weight={SONG_WEIGHT} />,
+  wheels:     <Bus        size={SONG_SIZE} weight={SONG_WEIGHT} />,
+  happy:      <SmileyWink size={SONG_SIZE} weight={SONG_WEIGHT} />,
 } as const;
 
 const OBJ_SIZE   = 28;

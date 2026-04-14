@@ -58,7 +58,7 @@ export interface ObjectItem {
 /** Song card — can link to a YouTube video or a local audio file */
 export interface SongItem {
   type: 'song';
-  emoji: string;
+  icon: ReactNode;
   title: string;
   youtubeUrl?: string;   // YouTube URL for the song
   audioFile?: string;    // Local audio file (optional, fallback to speech synthesis)

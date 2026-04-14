@@ -265,7 +265,27 @@ export const phaseOne: PhaseData = {
       ],
     },
 
-    // ── 13. GRAMÁTICA ─────────────────────────────────────────────────────────
+    // ── 13. SAÚDE & CONFORTO ──────────────────────────────────────────────────
+    {
+      id: 'saude',
+      navTag: 'Saúde',
+      title: 'Saúde e Conforto',
+      icon: Icons.saude,
+      color: 'teal',
+      layout: 'phrase-grid',
+      items: [
+        { type: 'phrase', en: 'Does your tummy hurt?',                  pt: 'Está doendo a barriguinha?',                       audioFile: '/sounds/phase-one/saude-001-shimmer.mp3' },
+        { type: 'phrase', en: 'Are you uncomfortable, my love?',        pt: 'Você está desconfortável, meu amor?',               audioFile: '/sounds/phase-one/saude-002-shimmer.mp3' },
+        { type: 'phrase', en: "Something's bothering you, isn't it?",   pt: 'Alguma coisa está te incomodando, né?',             audioFile: '/sounds/phase-one/saude-003-shimmer.mp3' },
+        { type: 'phrase', en: 'Let me rub your belly.',                 pt: 'Deixa eu massagear sua barriguinha.',               audioFile: '/sounds/phase-one/saude-004-shimmer.mp3' },
+        { type: 'phrase', en: 'Is something hurting you?',              pt: 'Alguma coisa está te doendo?',                      audioFile: '/sounds/phase-one/saude-005-shimmer.mp3' },
+        { type: 'phrase', en: 'Let me check your temperature.',         pt: 'Deixa eu medir sua temperatura.',                   audioFile: '/sounds/phase-one/saude-006-shimmer.mp3' },
+        { type: 'phrase', en: 'You feel a little warm, sweetheart.',    pt: 'Você está um pouquinho quentinha, meu amor.',       audioFile: '/sounds/phase-one/saude-007-shimmer.mp3' },
+        { type: 'phrase', en: "You're safe. I'm right here with you.",  pt: 'Você está segura. Estou aqui do seu lado.',         audioFile: '/sounds/phase-one/saude-008-shimmer.mp3' },
+      ],
+    },
+
+    // ── 14. GRAMÁTICA ────────────────────────────────────────────────────────
     {
       id: 'gramatica',
       navTag: 'Gramática',
@@ -302,7 +322,7 @@ export const phaseOne: PhaseData = {
       ],
     },
 
-    // ── 14. DICAS ─────────────────────────────────────────────────────────────
+    // ── 15. DICAS ─────────────────────────────────────────────────────────────
     {
       id: 'dicas',
       navTag: 'Dicas',

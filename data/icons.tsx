@@ -1,3 +1,4 @@
+import React from 'react';
 import {
   Sun,
   Baby,
@@ -13,6 +14,7 @@ import {
   Bed,
   Brain,
   Lightbulb,
+  FirstAid,
   // Song icons
   Star,
   Boat,
@@ -55,6 +57,7 @@ export const Icons = {
   objetos:     <Bed            size={SIZE} weight={WEIGHT} />,
   gramatica:   <Brain          size={SIZE} weight={WEIGHT} />,
   dicas:       <Lightbulb      size={SIZE} weight={WEIGHT} />,
+  saude:       <FirstAid       size={SIZE} weight={WEIGHT} />,
 } as const;
 
 const SONG_SIZE   = 32;

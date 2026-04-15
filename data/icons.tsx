@@ -22,6 +22,11 @@ import {
   Palette,
   HandsClapping,
   Rainbow,
+  // New section icons (Phases 1 & 2)
+  PersonSimpleWalk,
+  HandPalm,
+  Eye,
+  Lightning,
   // Song icons
   Star,
   Boat,
@@ -80,6 +85,12 @@ export const Icons = {
   corpo:       <Person         size={SIZE} weight={WEIGHT} />,
   acoes:       <HandWaving     size={SIZE} weight={WEIGHT} />,
   cores:       <Palette        size={SIZE} weight={WEIGHT} />,
+  // Shared (Phases 1 & 2)
+  roupa:       <TShirt         size={SIZE} weight={WEIGHT} />,
+  passeio:     <PersonSimpleWalk size={SIZE} weight={WEIGHT} />,
+  sensacoes:   <HandPalm       size={SIZE} weight={WEIGHT} />,
+  atencao:     <Eye            size={SIZE} weight={WEIGHT} />,
+  causa:       <Lightning      size={SIZE} weight={WEIGHT} />,
 } as const;
 
 const SONG_SIZE   = 32;

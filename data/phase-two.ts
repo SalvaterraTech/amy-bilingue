@@ -254,7 +254,95 @@ export const phaseTwo: PhaseData = {
       ],
     },
 
-    // ── 12. GRAMÁTICA ────────────────────────────────────────────────────────
+    // ── 12. ROUPA ────────────────────────────────────────────────────────────
+    {
+      id: 'roupa',
+      navTag: 'Roupa',
+      title: 'Vestindo a Bebê',
+      icon: Icons.roupa,
+      color: 'orange',
+      layout: 'phrase-grid',
+      items: [
+        { type: 'phrase', en: "Let's get dressed!",              pt: 'Vamos se vestir!',                          audioFile: '/sounds/phase-two/roupa-001-nova.mp3' },
+        { type: 'phrase', en: 'Can you find your shoe?',         pt: 'Você consegue achar seu sapatinho?',       audioFile: '/sounds/phase-two/roupa-002-nova.mp3' },
+        { type: 'phrase', en: "Let's put on your pants.",        pt: 'Vamos colocar a calça.',                   audioFile: '/sounds/phase-two/roupa-003-nova.mp3' },
+        { type: 'phrase', en: 'Arms through the sleeves!',       pt: 'Bracinhos pelas mangas!',                  audioFile: '/sounds/phase-two/roupa-004-nova.mp3' },
+        { type: 'phrase', en: "Where's your other sock?",        pt: 'Cadê a outra meia?',                       audioFile: '/sounds/phase-two/roupa-005-nova.mp3' },
+        { type: 'phrase', en: "Let's button this up.",           pt: 'Vamos abotoar isso.',                      audioFile: '/sounds/phase-two/roupa-006-nova.mp3' },
+        { type: 'phrase', en: 'Time to take off your shoes.',    pt: 'Hora de tirar os sapatinhos.',             audioFile: '/sounds/phase-two/roupa-007-nova.mp3' },
+        { type: 'phrase', en: 'Which shirt do you want?',        pt: 'Qual camisetinha você quer?',              audioFile: '/sounds/phase-two/roupa-008-nova.mp3' },
+        { type: 'phrase', en: 'Your hat goes on your head!',     pt: 'O gorrinho vai na cabeça!',                audioFile: '/sounds/phase-two/roupa-009-nova.mp3' },
+        { type: 'phrase', en: "You're all dressed — yay!",       pt: 'Você está toda vestida — eba!',            audioFile: '/sounds/phase-two/roupa-010-nova.mp3' },
+      ],
+    },
+
+    // ── 13. PASSEIO ───────────────────────────────────────────────────────────
+    {
+      id: 'passeio',
+      navTag: 'Passeio',
+      title: 'Passeio & Mundo Exterior',
+      icon: Icons.passeio,
+      color: 'green',
+      layout: 'phrase-grid',
+      items: [
+        { type: 'phrase', en: "Let's go outside!",               pt: 'Vamos lá fora!',                           audioFile: '/sounds/phase-two/passeio-001-shimmer.mp3' },
+        { type: 'phrase', en: 'Look at the big tree!',           pt: 'Olha a árvore grande!',                    audioFile: '/sounds/phase-two/passeio-002-shimmer.mp3' },
+        { type: 'phrase', en: 'Can you hear the birds?',         pt: 'Você consegue ouvir os pássaros?',         audioFile: '/sounds/phase-two/passeio-003-shimmer.mp3' },
+        { type: 'phrase', en: 'Look — a doggy!',                 pt: 'Olha — um cachorrinho!',                   audioFile: '/sounds/phase-two/passeio-004-shimmer.mp3' },
+        { type: 'phrase', en: 'Feel the grass with your hands.', pt: 'Sente a grama com as mãos.',               audioFile: '/sounds/phase-two/passeio-005-shimmer.mp3' },
+        { type: 'phrase', en: 'The sun is bright today!',        pt: 'O sol está forte hoje!',                   audioFile: '/sounds/phase-two/passeio-006-shimmer.mp3' },
+        { type: 'phrase', en: 'Wave to the people!',             pt: 'Acena para as pessoas!',                   audioFile: '/sounds/phase-two/passeio-007-shimmer.mp3' },
+        { type: 'phrase', en: 'See the flowers?',                pt: 'Viu as flores?',                           audioFile: '/sounds/phase-two/passeio-008-shimmer.mp3' },
+        { type: 'phrase', en: "Let's go down the slide!",        pt: 'Vamos descer o escorregador!',             audioFile: '/sounds/phase-two/passeio-009-shimmer.mp3' },
+        { type: 'phrase', en: 'Time to go home.',                pt: 'Hora de ir para casa.',                    audioFile: '/sounds/phase-two/passeio-010-shimmer.mp3' },
+      ],
+    },
+
+    // ── 14. ATENÇÃO CONJUNTA ─────────────────────────────────────────────────
+    {
+      id: 'atencao',
+      navTag: 'Atenção',
+      title: 'Atenção Conjunta',
+      icon: Icons.atencao,
+      color: 'blue',
+      layout: 'phrase-grid',
+      items: [
+        { type: 'phrase', en: 'Look at that!',                   pt: 'Olha aquilo!',                             audioFile: '/sounds/phase-two/atencao-001-sage.mp3' },
+        { type: 'phrase', en: 'Do you see it?',                  pt: 'Você está vendo?',                         audioFile: '/sounds/phase-two/atencao-002-sage.mp3' },
+        { type: 'phrase', en: "What's that over there?",         pt: 'O que é aquilo ali?',                      audioFile: '/sounds/phase-two/atencao-003-sage.mp3' },
+        { type: 'phrase', en: 'Point to the ball.',              pt: 'Aponta para a bolinha.',                   audioFile: '/sounds/phase-two/atencao-004-sage.mp3' },
+        { type: 'phrase', en: 'Look — a butterfly!',             pt: 'Olha — uma borboletinha!',                 audioFile: '/sounds/phase-two/atencao-005-sage.mp3' },
+        { type: 'phrase', en: 'What do you see?',                pt: 'O que você está vendo?',                   audioFile: '/sounds/phase-two/atencao-006-sage.mp3' },
+        { type: 'phrase', en: 'Look at me!',                     pt: 'Olha para mim!',                           audioFile: '/sounds/phase-two/atencao-007-sage.mp3' },
+        { type: 'phrase', en: 'Can you show me?',                pt: 'Você consegue me mostrar?',                audioFile: '/sounds/phase-two/atencao-008-sage.mp3' },
+        { type: 'phrase', en: "Where's the doggy?",              pt: 'Cadê o cachorrinho?',                      audioFile: '/sounds/phase-two/atencao-009-sage.mp3' },
+        { type: 'phrase', en: 'Follow my finger!',               pt: 'Segue o meu dedinho!',                     audioFile: '/sounds/phase-two/atencao-010-sage.mp3' },
+      ],
+    },
+
+    // ── 15. CAUSA E EFEITO ────────────────────────────────────────────────────
+    {
+      id: 'causa',
+      navTag: 'Causa & Efeito',
+      title: 'Causa e Efeito',
+      icon: Icons.causa,
+      color: 'purple',
+      layout: 'phrase-grid',
+      items: [
+        { type: 'phrase', en: 'You pushed it — it fell!',        pt: 'Você empurrou — caiu!',                    audioFile: '/sounds/phase-two/causa-001-alloy.mp3' },
+        { type: 'phrase', en: 'Press the button — it lights up!', pt: 'Aperta o botão — acendeu!',              audioFile: '/sounds/phase-two/causa-002-alloy.mp3' },
+        { type: 'phrase', en: 'You shook it — it rattles!',      pt: 'Você sacudiu — fez barulho!',             audioFile: '/sounds/phase-two/causa-003-alloy.mp3' },
+        { type: 'phrase', en: 'You dropped it — boom!',          pt: 'Você soltou — bum!',                      audioFile: '/sounds/phase-two/causa-004-alloy.mp3' },
+        { type: 'phrase', en: 'Blow — the feather flies!',       pt: 'Sopra — a peninha voa!',                  audioFile: '/sounds/phase-two/causa-005-alloy.mp3' },
+        { type: 'phrase', en: 'You clapped — what a noise!',     pt: 'Você bateu palma — que barulhão!',        audioFile: '/sounds/phase-two/causa-006-alloy.mp3' },
+        { type: 'phrase', en: 'Pull the string — it moves!',     pt: 'Puxa a cordinha — mexeu!',                audioFile: '/sounds/phase-two/causa-007-alloy.mp3' },
+        { type: 'phrase', en: 'You hit the drum — bang!',        pt: 'Você bateu no tambor — bum!',             audioFile: '/sounds/phase-two/causa-008-alloy.mp3' },
+        { type: 'phrase', en: 'Roll the ball — it goes far!',    pt: 'Rola a bolinha — foi longe!',             audioFile: '/sounds/phase-two/causa-009-alloy.mp3' },
+        { type: 'phrase', en: 'You opened it — peek-a-boo!',     pt: 'Você abriu — esconde-esconde!',           audioFile: '/sounds/phase-two/causa-010-alloy.mp3' },
+      ],
+    },
+
+    // ── 16. GRAMÁTICA ────────────────────────────────────────────────────────
     {
       id: 'gramatica',
       navTag: 'Gramática',

@@ -285,7 +285,73 @@ export const phaseOne: PhaseData = {
       ],
     },
 
-    // ── 14. GRAMÁTICA ────────────────────────────────────────────────────────
+    // ── 13. ROUPA ────────────────────────────────────────────────────────────
+    {
+      id: 'roupa',
+      navTag: 'Roupa',
+      title: 'Vestindo a Bebê',
+      icon: Icons.roupa,
+      color: 'yellow',
+      layout: 'phrase-grid',
+      items: [
+        { type: 'phrase', en: "Let's get dressed!",              pt: 'Vamos se vestir!',                          audioFile: '/sounds/phase-one/roupa-001-sage.mp3' },
+        { type: 'phrase', en: 'Time to put on your onesie.',     pt: 'Hora de colocar o body.',                  audioFile: '/sounds/phase-one/roupa-002-sage.mp3' },
+        { type: 'phrase', en: 'Here comes your little sock!',    pt: 'Lá vem a meiinha!',                        audioFile: '/sounds/phase-one/roupa-003-sage.mp3' },
+        { type: 'phrase', en: "Let's zip up your jacket.",       pt: 'Vamos fechar o zíper da jaqueta.',         audioFile: '/sounds/phase-one/roupa-004-sage.mp3' },
+        { type: 'phrase', en: 'Your hat goes on your head.',     pt: 'O gorrinho vai na cabeça.',                audioFile: '/sounds/phase-one/roupa-005-sage.mp3' },
+        { type: 'phrase', en: "Let's snap your buttons.",        pt: 'Vamos fechar os botõezinhos.',             audioFile: '/sounds/phase-one/roupa-006-sage.mp3' },
+        { type: 'phrase', en: 'Cozy and warm!',                  pt: 'Quentinho e aconchegante!',                audioFile: '/sounds/phase-one/roupa-007-sage.mp3' },
+        { type: 'phrase', en: 'You look so cute!',               pt: 'Você está tão linda!',                     audioFile: '/sounds/phase-one/roupa-008-sage.mp3' },
+        { type: 'phrase', en: "Let's take off your shirt.",      pt: 'Vamos tirar a camisetinha.',               audioFile: '/sounds/phase-one/roupa-009-sage.mp3' },
+        { type: 'phrase', en: 'Arms up, please!',                pt: 'Bracinhos pra cima, por favor!',           audioFile: '/sounds/phase-one/roupa-010-sage.mp3' },
+      ],
+    },
+
+    // ── 14. PASSEIO ───────────────────────────────────────────────────────────
+    {
+      id: 'passeio',
+      navTag: 'Passeio',
+      title: 'Passeio & Mundo Exterior',
+      icon: Icons.passeio,
+      color: 'blue',
+      layout: 'phrase-grid',
+      items: [
+        { type: 'phrase', en: "Let's go for a walk!",            pt: 'Vamos dar um passeio!',                    audioFile: '/sounds/phase-one/passeio-001-alloy.mp3' },
+        { type: 'phrase', en: 'Look at the trees!',              pt: 'Olha as árvores!',                         audioFile: '/sounds/phase-one/passeio-002-alloy.mp3' },
+        { type: 'phrase', en: 'Feel the breeze?',                pt: 'Sentiu a brisa?',                          audioFile: '/sounds/phase-one/passeio-003-alloy.mp3' },
+        { type: 'phrase', en: 'Look at that bird!',              pt: 'Olha aquele passarinho!',                  audioFile: '/sounds/phase-one/passeio-004-alloy.mp3' },
+        { type: 'phrase', en: "Let's wave to the neighbor.",     pt: 'Vamos acenar para o vizinho.',             audioFile: '/sounds/phase-one/passeio-005-alloy.mp3' },
+        { type: 'phrase', en: 'Hear those cars?',                pt: 'Ouviu os carros?',                         audioFile: '/sounds/phase-one/passeio-006-alloy.mp3' },
+        { type: 'phrase', en: "It's sunny today!",               pt: 'Está ensolarado hoje!',                    audioFile: '/sounds/phase-one/passeio-007-alloy.mp3' },
+        { type: 'phrase', en: 'There are clouds in the sky.',    pt: 'Tem nuvens no céu.',                       audioFile: '/sounds/phase-one/passeio-008-alloy.mp3' },
+        { type: 'phrase', en: "We're going home now.",           pt: 'Estamos indo para casa agora.',            audioFile: '/sounds/phase-one/passeio-009-alloy.mp3' },
+        { type: 'phrase', en: 'Fresh air feels good!',           pt: 'Ar fresco é tão bom!',                     audioFile: '/sounds/phase-one/passeio-010-alloy.mp3' },
+      ],
+    },
+
+    // ── 15. SENSAÇÕES ────────────────────────────────────────────────────────
+    {
+      id: 'sensacoes',
+      navTag: 'Sensações',
+      title: 'Sensações & Texturas',
+      icon: Icons.sensacoes,
+      color: 'purple',
+      layout: 'phrase-grid',
+      items: [
+        { type: 'phrase', en: 'This is soft.',                   pt: 'Isso é macio.',                            audioFile: '/sounds/phase-one/sensacoes-001-ash.mp3' },
+        { type: 'phrase', en: 'Feel how smooth this is.',        pt: 'Sente como isso é lisinho.',               audioFile: '/sounds/phase-one/sensacoes-002-ash.mp3' },
+        { type: 'phrase', en: "That's rough!",                   pt: 'Isso é áspero!',                           audioFile: '/sounds/phase-one/sensacoes-003-ash.mp3' },
+        { type: 'phrase', en: 'Is it warm or cold?',             pt: 'É quente ou frio?',                        audioFile: '/sounds/phase-one/sensacoes-004-ash.mp3' },
+        { type: 'phrase', en: 'This is squishy!',                pt: 'Isso é moleinho!',                         audioFile: '/sounds/phase-one/sensacoes-005-ash.mp3' },
+        { type: 'phrase', en: "Feel the water — it's wet.",      pt: 'Sente a água — está molhada.',             audioFile: '/sounds/phase-one/sensacoes-006-ash.mp3' },
+        { type: 'phrase', en: 'This is fluffy!',                 pt: 'Isso é fofinho!',                          audioFile: '/sounds/phase-one/sensacoes-007-ash.mp3' },
+        { type: 'phrase', en: "That's hard, isn't it?",          pt: 'Isso é duro, né?',                         audioFile: '/sounds/phase-one/sensacoes-008-ash.mp3' },
+        { type: 'phrase', en: 'Touch it gently.',                pt: 'Toque com cuidado.',                       audioFile: '/sounds/phase-one/sensacoes-009-ash.mp3' },
+        { type: 'phrase', en: 'Is it cold? Brr!',                pt: 'Está frio? Brrr!',                         audioFile: '/sounds/phase-one/sensacoes-010-ash.mp3' },
+      ],
+    },
+
+    // ── 16. GRAMÁTICA ────────────────────────────────────────────────────────
     {
       id: 'gramatica',
       navTag: 'Gramática',

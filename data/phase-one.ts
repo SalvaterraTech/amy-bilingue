@@ -285,7 +285,7 @@ export const phaseOne: PhaseData = {
       ],
     },
 
-    // ── 13. ROUPA ────────────────────────────────────────────────────────────
+    // ── 14. ROUPA ────────────────────────────────────────────────────────────
     {
       id: 'roupa',
       navTag: 'Roupa',
@@ -307,7 +307,7 @@ export const phaseOne: PhaseData = {
       ],
     },
 
-    // ── 14. PASSEIO ───────────────────────────────────────────────────────────
+    // ── 15. PASSEIO ───────────────────────────────────────────────────────────
     {
       id: 'passeio',
       navTag: 'Passeio',
@@ -329,7 +329,7 @@ export const phaseOne: PhaseData = {
       ],
     },
 
-    // ── 15. SENSAÇÕES ────────────────────────────────────────────────────────
+    // ── 16. SENSAÇÕES ────────────────────────────────────────────────────────
     {
       id: 'sensacoes',
       navTag: 'Sensações',
@@ -351,7 +351,117 @@ export const phaseOne: PhaseData = {
       ],
     },
 
-    // ── 16. GRAMÁTICA ────────────────────────────────────────────────────────
+    // ── 17. EMOÇÕES ───────────────────────────────────────────────────────────
+    {
+      id: 'emocoes',
+      navTag: 'Emoções',
+      title: 'Emoções',
+      icon: Icons.emocoes,
+      color: 'pink',
+      layout: 'vocab-grid',
+      items: [
+        { type: 'vocab', en: 'Happy',          pt: 'Feliz',          phrase: 'You look so happy! Big happy smile!',        phrasePt: 'Você parece tão feliz! Sorriso feliz grandão!',        audioFile: '/sounds/phase-one/emocoes-001-coral.mp3' },
+        { type: 'vocab', en: 'Tired',          pt: 'Cansada',        phrase: 'Are you tired, my love? Come rest.',         phrasePt: 'Você está cansada, meu amor? Vem descansar.',          audioFile: '/sounds/phase-one/emocoes-002-coral.mp3' },
+        { type: 'vocab', en: 'Excited',        pt: 'Animada',        phrase: "You're excited! Kick those little legs!",    phrasePt: 'Você está animada! Chuta as perninhas!',               audioFile: '/sounds/phase-one/emocoes-003-coral.mp3' },
+        { type: 'vocab', en: 'Fussy',          pt: 'Chorosa',        phrase: "A little fussy? Daddy's here — it's okay.", phrasePt: 'Um pouquinho chorosa? Papai está aqui — tudo bem.',    audioFile: '/sounds/phase-one/emocoes-004-coral.mp3' },
+        { type: 'vocab', en: 'Content',        pt: 'Tranquila',      phrase: "You're so content right now.",               phrasePt: 'Você está tão tranquilinha agora.',                    audioFile: '/sounds/phase-one/emocoes-005-coral.mp3' },
+        { type: 'vocab', en: 'Cozy',           pt: 'Aconchegada',    phrase: 'Are you feeling cozy? So warm and cozy!',   phrasePt: 'Você está se sentindo aconchegada? Tão quentinha!',    audioFile: '/sounds/phase-one/emocoes-006-coral.mp3' },
+        { type: 'vocab', en: 'Surprised',      pt: 'Surpresa',       phrase: "You're surprised! Big eyes!",                phrasePt: 'Você está surpresa! Olhinhos arregalados!',            audioFile: '/sounds/phase-one/emocoes-007-coral.mp3' },
+        { type: 'vocab', en: 'Grumpy',         pt: 'Mal-humorada',   phrase: "A little grumpy? That's okay, sweetheart.", phrasePt: 'Um pouquinho mal-humorada? Tudo bem, meu docinho.',    audioFile: '/sounds/phase-one/emocoes-008-coral.mp3' },
+        { type: 'vocab', en: 'Joyful',         pt: 'Alegre',         phrase: "You're giggling — what a joyful sound!",    phrasePt: 'Você está rindo à toa — que som adorável!',           audioFile: '/sounds/phase-one/emocoes-009-coral.mp3' },
+        { type: 'vocab', en: 'Calm',           pt: 'Calma',          phrase: 'Calm now. Calm and peaceful.',               phrasePt: 'Calma agora. Calma e tranquila.',                      audioFile: '/sounds/phase-one/emocoes-010-coral.mp3' },
+      ],
+    },
+
+    // ── 18. ESPACIAL ──────────────────────────────────────────────────────────
+    {
+      id: 'espacial',
+      navTag: 'Espacial',
+      title: 'Noções Espaciais',
+      icon: Icons.espacial,
+      color: 'teal',
+      layout: 'phrasal-grid',
+      items: [
+        { type: 'phrasal-verb', verb: 'in',       meaning: 'dentro · em',      example: "You're in Daddy's arms — safe and warm!",   examplePt: 'Você está no colo do Papai — segura e quentinha!',  audioFile: '/sounds/phase-one/espacial-001-nova.mp3' },
+        { type: 'phrasal-verb', verb: 'on',       meaning: 'em cima',          example: 'The ball is on the floor.',                 examplePt: 'A bolinha está em cima do chão.',                    audioFile: '/sounds/phase-one/espacial-002-nova.mp3' },
+        { type: 'phrasal-verb', verb: 'under',    meaning: 'embaixo',          example: 'Look — your toy is under the chair!',       examplePt: 'Olha — seu brinquedo está embaixo da cadeira!',     audioFile: '/sounds/phase-one/espacial-003-nova.mp3' },
+        { type: 'phrasal-verb', verb: 'up',       meaning: 'para cima',        example: 'The bird is up in the sky!',                examplePt: 'O pássaro está lá em cima no céu!',                 audioFile: '/sounds/phase-one/espacial-004-nova.mp3' },
+        { type: 'phrasal-verb', verb: 'next to',  meaning: 'do lado',          example: 'Your bottle is right here — next to you.', examplePt: 'Sua mamadeira está bem aqui — do seu lado.',         audioFile: '/sounds/phase-one/espacial-005-nova.mp3' },
+        { type: 'phrasal-verb', verb: 'between',  meaning: 'entre',            example: "You're between the cushions — cozy!",       examplePt: 'Você está entre as almofadas — aconchegada!',       audioFile: '/sounds/phase-one/espacial-006-nova.mp3' },
+        { type: 'phrasal-verb', verb: 'behind',   meaning: 'atrás',            example: 'Look — the kitty is behind the chair.',     examplePt: 'Olha — o gatinho está atrás da cadeira.',           audioFile: '/sounds/phase-one/espacial-007-nova.mp3' },
+        { type: 'phrasal-verb', verb: 'inside',   meaning: 'dentro',           example: 'Your pacifier is inside the cup.',          examplePt: 'Sua chupeta está dentro do copinho.',               audioFile: '/sounds/phase-one/espacial-008-nova.mp3' },
+        { type: 'phrasal-verb', verb: 'going up', meaning: 'subindo',          example: "We're going up the stairs!",                examplePt: 'Estamos subindo as escadas!',                        audioFile: '/sounds/phase-one/espacial-009-nova.mp3' },
+        { type: 'phrasal-verb', verb: 'down',     meaning: 'para baixo',       example: "Down, down, down — we're going down!",      examplePt: 'Desce, desce, desce — estamos descendo!',           audioFile: '/sounds/phase-one/espacial-010-nova.mp3' },
+      ],
+    },
+
+    // ── 19. LEITURA ───────────────────────────────────────────────────────────
+    {
+      id: 'leitura',
+      navTag: 'Leitura',
+      title: 'Hora do Livro',
+      icon: Icons.leitura,
+      color: 'yellow',
+      layout: 'phrase-grid',
+      items: [
+        { type: 'phrase', en: 'Look at the colors! So bright and beautiful!', pt: 'Olha as cores! Tão brilhantes e lindas!',               audioFile: '/sounds/phase-one/leitura-001-shimmer.mp3' },
+        { type: 'phrase', en: "That's a dog! Woof woof!",                    pt: 'Esse é um cachorro! Au au!',                             audioFile: '/sounds/phase-one/leitura-002-shimmer.mp3' },
+        { type: 'phrase', en: 'See the baby? Just like you!',                pt: 'Viu o bebê? Igualzinho você!',                           audioFile: '/sounds/phase-one/leitura-003-shimmer.mp3' },
+        { type: 'phrase', en: 'So many pictures to look at!',                pt: 'Tantas figuras para ver!',                               audioFile: '/sounds/phase-one/leitura-004-shimmer.mp3' },
+        { type: 'phrase', en: 'What do you see? Point!',                     pt: 'O que você vê? Aponta!',                                 audioFile: '/sounds/phase-one/leitura-005-shimmer.mp3' },
+        { type: 'phrase', en: 'The duck is yellow! Yellow duck!',            pt: 'O pato é amarelo! Pato amarelo!',                        audioFile: '/sounds/phase-one/leitura-006-shimmer.mp3' },
+        { type: 'phrase', en: "Turn the page — what's next?",                pt: 'Vira a página — o que vem depois?',                      audioFile: '/sounds/phase-one/leitura-007-shimmer.mp3' },
+        { type: 'phrase', en: 'Look — a big red apple!',                     pt: 'Olha — uma maçã vermelha grandona!',                     audioFile: '/sounds/phase-one/leitura-008-shimmer.mp3' },
+        { type: 'phrase', en: "That's a mommy and a baby — like us!",        pt: 'Essa é uma mamãe e um bebê — igualzinho a gente!',       audioFile: '/sounds/phase-one/leitura-009-shimmer.mp3' },
+        { type: 'phrase', en: 'I love reading with you.',                    pt: 'Eu adoro ler com você.',                                 audioFile: '/sounds/phase-one/leitura-010-shimmer.mp3' },
+      ],
+    },
+
+    // ── 20. NÚMEROS ───────────────────────────────────────────────────────────
+    {
+      id: 'numeros',
+      navTag: 'Números',
+      title: 'Primeiros Números',
+      icon: Icons.numeros,
+      color: 'green',
+      layout: 'vocab-grid',
+      items: [
+        { type: 'vocab', en: 'One · Two · Three', pt: 'Um · Dois · Três',  phrase: 'One, two, three little toes!',               phrasePt: 'Um, dois, três dedinhos do pé!',           audioFile: '/sounds/phase-one/numeros-001-sage.mp3' },
+        { type: 'vocab', en: 'One',               pt: 'Um',                phrase: 'One kiss for you — one!',                    phrasePt: 'Um beijo pra você — um!',                   audioFile: '/sounds/phase-one/numeros-002-sage.mp3' },
+        { type: 'vocab', en: 'Two',               pt: 'Dois',              phrase: 'Two little hands — one, two!',               phrasePt: 'Duas mãozinhas — um, dois!',               audioFile: '/sounds/phase-one/numeros-003-sage.mp3' },
+        { type: 'vocab', en: 'One · Two · Three', pt: 'Um · Dois · Três',  phrase: "Let's count your fingers — one, two, three!", phrasePt: 'Vamos contar seus dedinhos — um, dois, três!', audioFile: '/sounds/phase-one/numeros-004-sage.mp3' },
+        { type: 'vocab', en: 'One',               pt: 'Um',                phrase: 'One big yawn! One!',                         phrasePt: 'Um bocejo grande! Um!',                     audioFile: '/sounds/phase-one/numeros-005-sage.mp3' },
+        { type: 'vocab', en: 'Two',               pt: 'Dois',              phrase: 'Two little ears — one, two!',                phrasePt: 'Duas orelhinhas — um, dois!',              audioFile: '/sounds/phase-one/numeros-006-sage.mp3' },
+        { type: 'vocab', en: 'Three',             pt: 'Três',              phrase: 'Three bounces — one, two, three!',           phrasePt: 'Três pulos — um, dois, três!',             audioFile: '/sounds/phase-one/numeros-007-sage.mp3' },
+        { type: 'vocab', en: 'One · Two · Three', pt: 'Um · Dois · Três',  phrase: 'One, two, three — up you go!',               phrasePt: 'Um, dois, três — e voou!',                 audioFile: '/sounds/phase-one/numeros-008-sage.mp3' },
+        { type: 'vocab', en: 'Count: One!',       pt: 'Conta: Um!',        phrase: 'Count with Daddy — one!',                    phrasePt: 'Conta com o Papai — um!',                   audioFile: '/sounds/phase-one/numeros-009-sage.mp3' },
+        { type: 'vocab', en: 'One · Two · Three', pt: 'Um · Dois · Três',  phrase: 'So many kisses — one, two, three!',          phrasePt: 'Tantos beijinhos — um, dois, três!',       audioFile: '/sounds/phase-one/numeros-010-sage.mp3' },
+      ],
+    },
+
+    // ── 21. AMAMENTAÇÃO ───────────────────────────────────────────────────────
+    {
+      id: 'amamentacao',
+      navTag: 'Amamentação',
+      title: 'Hora de Mamar',
+      icon: Icons.amamentacao,
+      color: 'orange',
+      layout: 'phrase-grid',
+      items: [
+        { type: 'phrase', en: "You're rooting! I see those hunger cues.",  pt: 'Você está buscando! Estou vendo esses sinais de fome.',  audioFile: '/sounds/phase-one/amamentacao-001-alloy.mp3' },
+        { type: 'phrase', en: "Open wide — big mouth for a good latch!", pt: 'Abre bem a boquinha — boa pega!',                        audioFile: '/sounds/phase-one/amamentacao-002-alloy.mp3' },
+        { type: 'phrase', en: "Good latch! You've got it, baby.",        pt: 'Boa pega! Você conseguiu, bebê.',                        audioFile: '/sounds/phase-one/amamentacao-003-alloy.mp3' },
+        { type: 'phrase', en: "The milk is flowing — drink up, love.",   pt: 'O leite está descendo — bebe, meu amor.',                audioFile: '/sounds/phase-one/amamentacao-004-alloy.mp3' },
+        { type: 'phrase', en: "Slow down, sweetheart — there's plenty.", pt: 'Devagar, meu docinho — tem bastante.',                   audioFile: '/sounds/phase-one/amamentacao-005-alloy.mp3' },
+        { type: 'phrase', en: "Switch sides now — other side!",          pt: 'Troca de lado agora — o outro lado!',                    audioFile: '/sounds/phase-one/amamentacao-006-alloy.mp3' },
+        { type: 'phrase', en: "Comfort nursing — stay as long as you need.", pt: 'Mamando de conforto — fica o tempo que precisar.',    audioFile: '/sounds/phase-one/amamentacao-007-alloy.mp3' },
+        { type: 'phrase', en: "Skin to skin — feel how warm and safe.",  pt: 'Pele a pele — sente como está quentinho e seguro.',      audioFile: '/sounds/phase-one/amamentacao-008-alloy.mp3' },
+        { type: 'phrase', en: "Let go gently — we'll try again.",        pt: 'Solta devagarinho — vamos tentar de novo.',              audioFile: '/sounds/phase-one/amamentacao-009-alloy.mp3' },
+        { type: 'phrase', en: "Our quiet moment — just the two of us.",  pt: 'Nosso momento calmo — só nós dois.',                     audioFile: '/sounds/phase-one/amamentacao-010-alloy.mp3' },
+      ],
+    },
+
+    // ── 22. GRAMÁTICA ────────────────────────────────────────────────────────
     {
       id: 'gramatica',
       navTag: 'Gramática',
@@ -388,7 +498,7 @@ export const phaseOne: PhaseData = {
       ],
     },
 
-    // ── 15. DICAS ─────────────────────────────────────────────────────────────
+    // ── 23. DICAS ─────────────────────────────────────────────────────────────
     {
       id: 'dicas',
       navTag: 'Dicas',
@@ -403,6 +513,7 @@ export const phaseOne: PhaseData = {
         { type: 'tip', number: 3, text: '<strong>Quantidade importa</strong> — quanto mais horas de exposição, melhor. Fale sempre que estiver com ela.' },
         { type: 'tip', number: 4, text: '<strong>Repita o vocabulário</strong> — repetição é como o cérebro dela vai aprender cada palavra.' },
         { type: 'tip', number: 5, text: '<strong>Divirta-se</strong> — seu tom de voz e entusiasmo são tão importantes quanto as palavras. 😄' },
+        { type: 'tip', number: 6, text: '<strong>Servir e responder</strong> (<em>serve & return</em>): quando ela fizer qualquer som, olhe e responda com palavras — <em>"Oh! You said ba? Ba-by! Are you talking to me?"</em> Isso ensina que sons têm significado e que conversar é uma troca.' },
       ],
     },
 

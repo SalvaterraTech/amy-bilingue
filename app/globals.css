@@ -24,6 +24,9 @@
 
   --font-display: 'Fredoka One', cursive;
   --font-body:    'Nunito', sans-serif;
+
+  /* speak-badge: right:10px + width:28px = 38px from edge; card padding-right:20px → 18px overlap + 14px breathing room */
+  --speak-badge-clearance: 32px;
 }
 
 /* ── Reset ─────────────────────────────────────────────────────────────────── */

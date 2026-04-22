@@ -21,12 +21,28 @@ import {
   HandWaving,
   Palette,
   HandsClapping,
-  Rainbow,
   // New section icons (Phases 1 & 2)
   PersonSimpleWalk,
   HandPalm,
   Eye,
   Lightning,
+  // Phase 3 section icons
+  UsersThree,
+  ForkKnife,
+  CarSimple,
+  Leaf,
+  PuzzlePiece,
+  Shapes,
+  // Phase 3 song icons
+  TextAa,
+  Smiley,
+  Farm,
+  // Phase 3 object icons (Sala de Estar)
+  Couch,
+  Television,
+  Table,
+  DoorOpen,
+  Clock,
   // Song icons
   Star,
   Boat,
@@ -34,6 +50,9 @@ import {
   Moon as MoonSong,
   Bus,
   SmileyWink,
+  Compass,
+  Hash,
+  Heartbeat,
   Horse,
   Fish,
   // Object icons (Phase 1)
@@ -43,7 +62,6 @@ import {
   FrameCorners,
   AppWindow,
   Radio,
-  Swatches,
   TShirt,
   Dresser,
   Blueprint,
@@ -91,6 +109,19 @@ export const Icons = {
   sensacoes:   <HandPalm       size={SIZE} weight={WEIGHT} />,
   atencao:     <Eye            size={SIZE} weight={WEIGHT} />,
   causa:       <Lightning      size={SIZE} weight={WEIGHT} />,
+  // Phase 3
+  familia:     <UsersThree     size={SIZE} weight={WEIGHT} />,
+  comidas:     <ForkKnife      size={SIZE} weight={WEIGHT} />,
+  transporte:  <CarSimple      size={SIZE} weight={WEIGHT} />,
+  natureza:    <Leaf           size={SIZE} weight={WEIGHT} />,
+  brinquedos:  <PuzzlePiece    size={SIZE} weight={WEIGHT} />,
+  formas:      <Shapes         size={SIZE} weight={WEIGHT} />,
+  amamentacao: <Heartbeat     size={SIZE} weight={WEIGHT} />,
+  // New cross-phase sections
+  emocoes:     <SmileyWink    size={SIZE} weight={WEIGHT} />,
+  espacial:    <Compass       size={SIZE} weight={WEIGHT} />,
+  leitura:     <Books         size={SIZE} weight={WEIGHT} />,
+  numeros:     <Hash          size={SIZE} weight={WEIGHT} />,
 } as const;
 
 const SONG_SIZE   = 32;
@@ -110,6 +141,11 @@ export const SongIcons = {
   clapHands:     <HandsClapping size={SONG_SIZE} weight={SONG_WEIGHT} />,
   openShut:      <HandWaving   size={SONG_SIZE} weight={SONG_WEIGHT} />,
   babyShark:     <Fish         size={SONG_SIZE} weight={SONG_WEIGHT} />,
+  // Phase 3
+  abcSong:       <TextAa       size={SONG_SIZE} weight={SONG_WEIGHT} />,
+  fiveMonkeys:   <Smiley       size={SONG_SIZE} weight={SONG_WEIGHT} />,
+  farmerDell:    <Farm         size={SONG_SIZE} weight={SONG_WEIGHT} />,
+  thisPiggy:     <PawPrint     size={SONG_SIZE} weight={SONG_WEIGHT} />,
 } as const;
 
 const OBJ_SIZE   = 28;
@@ -141,4 +177,16 @@ export const ObjIcons = {
   hairbrush:     <HairDryer    size={OBJ_SIZE} weight={OBJ_WEIGHT} />,
   toilet:        <Toilet       size={OBJ_SIZE} weight={OBJ_WEIGHT} />,
   potty:         <Baby         size={OBJ_SIZE} weight={OBJ_WEIGHT} />,
+  // Phase 3 — Sala de Estar
+  couch:         <Couch        size={OBJ_SIZE} weight={OBJ_WEIGHT} />,
+  tvSet:         <Television   size={OBJ_SIZE} weight={OBJ_WEIGHT} />,
+  remoteCtrl:    <GameController size={OBJ_SIZE} weight={OBJ_WEIGHT} />,
+  livingRug:     <GridFour     size={OBJ_SIZE} weight={OBJ_WEIGHT} />,
+  coffeeTable:   <Table        size={OBJ_SIZE} weight={OBJ_WEIGHT} />,
+  painting:      <FrameCorners size={OBJ_SIZE} weight={OBJ_WEIGHT} />,
+  livingWindow:  <AppWindow    size={OBJ_SIZE} weight={OBJ_WEIGHT} />,
+  door:          <DoorOpen     size={OBJ_SIZE} weight={OBJ_WEIGHT} />,
+  wallClock:     <Clock        size={OBJ_SIZE} weight={OBJ_WEIGHT} />,
+  floorLamp:     <Lamp         size={OBJ_SIZE} weight={OBJ_WEIGHT} />,
+  stereo:        <Radio        size={OBJ_SIZE} weight={OBJ_WEIGHT} />,
 } as const;

@@ -145,7 +145,7 @@ export default function PhaseTwo() {
         &nbsp;·&nbsp;
         <Link href="/" style={{ color: '#bbb', textDecoration: 'none' }}>🏠 Início</Link>
         &nbsp;·&nbsp;
-        Fase 3 — Em breve 🚀
+        Próxima: <Link href="/phase-three" style={{ color: '#4ECDC4', textDecoration: 'none' }}>Fase 3 — Primeiras Palavras 🐣 →</Link>
       </footer>
     </>
   );

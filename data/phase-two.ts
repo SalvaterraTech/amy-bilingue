@@ -25,8 +25,8 @@ export const phaseTwo: PhaseData = {
       layout: 'phrase-grid',
       items: [
         { type: 'phrase', en: 'Good morning, little explorer!',      pt: 'Bom dia, pequena exploradora!',               audioFile: '/sounds/phase-two/manha-001-sage.mp3' },
-        { type: 'phrase', en: 'Good morning, sunshine!',             pt: 'Bom dia, meu sol!',                           audioFile: '/sounds/phase-two/manha-002-sage.mp3' },
-        { type: 'phrase', en: 'Rise and shine!',                     pt: 'Acorda e brilha!',                            audioFile: '/sounds/phase-two/manha-003-sage.mp3' },
+        { type: 'phrase', en: 'Can you wave good morning? Wave, wave, wave!', pt: 'Consegue dar bom dia com a mãozinha? Acena, acena, acena!', audioFile: '/sounds/phase-two/manha-002-sage.mp3' },
+        { type: 'phrase', en: 'Stretch those arms up high! Good morning stretch!', pt: 'Estica os bracinhos bem alto! Espreguiça de bom dia!',   audioFile: '/sounds/phase-two/manha-003-sage.mp3' },
         { type: 'phrase', en: "Look who's awake and ready to play!", pt: 'Olha quem acordou e quer brincar!',           audioFile: '/sounds/phase-two/manha-004-sage.mp3' },
         { type: 'phrase', en: 'Did you sleep well, my big girl?',    pt: 'Você dormiu bem, minha menina grande?',       audioFile: '/sounds/phase-two/manha-005-sage.mp3' },
         { type: 'phrase', en: "There's my curious baby!",            pt: 'Aí está minha bebê curiosinha!',              audioFile: '/sounds/phase-two/manha-006-sage.mp3' },
@@ -43,7 +43,7 @@ export const phaseTwo: PhaseData = {
       navTag: 'Animais',
       title: 'Primeiros Animais',
       icon: Icons.animais,
-      color: 'green',
+      color: 'teal',
       layout: 'phrase-grid',
       items: [
         { type: 'phrase', en: 'Look! A dog! The dog says woof woof!',         pt: 'Olha! Um cachorro! O cachorro faz au au!',         audioFile: '/sounds/phase-two/animais-001-alloy.mp3' },
@@ -67,7 +67,7 @@ export const phaseTwo: PhaseData = {
       navTag: 'Corpo',
       title: 'Partes do Corpo',
       icon: Icons.corpo,
-      color: 'teal',
+      color: 'yellow',
       layout: 'phrase-grid',
       items: [
         { type: 'phrase', en: "Where's your nose? There it is!",       pt: 'Cadê seu narizinho? Aqui está!',              audioFile: '/sounds/phase-two/corpo-001-ash.mp3' },
@@ -91,7 +91,7 @@ export const phaseTwo: PhaseData = {
       navTag: 'Alimentação',
       title: 'Primeiros Alimentos Sólidos',
       icon: Icons.alimentacao,
-      color: 'orange',
+      color: 'green',
       layout: 'phrase-grid',
       items: [
         { type: 'phrase', en: "Time for solid foods! Let's try something yummy!", pt: 'Hora dos sólidos! Vamos experimentar algo gostoso!', audioFile: '/sounds/phase-two/alimentacao-001-coral.mp3' },
@@ -113,7 +113,7 @@ export const phaseTwo: PhaseData = {
       navTag: 'Banho',
       title: 'Hora do Banho',
       icon: Icons.banho,
-      color: 'blue',
+      color: 'orange',
       layout: 'phrase-grid',
       items: [
         { type: 'phrase', en: "Bath time! Let's splash and play!",         pt: 'Hora do banho! Vamos espirrar e brincar!',    audioFile: '/sounds/phase-two/banho-001-nova.mp3' },
@@ -135,7 +135,7 @@ export const phaseTwo: PhaseData = {
       navTag: 'Ações',
       title: 'Ações e Gestos',
       icon: Icons.acoes,
-      color: 'purple',
+      color: 'red',
       layout: 'phrase-grid',
       items: [
         { type: 'phrase', en: 'Clap your hands! Clap clap clap!',    pt: 'Bate palminhas! Bate bate bate!',               audioFile: '/sounds/phase-two/acoes-001-shimmer.mp3' },
@@ -159,7 +159,7 @@ export const phaseTwo: PhaseData = {
       navTag: 'Cores',
       title: 'Primeiras Cores',
       icon: Icons.cores,
-      color: 'pink',
+      color: 'purple',
       layout: 'phrase-grid',
       items: [
         { type: 'phrase', en: 'Look at the red ball! Red!',                   pt: 'Olha a bola vermelha! Vermelho!',                      audioFile: '/sounds/phase-two/cores-001-sage.mp3' },
@@ -181,7 +181,7 @@ export const phaseTwo: PhaseData = {
       navTag: 'Saúde',
       title: 'Saúde & Primeiros Machucados',
       icon: Icons.saude,
-      color: 'red',
+      color: 'blue',
       layout: 'phrase-grid',
       items: [
         { type: 'phrase', en: 'Ouch! Did you bump your head?',       pt: 'Ai! Você bateu a cabeça?',                      audioFile: '/sounds/phase-two/saude-001-alloy.mp3' },
@@ -201,7 +201,7 @@ export const phaseTwo: PhaseData = {
       navTag: 'Músicas',
       title: 'Músicas Essenciais para Cantar',
       icon: Icons.musicas,
-      color: 'teal',
+      color: 'pink',
       layout: 'songs-grid',
       items: [
         { type: 'song', icon: SongIcons.headShoulders, title: 'Head, Shoulders, Knees and Toes', youtubeUrl: 'https://www.youtube.com/watch?v=h4eueDYPTIg' },
@@ -219,7 +219,7 @@ export const phaseTwo: PhaseData = {
       navTag: 'Phrasal Verbs',
       title: 'Phrasal Verbs do Dia a Dia',
       icon: Icons.phrasal,
-      color: 'yellow',
+      color: 'teal',
       layout: 'phrasal-grid',
       items: [
         { type: 'phrasal-verb', verb: 'sit up',          meaning: 'sentar (ereto)',          example: 'Can you sit up? Good girl!',             examplePt: 'Você consegue sentar? Boa menina!',                  audioFile: '/sounds/phase-two/phrasal-001-ash.mp3' },
@@ -238,7 +238,7 @@ export const phaseTwo: PhaseData = {
       navTag: 'Banheiro',
       title: 'Banheiro',
       icon: Icons.objetos,
-      color: 'green',
+      color: 'yellow',
       layout: 'object-grid',
       items: [
         { type: 'object', icon: ObjIcons.bathtub,    en: 'Bathtub',      pt: 'Banheira',            phrase: 'Time for your bath! Into the bathtub!',           phrasePt: 'Hora do banho! Pra dentro da banheira!',          audioFile: '/sounds/phase-two/objetos-001-coral.mp3' },
@@ -260,7 +260,7 @@ export const phaseTwo: PhaseData = {
       navTag: 'Roupa',
       title: 'Vestindo a Bebê',
       icon: Icons.roupa,
-      color: 'orange',
+      color: 'green',
       layout: 'phrase-grid',
       items: [
         { type: 'phrase', en: "Let's get dressed!",              pt: 'Vamos se vestir!',                          audioFile: '/sounds/phase-two/roupa-001-nova.mp3' },
@@ -282,11 +282,11 @@ export const phaseTwo: PhaseData = {
       navTag: 'Passeio',
       title: 'Passeio & Mundo Exterior',
       icon: Icons.passeio,
-      color: 'green',
+      color: 'orange',
       layout: 'phrase-grid',
       items: [
         { type: 'phrase', en: "Let's go outside!",               pt: 'Vamos lá fora!',                           audioFile: '/sounds/phase-two/passeio-001-shimmer.mp3' },
-        { type: 'phrase', en: 'Look at the big tree!',           pt: 'Olha a árvore grande!',                    audioFile: '/sounds/phase-two/passeio-002-shimmer.mp3' },
+        { type: 'phrase', en: 'Look at the leaves blowing in the wind!', pt: 'Olha as folhinhas balançando no vento!', audioFile: '/sounds/phase-two/passeio-002-shimmer.mp3' },
         { type: 'phrase', en: 'Can you hear the birds?',         pt: 'Você consegue ouvir os pássaros?',         audioFile: '/sounds/phase-two/passeio-003-shimmer.mp3' },
         { type: 'phrase', en: 'Look — a doggy!',                 pt: 'Olha — um cachorrinho!',                   audioFile: '/sounds/phase-two/passeio-004-shimmer.mp3' },
         { type: 'phrase', en: 'Feel the grass with your hands.', pt: 'Sente a grama com as mãos.',               audioFile: '/sounds/phase-two/passeio-005-shimmer.mp3' },
@@ -304,7 +304,7 @@ export const phaseTwo: PhaseData = {
       navTag: 'Atenção',
       title: 'Atenção Conjunta',
       icon: Icons.atencao,
-      color: 'blue',
+      color: 'red',
       layout: 'phrase-grid',
       items: [
         { type: 'phrase', en: 'Look at that!',                   pt: 'Olha aquilo!',                             audioFile: '/sounds/phase-two/atencao-001-sage.mp3' },
@@ -342,7 +342,117 @@ export const phaseTwo: PhaseData = {
       ],
     },
 
-    // ── 16. GRAMÁTICA ────────────────────────────────────────────────────────
+    // ── 16. SENSAÇÕES ────────────────────────────────────────────────────────
+    {
+      id: 'sensacoes',
+      navTag: 'Sensações',
+      title: 'Sensações & Toque',
+      icon: Icons.sensacoes,
+      color: 'blue',
+      layout: 'phrase-grid',
+      items: [
+        { type: 'phrase', en: "What does this feel like? Let's find out!",     pt: 'Como isso se sente? Vamos descobrir!',               audioFile: '/sounds/phase-two/sensacoes-001-ash.mp3' },
+        { type: 'phrase', en: 'Splash! The water is wet!',                     pt: 'Splash! A água é molhada!',                          audioFile: '/sounds/phase-two/sensacoes-002-ash.mp3' },
+        { type: 'phrase', en: 'Squish squish — what\'s in your hands?',        pt: 'Aperta aperta — o que tem na mãozinha?',             audioFile: '/sounds/phase-two/sensacoes-003-ash.mp3' },
+        { type: 'phrase', en: 'Sand! Sandy fingers — feel the sand!',          pt: 'Areia! Dedinhos na areia — sente a areia!',          audioFile: '/sounds/phase-two/sensacoes-004-ash.mp3' },
+        { type: 'phrase', en: "That's bumpy! Run your fingers over it.",       pt: 'Que enrugadinho! Passa os dedinhos por cima.',       audioFile: '/sounds/phase-two/sensacoes-005-ash.mp3' },
+        { type: 'phrase', en: 'Is it soft like your bunny or hard like a block?', pt: 'É macio igual seu coelhinho ou duro igual o bloquinho?', audioFile: '/sounds/phase-two/sensacoes-006-ash.mp3' },
+        { type: 'phrase', en: 'So gooey! That\'s what mud feels like!',        pt: 'Que grudento! É assim que a lama se sente!',         audioFile: '/sounds/phase-two/sensacoes-007-ash.mp3' },
+        { type: 'phrase', en: 'Cold! The floor tiles are cold!',               pt: 'Frio! Os azulejos do chão são frios!',               audioFile: '/sounds/phase-two/sensacoes-008-ash.mp3' },
+        { type: 'phrase', en: 'Fuzzy! This blanket is so fuzzy!',              pt: 'Fofinho! Essa mantinha é tão fofinha!',              audioFile: '/sounds/phase-two/sensacoes-009-ash.mp3' },
+        { type: 'phrase', en: 'Oooh, that tickles! Tickle tickle!',            pt: 'Ohhh, cócegas! Cócegas cócegas!',                   audioFile: '/sounds/phase-two/sensacoes-010-ash.mp3' },
+      ],
+    },
+
+    // ── 17. EMOÇÕES ───────────────────────────────────────────────────────────
+    {
+      id: 'emocoes',
+      navTag: 'Emoções',
+      title: 'Emoções',
+      icon: Icons.emocoes,
+      color: 'pink',
+      layout: 'vocab-grid',
+      items: [
+        { type: 'vocab', en: 'Happy',         pt: 'Feliz',        phrase: 'Are you happy? Show me your happy face!',       phrasePt: 'Você está feliz? Me mostra sua carinha feliz!',      audioFile: '/sounds/phase-two/emocoes-001-coral.mp3' },
+        { type: 'vocab', en: 'Sad',           pt: 'Tristinha',    phrase: 'Sad? Come here for a big hug.',                 phrasePt: 'Tristinha? Vem cá para um abraço grandão.',          audioFile: '/sounds/phase-two/emocoes-002-coral.mp3' },
+        { type: 'vocab', en: 'Curious',       pt: 'Curiosa',      phrase: 'So curious! What are you looking at?',          phrasePt: 'Que curiosinha! O que você está olhando?',           audioFile: '/sounds/phase-two/emocoes-003-coral.mp3' },
+        { type: 'vocab', en: 'Scared',        pt: 'Assustada',    phrase: "Are you scared? Take a big breath — it's okay.", phrasePt: 'Você está assustada? Respira fundo — tudo bem.',    audioFile: '/sounds/phase-two/emocoes-004-coral.mp3' },
+        { type: 'vocab', en: 'Excited',       pt: 'Animada',      phrase: 'Excited! Clap your hands — excited!',           phrasePt: 'Animada! Bate palma — animada!',                     audioFile: '/sounds/phase-two/emocoes-005-coral.mp3' },
+        { type: 'vocab', en: 'Frustrated',    pt: 'Frustrada',    phrase: "Frustrated? Take a breath. It's okay.",         phrasePt: 'Frustrada? Respira fundo. Está tudo bem.',           audioFile: '/sounds/phase-two/emocoes-006-coral.mp3' },
+        { type: 'vocab', en: 'Proud',         pt: 'Orgulhosa',    phrase: 'So proud of you! You did it — proud!',          phrasePt: 'Tão orgulhoso de você! Você conseguiu — orgulho!',   audioFile: '/sounds/phase-two/emocoes-007-coral.mp3' },
+        { type: 'vocab', en: 'Shy',           pt: 'Tímida',       phrase: "Shy? That's okay, you can peek.",               phrasePt: 'Tímida? Tudo bem, pode espiar.',                     audioFile: '/sounds/phase-two/emocoes-008-coral.mp3' },
+        { type: 'vocab', en: 'Angry',         pt: 'Com raiva',    phrase: 'Angry? Tell me — are you angry?',               phrasePt: 'Com raiva? Me conta — você está com raiva?',         audioFile: '/sounds/phase-two/emocoes-009-coral.mp3' },
+        { type: 'vocab', en: 'Happy again!',  pt: 'Feliz de novo!', phrase: "Happy again! There's that big smile!",        phrasePt: 'Feliz de novo! Aí está aquele sorriso grandão!',     audioFile: '/sounds/phase-two/emocoes-010-coral.mp3' },
+      ],
+    },
+
+    // ── 18. ESPACIAL ──────────────────────────────────────────────────────────
+    {
+      id: 'espacial',
+      navTag: 'Espacial',
+      title: 'Noções Espaciais',
+      icon: Icons.espacial,
+      color: 'teal',
+      layout: 'phrasal-grid',
+      items: [
+        { type: 'phrasal-verb', verb: 'in',      meaning: 'dentro',         example: 'Put it in the box! In!',                        examplePt: 'Coloca dentro da caixa! Dentro!',                  audioFile: '/sounds/phase-two/espacial-001-nova.mp3' },
+        { type: 'phrasal-verb', verb: 'out',     meaning: 'fora · pra fora', example: 'Take it out — pull it out!',                   examplePt: 'Tira pra fora — puxa pra fora!',                   audioFile: '/sounds/phase-two/espacial-002-nova.mp3' },
+        { type: 'phrasal-verb', verb: 'under',   meaning: 'embaixo',        example: 'Where did it go? Under the blanket!',            examplePt: 'Para onde foi? Embaixo do cobertor!',              audioFile: '/sounds/phase-two/espacial-003-nova.mp3' },
+        { type: 'phrasal-verb', verb: 'up',      meaning: 'para cima',      example: 'Climb up! Up you go!',                           examplePt: 'Sobe! Lá vai você!',                               audioFile: '/sounds/phase-two/espacial-004-nova.mp3' },
+        { type: 'phrasal-verb', verb: 'behind',  meaning: 'atrás',          example: 'The teddy bear is behind the cushion! Behind!',  examplePt: 'O ursinho está atrás da almofada! Atrás!',         audioFile: '/sounds/phase-two/espacial-005-nova.mp3' },
+        { type: 'phrasal-verb', verb: 'on top',  meaning: 'em cima',        example: 'On top! Put it on top!',                         examplePt: 'Em cima! Coloca em cima!',                         audioFile: '/sounds/phase-two/espacial-006-nova.mp3' },
+        { type: 'phrasal-verb', verb: 'inside',  meaning: 'dentro',         example: "Peek — it's inside! Open it!",                   examplePt: 'Espia — está dentro! Abre!',                       audioFile: '/sounds/phase-two/espacial-007-nova.mp3' },
+        { type: 'phrasal-verb', verb: 'here',    meaning: 'aqui',           example: 'Come here — come to Daddy!',                     examplePt: 'Vem aqui — vem pro Papai!',                        audioFile: '/sounds/phase-two/espacial-008-nova.mp3' },
+        { type: 'phrasal-verb', verb: 'down',    meaning: 'para baixo',     example: 'It went down. It fell down!',                    examplePt: 'Foi pra baixo. Caiu lá embaixo!',                  audioFile: '/sounds/phase-two/espacial-009-nova.mp3' },
+        { type: 'phrasal-verb', verb: 'next to', meaning: 'do lado',        example: 'Put it next to the other one.',                  examplePt: 'Coloca do lado do outro.',                         audioFile: '/sounds/phase-two/espacial-010-nova.mp3' },
+      ],
+    },
+
+    // ── 19. LEITURA ───────────────────────────────────────────────────────────
+    {
+      id: 'leitura',
+      navTag: 'Leitura',
+      title: 'Hora do Livro',
+      icon: Icons.leitura,
+      color: 'yellow',
+      layout: 'phrase-grid',
+      items: [
+        { type: 'phrase', en: 'Point to the dog! Where\'s the dog?',          pt: 'Aponta pro cachorro! Cadê o cachorro?',                    audioFile: '/sounds/phase-two/leitura-001-shimmer.mp3' },
+        { type: 'phrase', en: 'What does the cat say? Meow!',                 pt: 'O que o gato faz? Miau!',                                  audioFile: '/sounds/phase-two/leitura-002-shimmer.mp3' },
+        { type: 'phrase', en: 'Can you touch the ball in the picture?',       pt: 'Você consegue tocar a bolinha na figura?',                  audioFile: '/sounds/phase-two/leitura-003-shimmer.mp3' },
+        { type: 'phrase', en: "Find the baby! Where's the baby?",             pt: 'Acha o bebê! Cadê o bebê?',                                audioFile: '/sounds/phase-two/leitura-004-shimmer.mp3' },
+        { type: 'phrase', en: 'What color is that? Red!',                     pt: 'Que cor é essa? Vermelho!',                                audioFile: '/sounds/phase-two/leitura-005-shimmer.mp3' },
+        { type: 'phrase', en: 'Tap the flower — tap tap!',                    pt: 'Bate na flor — bate bate!',                                audioFile: '/sounds/phase-two/leitura-006-shimmer.mp3' },
+        { type: 'phrase', en: "Where's the bird? Point to the bird!",         pt: 'Cadê o pássaro? Aponta pro pássaro!',                      audioFile: '/sounds/phase-two/leitura-007-shimmer.mp3' },
+        { type: 'phrase', en: 'Big or small? Is the elephant big?',           pt: 'Grande ou pequeno? O elefante é grande?',                  audioFile: '/sounds/phase-two/leitura-008-shimmer.mp3' },
+        { type: 'phrase', en: "What's on this page? Let's see!",              pt: 'O que tem nessa página? Vamos ver!',                       audioFile: '/sounds/phase-two/leitura-009-shimmer.mp3' },
+        { type: 'phrase', en: 'Find the one that\'s yellow!',                 pt: 'Acha o que é amarelo!',                                    audioFile: '/sounds/phase-two/leitura-010-shimmer.mp3' },
+      ],
+    },
+
+    // ── 20. NÚMEROS ───────────────────────────────────────────────────────────
+    {
+      id: 'numeros',
+      navTag: 'Números',
+      title: 'Números',
+      icon: Icons.numeros,
+      color: 'green',
+      layout: 'vocab-grid',
+      items: [
+        { type: 'vocab', en: 'One · Two · Three', pt: 'Um · Dois · Três',  phrase: 'One block — two blocks — three blocks!',       phrasePt: 'Um bloco — dois blocos — três blocos!',      audioFile: '/sounds/phase-two/numeros-001-sage.mp3' },
+        { type: 'vocab', en: 'One',               pt: 'Um',                phrase: 'Clap once! One clap!',                         phrasePt: 'Bate uma palma! Uma palma!',                  audioFile: '/sounds/phase-two/numeros-002-sage.mp3' },
+        { type: 'vocab', en: 'One · Two',         pt: 'Um · Dois',         phrase: 'Put in one — now two!',                        phrasePt: 'Coloca um — agora dois!',                     audioFile: '/sounds/phase-two/numeros-003-sage.mp3' },
+        { type: 'vocab', en: 'One · Two',         pt: 'Um · Dois',         phrase: 'One, two — splash! Count the splashes!',        phrasePt: 'Um, dois — splash! Conta os splashes!',      audioFile: '/sounds/phase-two/numeros-004-sage.mp3' },
+        { type: 'vocab', en: 'How many?',         pt: 'Quantos?',           phrase: "How many? Let's count — one, two!",            phrasePt: 'Quantos? Vamos contar — um, dois!',           audioFile: '/sounds/phase-two/numeros-005-sage.mp3' },
+        { type: 'vocab', en: 'One · Two',         pt: 'Um · Dois',         phrase: 'One banana piece — two pieces!',                phrasePt: 'Um pedaço de banana — dois pedaços!',        audioFile: '/sounds/phase-two/numeros-006-sage.mp3' },
+        { type: 'vocab', en: 'One · Two',         pt: 'Um · Dois',         phrase: 'Bounce once, bounce twice — one, two!',         phrasePt: 'Pula uma vez, pula duas — um, dois!',        audioFile: '/sounds/phase-two/numeros-007-sage.mp3' },
+        { type: 'vocab', en: 'One · Two',         pt: 'Um · Dois',         phrase: 'Stack one block — now stack two!',              phrasePt: 'Empilha um bloco — agora empilha dois!',     audioFile: '/sounds/phase-two/numeros-008-sage.mp3' },
+        { type: 'vocab', en: 'One · Two',         pt: 'Um · Dois',         phrase: 'One sock, two socks — all done!',               phrasePt: 'Uma meia, duas meias — acabou!',             audioFile: '/sounds/phase-two/numeros-009-sage.mp3' },
+        { type: 'vocab', en: 'One · Two · Three', pt: 'Um · Dois · Três',  phrase: 'Count with me — one, two, three, go!',          phrasePt: 'Conta comigo — um, dois, três, vai!',        audioFile: '/sounds/phase-two/numeros-010-sage.mp3' },
+      ],
+    },
+
+    // ── 21. GRAMÁTICA ────────────────────────────────────────────────────────
     {
       id: 'gramatica',
       navTag: 'Gramática',
@@ -379,7 +489,7 @@ export const phaseTwo: PhaseData = {
       ],
     },
 
-    // ── 13. DICAS ─────────────────────────────────────────────────────────────
+    // ── 22. DICAS ─────────────────────────────────────────────────────────────
     {
       id: 'dicas',
       navTag: 'Dicas',
@@ -394,6 +504,7 @@ export const phaseTwo: PhaseData = {
         { type: 'tip', number: 3, text: '<strong>Pause após os comandos</strong> — depois de "clap your hands!", espere 3 segundos. Ela está processando. Não repita imediatamente.' },
         { type: 'tip', number: 4, text: '<strong>Reaja com entusiasmo</strong> — quando ela imitar um som ou gesto, comemore exageradamente. Isso reforça o aprendizado e motiva novas tentativas.' },
         { type: 'tip', number: 5, text: '<strong>Bilíngues são mais lentos no vocabulário inicial</strong> — isso é normal. O que conta é o total combinado (EN + PT). Não compare com bebês monolíngues.' },
+        { type: 'tip', number: 6, text: '<strong>Expanda as tentativas dela</strong>: quando ela emitir um som apontando para algo, receba e adicione mais — ela aponta pro cachorro e diz "da" → você diz <em>"Dog! Yes, the big dog! The dog says woof woof!"</em> Isso dobra o vocabulário dela sem ela perceber.' },
       ],
     },
 

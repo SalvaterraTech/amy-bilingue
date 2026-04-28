@@ -445,7 +445,7 @@ export const phaseOne: PhaseData = {
       navTag: 'Amamentação',
       title: 'Hora de Mamar',
       icon: Icons.amamentacao,
-      color: 'orange',
+      color: 'blue',
       layout: 'phrase-grid',
       items: [
         { type: 'phrase', en: "You're rooting! I see those hunger cues.",  pt: 'Você está buscando! Estou vendo esses sinais de fome.',  audioFile: '/sounds/phase-one/amamentacao-001-alloy.mp3' },

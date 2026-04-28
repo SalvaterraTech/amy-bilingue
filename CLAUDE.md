@@ -41,3 +41,5 @@ When adding new sections, count the zero-based position of the new section in th
 - `dicas` → always `red` (layout: `tips-box`) — **never cascade this**
 
 The rainbow cycle applies only to card sections (`phrase-grid`, `vocab-grid`, `phrasal-grid`, `object-grid`, `song-grid`). When inserting new sections before `gramatica`/`dicas`, do NOT change their colors.
+
+**Conflict rule**: if a card section's natural cycle color matches a pinned section's color (`orange` or `red`), skip to the next color in the cycle that doesn't conflict.

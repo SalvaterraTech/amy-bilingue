@@ -5,6 +5,7 @@ import { fileURLToPath } from 'url';
 
 import { phaseOne } from '../data/phase-one';
 import { phaseTwo } from '../data/phase-two';
+import { phaseThree } from '../data/phase-three';
 import type { PhaseData, AudioableItem } from '../data/types';
 
 // ── Config ────────────────────────────────────────────────────────────────────
@@ -19,8 +20,9 @@ const phaseArg = process.argv.indexOf('--phase');
 const phaseId  = phaseArg !== -1 ? process.argv[phaseArg + 1] : 'phase-one';
 
 const PHASE_MAP: Record<string, PhaseData> = {
-  'phase-one': phaseOne,
-  'phase-two': phaseTwo,
+  'phase-one':   phaseOne,
+  'phase-two':   phaseTwo,
+  'phase-three': phaseThree,
 };
 
 if (!PHASE_MAP[phaseId]) {

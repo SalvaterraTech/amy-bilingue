@@ -28,6 +28,15 @@ export default function Home() {
         }}>
           🌱 Fase 2: Bebê Exploradora (6–12 meses)
         </Link>
+
+        <Link href="/phase-three" style={{
+          display: 'inline-block', background: '#4ECDC4', color: '#fff',
+          padding: '15px 30px', borderRadius: '50px', textDecoration: 'none',
+          fontWeight: 700, fontSize: '1.1rem', boxShadow: '0 4px 14px rgba(0,0,0,0.1)',
+          transition: 'transform 0.2s'
+        }}>
+          🐣 Fase 3: Primeiras Palavras (12–18 meses)
+        </Link>
       </div>
     </div>
   );
